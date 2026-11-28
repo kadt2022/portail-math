@@ -49,9 +49,9 @@ export function GameCard({ game, onOpen, onIntent, onIntentEnd }: GameCardProps)
         />
       ) : null}
       {game.overlay ? <img className={styles.overlay} src={game.overlay} alt="" loading="lazy" decoding="async" width={400} height={428} /> : null}
+      {meta ? <span className={styles.meta}>{meta}</span> : null}
       <span className={styles.bar}>
         <span className={styles.name}>{name}</span>
-        {meta ? <span className={styles.meta}>{meta}</span> : null}
       </span>
     </>
   );
