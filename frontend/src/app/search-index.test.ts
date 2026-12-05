@@ -71,3 +71,14 @@ describe("buildSearchEntries", () => {
     }
   });
 });
+
+describe("jeux autonomes dans la recherche", () => {
+  it("marque les jeux HTML hors de l'application pour qu'ils s'ouvrent par une vraie navigation", () => {
+    const entries = buildSearchEntries((key) => key, (key) => key);
+    for (const game of playableGames) {
+      const found = entries.find((candidate) => candidate.id === `game-${game.id}`);
+      expect(found?.external ?? false).toBe(game.availability !== "react");
+    }
+    expect(entries.some((candidate) => candidate.external && candidate.to.startsWith("/games/"))).toBe(true);
+  });
+});

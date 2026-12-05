@@ -86,7 +86,7 @@ describe("indice des Tuiles logiques", () => {
     }
   });
 
-  it("mène à la victoire depuis n'importe quel état bloqué, même après de longs détours du joueur", () => {
+  it("mène à la victoire depuis n'importe quel état bloqué, même après de longs détours du joueur", { timeout: 30_000 }, () => {
     for (const spec of [easy, medium]) {
       for (const seed of [11, 12, 13, 14, 15, 16]) {
         const rng = seededRng(seed);

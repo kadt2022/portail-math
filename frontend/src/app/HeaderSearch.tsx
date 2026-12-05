@@ -35,7 +35,11 @@ export function HeaderSearch() {
 
   function openEntry(target: SearchEntry | undefined) {
     if (!target) return;
-    navigate(target.to);
+    if (target.external) {
+      window.location.assign(target.to);
+    } else {
+      navigate(target.to);
+    }
     setQuery("");
     setOpen(false);
     inputRef.current?.blur();

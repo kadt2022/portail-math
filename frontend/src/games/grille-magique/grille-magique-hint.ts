@@ -1,8 +1,11 @@
 // Indice des Tuiles logiques : aide d'interface, sans effet sur les règles ni sur le score.
-// Il cherche le plus court chemin vers une grille gagnante (case vide au centre et toutes les opérations justes) depuis
-// l'état réel du joueur, quel qu'il soit, puis désigne le premier coup de ce chemin : suivre l'indice à chaque étape
-// mène donc toujours à la solution, sans tourner en rond. Toute position atteinte par des déplacements légaux depuis la
-// grille de départ est résoluble (les déplacements sont réversibles), donc un chemin existe toujours.
+// Il connaît, pour chaque position possible de la grille, le nombre de coups qui la séparent d'une grille gagnante
+// (case vide au centre et toutes les opérations justes), puis désigne un coup qui rapproche d'un cran. Suivre l'indice à
+// chaque étape mène donc toujours à la solution, depuis n'importe quel état, sans tourner en rond. Toute position atteinte
+// par des déplacements légaux depuis la grille de départ est résoluble (les déplacements sont réversibles).
+//
+// La table des distances est construite une seule fois par grille (environ 180 000 positions) puis réutilisée : le premier
+// indice d'une partie prend une fraction de seconde, les suivants sont instantanés.
 
 import {
   CENTER_INDEX,
@@ -22,25 +25,36 @@ export type Hint =
   /** La partie est terminée. */
   | { kind: "done" };
 
-// Une position est codée en un entier à 9 chiffres (0 = case vide) : une table de recherche suffit pour explorer les
-// 181 440 positions possibles en quelques dizaines de millisecondes.
+// Une position est codée en un entier à 9 chiffres : le chiffre de la case i vaut la tuile qui s'y trouve (0 = case vide).
+const POW = [1, 10, 100, 1000, 10_000, 100_000, 1_000_000, 10_000_000, 100_000_000];
+
+function digitAt(code: number, index: number): number {
+  return Math.floor(code / POW[index]) % 10;
+}
+
 function encode(tiles: readonly Cell[]): number {
   let code = 0;
-  for (let i = 8; i >= 0; i--) {
-    code = code * 10 + (tiles[i] ?? 0);
+  for (let i = 0; i < 9; i++) {
+    code += (tiles[i] ?? 0) * POW[i];
   }
   return code;
 }
 
 function decode(code: number): Cell[] {
-  const tiles: Cell[] = [];
-  let rest = code;
+  return Array.from({ length: 9 }, (_, i) => digitAt(code, i) || null);
+}
+
+function blankOf(code: number): number {
   for (let i = 0; i < 9; i++) {
-    const digit = rest % 10;
-    tiles.push(digit === 0 ? null : digit);
-    rest = (rest - digit) / 10;
+    if (digitAt(code, i) === 0) return i;
   }
-  return tiles;
+  return -1;
+}
+
+/** Code de la position obtenue en glissant la tuile de la case `from` dans la case vide `blank`. */
+function slide(code: number, from: number, blank: number): number {
+  const value = digitAt(code, from);
+  return code - value * POW[from] + value * POW[blank];
 }
 
 function isSolved(tiles: Cell[], gridSpec: GridSpec): boolean {
@@ -51,59 +65,70 @@ function isSolved(tiles: Cell[], gridSpec: GridSpec): boolean {
   return canPlaceCard(state) && placeCardAndValidate(state, gridSpec).result.valid;
 }
 
-/** Premier coup (case de la tuile à glisser) du plus court chemin vers une grille gagnante, ou null s'il n'y en a pas. */
-function firstMoveToSolution(start: Cell[], gridSpec: GridSpec): number | null {
-  const startCode = encode(start);
-  // Pour chaque position vue : son parent et la case de la tuile déplacée pour y arriver (parent * 16 + case).
-  const seen = new Map<number, number>([[startCode, -1]]);
-  let frontier = [startCode];
-  while (frontier.length > 0) {
-    const next: number[] = [];
-    for (const code of frontier) {
-      const tiles = decode(code);
-      const blank = tiles.indexOf(null);
-      for (const neighbour of NEIGHBORS[blank]) {
-        const moved = [...tiles];
-        moved[blank] = moved[neighbour];
-        moved[neighbour] = null;
-        const movedCode = encode(moved);
-        if (seen.has(movedCode)) {
-          continue;
-        }
-        seen.set(movedCode, code * 16 + neighbour);
-        if (isSolved(moved, gridSpec)) {
-          // On remonte jusqu'au premier pas, celui qui part de la position du joueur.
-          let current = movedCode;
-          while (true) {
-            const link = seen.get(current) as number;
-            const parent = Math.floor(link / 16);
-            if (parent === startCode) {
-              return link % 16;
-            }
-            current = parent;
-          }
-        }
-        next.push(movedCode);
+const distanceTables = new WeakMap<GridSpec, Map<number, number>>();
+
+/** Distance (en coups) de chaque position jouable à la grille gagnante la plus proche. */
+function distancesFor(gridSpec: GridSpec): Map<number, number> {
+  const cached = distanceTables.get(gridSpec);
+  if (cached) {
+    return cached;
+  }
+
+  // 1. Toutes les positions atteignables depuis la grille résolue, et celles qui sont gagnantes.
+  const seed = encode(gridSpec.canonicalTiles.map((value, index) => (index === CENTER_INDEX ? null : value)));
+  const reachable = new Set<number>([seed]);
+  const queue = [seed];
+  const goals: number[] = [];
+  for (let head = 0; head < queue.length; head++) {
+    const code = queue[head];
+    const blank = blankOf(code);
+    if (blank === CENTER_INDEX && isSolved(decode(code), gridSpec)) {
+      goals.push(code);
+    }
+    for (const neighbour of NEIGHBORS[blank]) {
+      const next = slide(code, neighbour, blank);
+      if (!reachable.has(next)) {
+        reachable.add(next);
+        queue.push(next);
       }
     }
-    frontier = next;
   }
-  return null;
+
+  // 2. Parcours à partir de toutes les grilles gagnantes à la fois : on obtient la distance de chaque position.
+  const distances = new Map<number, number>(goals.map((code) => [code, 0]));
+  const frontier = [...goals];
+  for (let head = 0; head < frontier.length; head++) {
+    const code = frontier[head];
+    const distance = distances.get(code) as number;
+    const blank = blankOf(code);
+    for (const neighbour of NEIGHBORS[blank]) {
+      const next = slide(code, neighbour, blank);
+      if (!distances.has(next)) {
+        distances.set(next, distance + 1);
+        frontier.push(next);
+      }
+    }
+  }
+
+  distanceTables.set(gridSpec, distances);
+  return distances;
 }
 
 export function getHint(state: GameState, gridSpec: GridSpec): Hint {
   if (state.status === "won") {
     return { kind: "done" };
   }
-  if (isSolved(state.tiles, gridSpec)) {
+  const code = encode(state.tiles);
+  const blank = state.tiles.indexOf(null);
+  const distances = distancesFor(gridSpec);
+  const distance = distances.get(code);
+  if (distance === 0) {
     return { kind: "center" };
   }
-  const blank = state.tiles.indexOf(null);
-  const index = firstMoveToSolution(state.tiles, gridSpec);
-  if (index === null) {
-    // Ne devrait jamais arriver (toute grille jouée est résoluble) : on retombe sur un voisin de la case vide.
-    const fallback = NEIGHBORS[blank].find((candidate) => state.tiles[candidate] !== null) ?? NEIGHBORS[blank][0];
-    return { kind: "move", index: fallback, value: state.tiles[fallback] as number, row: Math.floor(blank / 3) + 1, col: (blank % 3) + 1 };
-  }
+
+  // Le coup qui rapproche d'un cran de la grille gagnante ; à défaut (position hors table, ce qui ne devrait pas arriver),
+  // n'importe quelle tuile voisine de la case vide.
+  const movable = NEIGHBORS[blank].filter((candidate) => state.tiles[candidate] !== null);
+  const index = movable.find((candidate) => distance !== undefined && distances.get(slide(code, candidate, blank)) === distance - 1) ?? movable[0];
   return { kind: "move", index, value: state.tiles[index] as number, row: Math.floor(blank / 3) + 1, col: (blank % 3) + 1 };
 }

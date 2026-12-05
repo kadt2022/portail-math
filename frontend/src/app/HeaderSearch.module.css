@@ -54,10 +54,11 @@
   margin: 0;
   padding: 6px;
   list-style: none;
-  border: 1px solid var(--pm-line);
+  border: 1px solid #dfe5f1;
   border-radius: var(--pm-radius-md);
   background: #fff;
-  color: var(--pm-ink);
+  /* Texte sombre fixe : la liste est blanche dans tous les thèmes (le thème Bibliothèque éclaircit --pm-ink). */
+  color: #0c1230;
   box-shadow: var(--pm-shadow-lg);
 }
 
@@ -75,8 +76,8 @@
 }
 
 .optionActive {
-  background: var(--pm-accent-soft);
-  color: var(--pm-brand-dark);
+  background: #e8eefc;
+  color: #12305a;
 }
 
 .optionLabel {
@@ -91,14 +92,14 @@
   padding: 2px 9px;
   border-radius: 999px;
   background: #eef2f8;
-  color: var(--pm-ink-soft);
+  color: #4a5a6e;
   font-size: 12px;
   font-weight: 700;
 }
 
 .empty {
   padding: 14px 12px;
-  color: var(--pm-ink-soft);
+  color: #4a5a6e;
   font-size: 14px;
 }
 

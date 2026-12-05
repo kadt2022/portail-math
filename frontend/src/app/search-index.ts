@@ -14,6 +14,8 @@ export interface SearchEntry {
   group: SearchGroup;
   /** Texte normalisé dans lequel on cherche : libellé, précision et mots-clés. */
   haystack: string;
+  /** Jeu autonome (page HTML hors de l'application React) : il s'ouvre par une vraie navigation, pas par le routeur. */
+  external?: boolean;
 }
 
 type Translate = (key: string) => string;
@@ -38,7 +40,10 @@ export function buildSearchEntries(tCommon: Translate, tGames: Translate): Searc
     entry(`course-${course.id}`, course.route, tCommon(course.labelKey), "courses", "mathématiques cours primaire"),
   );
 
-  const games = playableGames.map((game) => entry(`game-${game.id}`, game.href, tGames(game.nameKey), "games", tGames(game.taglineKey), "jeu game"));
+  const games = playableGames.map((game) => ({
+    ...entry(`game-${game.id}`, game.href, tGames(game.nameKey), "games", tGames(game.taglineKey), "jeu game"),
+    external: game.availability !== "react",
+  }));
 
   const pages = [
     ...navigationLinks.map((link) => entry(`page-${link.to}`, link.to, tCommon(link.labelKey), "pages")),
