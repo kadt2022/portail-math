@@ -25,7 +25,7 @@
 .cardBody { flex:1; min-width:0; }
 .card h2 { margin:0 0 4px; color:var(--ink); font-size:17px; line-height:1.3; overflow-wrap:anywhere; }
 .card p { margin:0 0 10px; color:#5f6f77; font-size:13.5px; }
-.status { display:inline-block; padding:3px 10px; border-radius:999px; background:var(--pm-surface-warm,#fef3e6); color:#b85c1c; font-size:12px; font-weight:750; }
+.status { display:inline-block; padding:3px 10px; border-radius:999px; background:var(--pm-surface-warm,#eef2f8); color:#b85c1c; font-size:12px; font-weight:750; }
 .statusOn { background:#e1f6ec; color:#07714d; }
 .action { display:grid; place-items:center; flex:0 0 auto; width:40px; height:40px; border-radius:50%; background:var(--ink); color:#fff; font-size:18px; text-decoration:none; }
 /* La carte entière est cliquable via le lien. */

@@ -651,7 +651,7 @@ describe("Pages du parcours de 4e primaire", () => {
   it("propose le module 4e primaire depuis le menu de navigation", async () => {
     const user = userEvent.setup();
     renderAt("/app");
-    await user.click(screen.getByRole("button", { name: /cours primaires/i }));
+    await user.click(screen.getByRole("button", { name: /niveaux du primaire/i }));
     expect(within(screen.getByRole("group", { name: /niveaux du primaire/i })).getByRole("link", { name: /4e primaire/i })).toHaveAttribute(
       "href",
       "/app/apprentissages/primaire/4/mathematiques",

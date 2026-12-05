@@ -23,7 +23,7 @@ function movesValue() {
   return movesItem ? within(movesItem).getByRole("definition").textContent : null;
 }
 
-describe("Les Tuiles magiques", () => {
+describe("Tuiles logiques", () => {
   beforeEach(() => {
     vi.spyOn(Math, "random").mockReturnValue(0);
     // Tutoriel déjà fait : ces tests visent la grille normale, pas la grille pédagogique.
@@ -39,7 +39,7 @@ describe("Les Tuiles magiques", () => {
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(
       screen.getByText(
-        "Révèle la carte magique, puis fais glisser les tuiles pour respecter toutes les opérations. Ramène la case vide au centre et pose la carte pour valider ta grille.",
+        "Révèle la carte cachée, puis fais glisser les tuiles pour respecter toutes les opérations. Ramène la case vide au centre et pose la carte pour valider ta grille.",
       ),
     ).toBeInTheDocument();
   });
@@ -48,10 +48,10 @@ describe("Les Tuiles magiques", () => {
     const user = userEvent.setup();
     renderGame();
 
-    const hiddenCard = screen.getByRole("button", { name: "Carte magique, valeur cachée. Appuie pour la révéler." });
+    const hiddenCard = screen.getByRole("button", { name: "Carte cachée, valeur inconnue. Appuie pour la révéler." });
     await user.click(hiddenCard);
 
-    expect(screen.getByRole("button", { name: /Carte magique révélée/ })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /Carte révélée/ })).toBeInTheDocument();
     expect(movesValue()).toBe("0");
     expect(screen.queryByText("Bravo ! Toutes les égalités sont vérifiées.")).not.toBeInTheDocument();
   });
@@ -120,11 +120,11 @@ describe("Les Tuiles magiques", () => {
     renderGame();
 
     await user.click(
-      screen.getByRole("button", { name: "Carte magique, valeur cachée. Appuie pour la révéler." }),
+      screen.getByRole("button", { name: "Carte cachée, valeur inconnue. Appuie pour la révéler." }),
     );
     expect(screen.getByText("Ramène la case vide au centre pour pouvoir poser la carte.")).toBeInTheDocument();
 
-    await user.click(screen.getByRole("button", { name: /Carte magique révélée/ }));
+    await user.click(screen.getByRole("button", { name: /Carte révélée/ }));
     expect(screen.queryByText("Bravo ! Toutes les égalités sont vérifiées.")).not.toBeInTheDocument();
   });
 
@@ -141,11 +141,11 @@ describe("Les Tuiles magiques", () => {
     );
 
     await user.click(
-      screen.getByRole("button", { name: "Carte magique, valeur cachée. Appuie pour la révéler." }),
+      screen.getByRole("button", { name: "Carte cachée, valeur inconnue. Appuie pour la révéler." }),
     );
     expect(screen.getByText("La case vide est au centre : pose la carte pour valider ta grille.")).toBeInTheDocument();
 
-    await user.click(screen.getByRole("button", { name: /Carte magique révélée/ }));
+    await user.click(screen.getByRole("button", { name: /Carte révélée/ }));
 
     expect(screen.getByText("Bravo ! Toutes les égalités sont vérifiées.")).toBeInTheDocument();
     const scoreItem = screen.getAllByRole("term").map((t) => t.closest("div")).find((item) => item && within(item).queryByText("Score"));
@@ -167,9 +167,9 @@ describe("Les Tuiles magiques", () => {
     );
 
     await user.click(
-      screen.getByRole("button", { name: "Carte magique, valeur cachée. Appuie pour la révéler." }),
+      screen.getByRole("button", { name: "Carte cachée, valeur inconnue. Appuie pour la révéler." }),
     );
-    await user.click(screen.getByRole("button", { name: /Carte magique révélée/ }));
+    await user.click(screen.getByRole("button", { name: /Carte révélée/ }));
 
     expect(
       screen.getByText("Certaines égalités ne sont pas encore correctes. Continue à déplacer les tuiles."),
@@ -187,7 +187,7 @@ describe("Les Tuiles magiques", () => {
     renderGame();
     await user.click(screen.getByRole("button", { name: "Ligne 1, colonne 2, valeur 2, déplaçable vers la case vide." }));
     await user.click(screen.getByRole("button", { name: "Passer en plein écran" }));
-    expect(screen.getByRole("region", { name: "Jeu Les Tuiles magiques" }).className).toMatch(/fullscreen/);
+    expect(screen.getByRole("region", { name: "Jeu Tuiles logiques" }).className).toMatch(/fullscreen/);
     expect(movesValue()).toBe("1");
     await user.click(screen.getByRole("button", { name: "Quitter le plein écran" }));
     expect(movesValue()).toBe("1");
@@ -198,7 +198,7 @@ describe("Les Tuiles magiques", () => {
     const user = userEvent.setup();
     renderGame();
     await user.click(screen.getByRole("button", { name: "Passer en plein écran" }));
-    const region = screen.getByRole("region", { name: "Jeu Les Tuiles magiques" });
+    const region = screen.getByRole("region", { name: "Jeu Tuiles logiques" });
     expect(region.className).toMatch(/fullscreen/);
     await user.click(screen.getByRole("button", { name: "Quitter le plein écran" }));
     expect(region.className).not.toMatch(/fullscreen/);

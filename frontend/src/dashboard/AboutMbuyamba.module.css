@@ -175,7 +175,7 @@
 }
 
 .green {
-  background: linear-gradient(145deg, #1c5747 0%, #17493f 55%, #0f332b 100%);
+  background: linear-gradient(145deg, #1c5747 0%, #12305a 55%, #0f332b 100%);
 }
 
 .featureTitle {
@@ -204,7 +204,7 @@
   margin: 0 0 26px;
   padding: 20px 24px;
   border-radius: 28px 10px 28px 10px;
-  background: linear-gradient(120deg, #1c5747 0%, #17493f 55%, #0f332b 100%);
+  background: linear-gradient(120deg, #1c5747 0%, #12305a 55%, #0f332b 100%);
   box-shadow: 0 14px 30px rgb(15 51 43 / 20%);
 }
 
@@ -280,7 +280,7 @@
 }
 
 .ctaSecondary {
-  background: linear-gradient(140deg, #1c5747 0%, #17493f 55%, #0f332b 100%);
+  background: linear-gradient(140deg, #1c5747 0%, #12305a 55%, #0f332b 100%);
   box-shadow: 0 10px 22px rgb(23 73 63 / 26%);
 }
 

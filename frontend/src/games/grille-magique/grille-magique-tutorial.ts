@@ -1,4 +1,4 @@
-// Tutoriel de la première partie des Tuiles magiques (TM-02).
+// Tutoriel de la première partie des Tuiles logiques (TM-02).
 //
 // Rien ici n'est enregistré à l'avance : chaque indication est recalculée d'après l'état réel du plateau, avec les
 // vraies règles du moteur (voisinage, validation de la carte). Aucune règle n'est modifiée pour faire réussir la démonstration.
@@ -19,7 +19,7 @@ import {
 } from "./grille-magique-engine";
 
 export type TutorialStep =
-  /** La carte magique est cachée : montrer comment la révéler. */
+  /** La carte cachée est cachée : montrer comment la révéler. */
   | { kind: "reveal" }
   /** Expliquer qu'une ligne doit donner le résultat de droite (0 à 2 : ligne), puis une colonne le résultat du bas. */
   | { kind: "rows" }

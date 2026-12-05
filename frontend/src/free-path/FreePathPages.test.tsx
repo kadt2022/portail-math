@@ -49,13 +49,13 @@ describe("Parcours libre", () => {
   render(<MemoryRouter><FreePathPage /></MemoryRouter>);
     expect(fetch).not.toHaveBeenCalled(); expect(storage).not.toHaveBeenCalled(); storage.mockRestore();
  });
- it("présente le Parcours libre comme section propre, hors des cartes primaire et secondaire", () => {
+ it("présente le Parcours libre comme accès propre, hors des cartes primaire et secondaire", () => {
   window.history.pushState({}, "", "/app"); render(<AppRouter />);
-  const section = screen.getByRole("region", { name: "Parcours libre" });
-  expect(within(section).getByRole("link", { name: /Explorer le parcours libre/i })).toHaveAttribute("href", "/app/parcours-libre");
-  expect(screen.getByRole("region", { name: "Parcours primaire" })).not.toContainElement(section);
-  expect(screen.getByRole("region", { name: "Choisir un parcours" })).toContainElement(section);
-  expect(screen.getByRole("region", { name: "Parcours secondaire" })).not.toContainElement(section);
+  const home = screen.getByRole("region", { name: "Choix des parcours" });
+  const link = within(home).getByRole("link", { name: /Parcours libre/i });
+  expect(link).toHaveAttribute("href", "/app/parcours-libre");
+  expect(screen.getByRole("region", { name: "Parcours primaire" })).not.toContainElement(link);
+  expect(screen.getByRole("region", { name: "Parcours secondaire" })).not.toContainElement(link);
  });
  it("un clic sur Parcours libre ouvre la page de choix et ses deux sous-menus", async () => {
   const user = userEvent.setup(); window.history.pushState({}, "", "/app"); render(<AppRouter />);
@@ -72,7 +72,7 @@ describe("Parcours libre", () => {
  });
  it("relie le tableau de bord à la page de choix puis aux deux pages, avec changement FR/EN", async () => {
   const user = userEvent.setup(); window.history.pushState({}, "", "/app"); render(<AppRouter />);
-  await user.click(screen.getByRole("link", { name: /Explorer le parcours libre/i }));
+  await user.click(within(screen.getByRole("region", { name: "Choix des parcours" })).getByRole("link", { name: /Parcours libre/i }));
   expect(window.location.pathname).toBe("/app/parcours-libre");
   await user.click(screen.getByRole("link", { name: /Ouvrir : Tests de raisonnement/ }));
   expect(window.location.pathname).toBe("/app/parcours-libre/tests");

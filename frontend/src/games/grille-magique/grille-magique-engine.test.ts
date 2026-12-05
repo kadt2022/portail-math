@@ -136,7 +136,7 @@ describe("déplacements autorisés et interdits (CA-01)", () => {
   });
 });
 
-describe("carte magique (CA-03/CA-04)", () => {
+describe("carte cachée (CA-03/CA-04)", () => {
   it("la révélation ne modifie ni le statut ni les coups", () => {
     const state = { tiles: [1, 2, 3, 4, 5, 6, 7, 8, null], cardRevealed: false, moves: 3, status: "playing" as const };
     const next = revealCard(state);

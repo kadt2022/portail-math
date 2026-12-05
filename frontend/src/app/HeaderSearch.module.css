@@ -1,0 +1,123 @@
+.search {
+  position: relative;
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  max-width: 560px;
+  margin-inline: auto;
+}
+
+.icon {
+  position: absolute;
+  left: 16px;
+  color: #c9d2ee;
+  pointer-events: none;
+}
+
+.search input {
+  width: 100%;
+  height: 44px;
+  padding: 0 16px 0 44px;
+  border: 1px solid rgb(255 255 255 / 22%);
+  border-radius: 999px;
+  background: rgb(255 255 255 / 9%);
+  color: #fff;
+  font: inherit;
+  font-size: 15px;
+}
+
+/* Indicateurs natifs du navigateur (croix, flèche) : on garde un champ uniforme ; Échap efface la saisie. */
+.search input::-webkit-search-cancel-button,
+.search input::-webkit-search-decoration,
+.search input::-webkit-calendar-picker-indicator {
+  display: none;
+  appearance: none;
+}
+
+.search input::placeholder {
+  color: #c2cbe6;
+}
+
+.search input:focus-visible {
+  border-color: rgb(255 255 255 / 55%);
+  outline: 3px solid #ff5b10;
+  outline-offset: 2px;
+  background: rgb(255 255 255 / 14%);
+}
+
+.list {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  z-index: 60;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  border: 1px solid #dfe5f1;
+  border-radius: var(--pm-radius-md);
+  background: #fff;
+  /* Texte sombre fixe : la liste est blanche dans tous les thèmes (le thème Bibliothèque éclaircit --pm-ink). */
+  color: #0c1230;
+  box-shadow: var(--pm-shadow-lg);
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.optionActive {
+  background: #e8eefc;
+  color: #12305a;
+}
+
+.optionLabel {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.optionGroup {
+  flex: 0 0 auto;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #eef2f8;
+  color: #4a5a6e;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.empty {
+  padding: 14px 12px;
+  color: #4a5a6e;
+  font-size: 14px;
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Téléphone : l'en-tête n'a pas la place ; la navigation passe par le menu latéral. */
+@media (max-width: 680px) {
+  .search {
+    display: none;
+  }
+}

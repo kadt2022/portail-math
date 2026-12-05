@@ -188,7 +188,7 @@ export interface TurboPulsePlayerProps {
   pageHeading?: boolean;
 }
 
-// Lecteur de Turbo Pulse, utilisé dans la page « Jeux » (comme les Tuiles magiques) et sur sa page autonome.
+// Lecteur de Turbo Pulse, utilisé dans la page « Jeux » (comme les Tuiles logiques) et sur sa page autonome.
 // L'état de la partie vit ici : passer du mode normal au plein écran ne recrée jamais Phaser.
 export function TurboPulsePlayer({
   fullscreen = false,

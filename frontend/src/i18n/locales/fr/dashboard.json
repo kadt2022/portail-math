@@ -58,9 +58,9 @@
     "heading": "À découvrir bientôt"
   },
   "home": {
-    "title": "Choisir un parcours",
+    "title": "Choisis ta classe",
     "start": "Commencer",
-    "description": "Sélectionne ton niveau pour commencer ou reprendre ton apprentissage.",
+    "description": "Accède directement à tes cours, jeux et activités.",
     "primary": {
       "title": "Parcours primaire",
       "description": "Des bases solides pour bien grandir en mathématiques.",
@@ -74,32 +74,8 @@
     "secondary": {
       "title": "Parcours secondaire",
       "description": "Des notions avancées pour préparer ton avenir.",
-      "level1": "1re secondaire",
-      "level2": "2e secondaire",
-      "level3": "3e secondaire",
-      "level4": "4e secondaire",
-      "level5": "5e secondaire",
-      "level6": "6e secondaire"
-    },
-    "welcome": {
-      "eyebrow": "Bienvenue sur Mbuyamba",
-      "title": "Apprendre en s’amusant",
-      "description": "Des cours, des jeux et des défis pour progresser en mathématiques du primaire au secondaire.",
-      "cta": "Découvrir Mbuyamba"
-    },
-    "features": {
-      "library": {
-        "title": "Apprendre et explorer la bibliothèque",
-        "description": "Des parcours organisés par classe, des livres numériques, des fiches et des ressources pour avancer progressivement et consolider les notions essentielles."
-      },
-      "play": {
-        "title": "Apprendre aussi en jouant",
-        "description": "Les mathématiques deviennent des aventures, des défis et des situations à résoudre."
-      },
-      "progress": {
-        "title": "Comprendre ses progrès",
-        "description": "Visualise ce que tu as déjà accompli, ce qu’il te reste à apprendre et les défis à relever."
-      }
+      "soon": "Bientôt disponible",
+      "range": "De la 1re à la 6e secondaire"
     },
     "games": {
       "eyebrow": "Jeux éducatifs",
@@ -113,6 +89,25 @@
       "title": "Révise et teste tes connaissances",
       "description": "Des questions, des corrections et un suivi de tes résultats.",
       "cta": "Commencer"
+    },
+    "greeting": "Bonjour !",
+    "greetingSub": "Prêt(e) à apprendre, jouer et progresser ?",
+    "quick": {
+      "games": {
+        "title": "Jeux éducatifs",
+        "description": "Apprends en t’amusant."
+      },
+      "freePath": {
+        "title": "Parcours libre",
+        "description": "Explore, découvre et pratique."
+      },
+      "progress": {
+        "title": "Ma progression",
+        "description": "Suis tes résultats et tes défis."
+      }
+    },
+    "heroCta": {
+      "games": "Découvrir les jeux"
     }
   }
 }

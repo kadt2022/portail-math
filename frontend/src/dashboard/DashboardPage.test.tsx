@@ -10,10 +10,9 @@ function renderDashboard() {
 }
 
 describe("Tableau de bord", () => {
-  it("présente un seul titre principal et les deux parcours", () => {
+  it("présente les deux parcours sans l’ancien titre introductif", () => {
     renderDashboard();
-    expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
-    expect(screen.getByRole("heading", { level: 1, name: "Choisir un parcours" })).toBeInTheDocument();
+    expect(screen.queryByRole("heading", { level: 1, name: "Choisis ta classe" })).not.toBeInTheDocument();
     expect(screen.getByRole("heading", { name: "Parcours primaire" })).toBeInTheDocument();
     expect(screen.getByRole("heading", { name: "Parcours secondaire" })).toBeInTheDocument();
   });
@@ -33,17 +32,27 @@ describe("Tableau de bord", () => {
     const primary=screen.getByRole("region", { name: "Parcours primaire" });
     const secondary=screen.getByRole("region", { name: "Parcours secondaire" });
     expect(primary.querySelectorAll('[aria-disabled="true"]')).toHaveLength(2);
-    expect(secondary.querySelectorAll('[aria-disabled="true"]')).toHaveLength(6);
+    expect(secondary.querySelectorAll('[aria-disabled="true"]')).toHaveLength(1);
     expect(within(secondary).queryByRole("link")).not.toBeInTheDocument();
-    expect(within(secondary).getAllByText("À venir")).toHaveLength(6);
+    expect(within(secondary).getByText("Bientôt disponible")).toBeInTheDocument();
+    expect(within(secondary).getByText("De la 1re à la 6e secondaire")).toBeInTheDocument();
   });
 
-  it("ouvre la présentation, la bibliothèque, les jeux, la progression et l'EXETAT", () => {
+  it("accueille sans prénom ni compte et propose les jeux", () => {
     renderDashboard();
-    expect(screen.getByRole("link", { name: /découvrir mbuyamba/i })).toHaveAttribute("href", "/a-propos");
-    expect(screen.getByRole("link", { name: /apprendre et explorer la bibliothèque/i })).toHaveAttribute("href", "/bibliotheque");
-    expect(screen.getByRole("link", { name: /apprendre aussi en jouant/i })).toHaveAttribute("href", "/jeux");
-    expect(screen.getByRole("link", { name: /comprendre ses progrès/i })).toHaveAttribute("href", "/progression");
+    expect(screen.getByText("Prêt(e) à apprendre, jouer et progresser ?")).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Découvrir les jeux" })).toHaveAttribute("href", "/jeux");
+  });
+
+  it("ouvre les jeux, le parcours libre et la progression depuis les accès rapides", () => {
+    renderDashboard();
+    expect(screen.getByRole("link", { name: /jeux éducatifs/i })).toHaveAttribute("href", "/jeux");
+    expect(screen.getByRole("link", { name: /parcours libre/i })).toHaveAttribute("href", "/parcours-libre");
+    expect(screen.getByRole("link", { name: /ma progression/i })).toHaveAttribute("href", "/progression");
+  });
+
+  it("garde l'accès aux jeux et à l'EXETAT dans les bannières", () => {
+    renderDashboard();
     expect(screen.getByRole("link", { name: /voir les jeux/i })).toHaveAttribute("href", "/jeux");
     expect(screen.getAllByRole("link", { name: /commencer/i }).some((link) => link.getAttribute("href") === "/exetat")).toBe(true);
   });

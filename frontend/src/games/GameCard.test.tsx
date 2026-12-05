@@ -25,7 +25,7 @@ describe("GameCard", () => {
     vi.restoreAllMocks();
   });
 
-  it("ouvre Turbo Pulse dans la page, sans plein écran ni navigation, comme les Tuiles magiques", async () => {
+  it("ouvre Turbo Pulse dans la page, sans plein écran ni navigation, comme les Tuiles logiques", async () => {
     const requestFullscreen = vi.fn().mockResolvedValue(undefined);
     document.documentElement.requestFullscreen = requestFullscreen;
     const onOpen = vi.fn();

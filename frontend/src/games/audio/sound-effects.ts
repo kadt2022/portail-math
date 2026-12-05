@@ -12,7 +12,7 @@ export type SoundEffect =
   | "intrusion"
   | "levelComplete"
   | "levelFailed"
-  // Les Tuiles magiques : sons doux et cristallins, accordés à un jeu de réflexion.
+  // Tuiles logiques : sons doux et cristallins, accordés à un jeu de réflexion.
   | "tileSlide"
   | "tileBlocked"
   | "cardReveal"
@@ -156,7 +156,7 @@ const effects: Record<SoundEffect, (context: Context, output: AudioNode, when: n
     [392, 329.63, 261.63].forEach((note, index) => tone(context, output, when + index * 0.16, "triangle", note, note * 0.97, 0.26, 0.18));
   },
 
-  // --- Les Tuiles magiques ---
+  // --- Tuiles logiques ---
   // Tuile qui glisse : un léger souffle et un petit « toc » de bois.
   tileSlide(context, output, when) {
     burst(context, output, when, "bandpass", 900, 2600, 0.09, 0.07);
@@ -167,7 +167,7 @@ const effects: Record<SoundEffect, (context: Context, output: AudioNode, when: n
     tone(context, output, when, "sine", 170, 115, 0.12, 0.16);
     burst(context, output, when, "lowpass", 600, 200, 0.06, 0.05);
   },
-  // Carte magique révélée : une pluie de notes claires qui monte, avec un scintillement.
+  // Carte révélée : une pluie de notes claires qui monte, avec un scintillement.
   cardReveal(context, output, when) {
     [1046.5, 1318.5, 1568, 2093, 2637].forEach((note, index) => tone(context, output, when + index * 0.05, "sine", note, note, 0.32, 0.1, 0.004));
     burst(context, output, when, "highpass", 6000, 9000, 0.55, 0.035);

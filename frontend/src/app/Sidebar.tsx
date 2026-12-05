@@ -103,7 +103,7 @@ export function Sidebar({ open, collapsed, onExpand, onNavigate, navId, theme }:
               </button>
 
               {primaryOpen && !collapsed ? (
-                <div className={styles.coursePanel}>
+                <div className={styles.coursePanel} role="group" aria-label={t("courseNavigation.primaryLevels")}>
                   {PRIMARY_COURSES.map((course) => {
                     const selected = location.pathname === course.route;
                     return (

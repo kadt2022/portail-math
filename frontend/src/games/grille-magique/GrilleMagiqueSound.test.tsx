@@ -4,7 +4,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import { GrilleMagiqueGame } from "./GrilleMagiqueGame";
 
-// Le son des Tuiles magiques passe par le crochet commun du lecteur : on le remplace par un espion pour vérifier quel effet part
+// Le son des Tuiles logiques passe par le crochet commun du lecteur : on le remplace par un espion pour vérifier quel effet part
 // à chaque geste de l'enfant, et quand la musique doit jouer.
 const { sound, hookCalls } = vi.hoisted(() => ({
   sound: { play: vi.fn(), toggleMuted: vi.fn(), muted: false },
@@ -32,7 +32,7 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 
-describe("Tuiles magiques : sons", () => {
+describe("Tuiles logiques : sons", () => {
   it("chaque geste a son effet : carte révélée, tuile qui glisse, indice, carte posée et grille réussie", async () => {
     const user = userEvent.setup();
     render(<GrilleMagiqueGame tutorial="auto" />);
@@ -67,10 +67,10 @@ describe("Tuiles magiques : sons", () => {
   it("carte touchée alors que le centre n'est pas libre : un coup feutré, rien ne bouge", async () => {
     const user = userEvent.setup();
     render(<GrilleMagiqueGame />);
-    const card = screen.getByRole("button", { name: /Carte magique, valeur cachée/ });
+    const card = screen.getByRole("button", { name: /Carte cachée, valeur inconnue/ });
     await user.click(card);
     sound.play.mockClear();
-    await user.click(screen.getByRole("button", { name: /Carte magique révélée/ }));
+    await user.click(screen.getByRole("button", { name: /Carte révélée/ }));
     // Avec la grille fixée par le test, la case vide n'est pas au centre au départ.
     expect(effects()).toEqual(["tileBlocked"]);
   });

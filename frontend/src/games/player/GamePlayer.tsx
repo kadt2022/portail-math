@@ -88,7 +88,7 @@ export interface PlayerHowToStep {
 export interface GamePlayerProps {
   /** Élément racine du lecteur : le jeu le garde pour y placer ses propres calques (tutoriel, effets). */
   rootRef: RefObject<HTMLDivElement | null>;
-  /** Nom accessible de la région (ex. « Jeu Les Tuiles magiques »). */
+  /** Nom accessible de la région (ex. « Jeu Tuiles logiques »). */
   label: string;
   /** Titre visible dans l'en-tête ; absent : pas de titre (la page en a déjà un). */
   title?: string;
