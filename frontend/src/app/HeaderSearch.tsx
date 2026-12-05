@@ -109,6 +109,13 @@ export function HeaderSearch() {
                 // mouseDown garde le focus sur le champ : le clic n'est pas annulé par la fermeture au blur.
                 onMouseDown={(event) => event.preventDefault()}
                 onClick={() => openEntry(result)}
+                // Le focus reste dans le champ (combobox) ; cet écouteur couvre aussi un focus qui atterrirait sur l'option.
+                onKeyDown={(event) => {
+                  if (event.key === "Enter" || event.key === " ") {
+                    event.preventDefault();
+                    openEntry(result);
+                  }
+                }}
               >
                 <span className={styles.optionLabel}>{result.label}</span>
                 <span className={styles.optionGroup}>{t(`headerSearch.groups.${result.group}`)}</span>
