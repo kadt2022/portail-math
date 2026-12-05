@@ -23,13 +23,13 @@ function renderGame(props: GrilleMagiqueGameProps = {}) {
   return render(<GrilleMagiqueGame {...props} />);
 }
 
-describe("Tuiles magiques : interface jouable", () => {
+describe("Tuiles logiques : interface jouable", () => {
   it("affiche le véritable puzzle 3 × 3 avec ses opérations, résultats de lignes et de colonnes, case vide et carte", () => {
     renderGame();
-    // Huit tuiles, une case vide, six résultats (3 lignes + 3 colonnes), une carte magique.
+    // Huit tuiles, une case vide, six résultats (3 lignes + 3 colonnes), une carte cachée.
     expect(screen.getAllByRole("button", { name: /Ligne \d, colonne \d, valeur \d/ })).toHaveLength(8);
     expect(screen.getByLabelText(/Case vide/)).toBeInTheDocument();
-    expect(screen.getByRole("button", { name: /Carte magique, valeur cachée/ })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /Carte cachée, valeur inconnue/ })).toBeInTheDocument();
     expect(screen.getAllByText("=").length).toBeGreaterThanOrEqual(6);
   });
 
@@ -104,7 +104,7 @@ describe("Tuiles magiques : interface jouable", () => {
     await user.click(screen.getByRole("button", { name: "Ligne 1, colonne 2, valeur 2, déplaçable vers la case vide." }));
     expect(stat("Déplacements")).toBe("1");
     rerender(<GrilleMagiqueGame fullscreen onFullscreenChange={vi.fn()} />);
-    expect(screen.getByRole("region", { name: "Jeu Les Tuiles magiques" }).className).toMatch(/fullscreen/);
+    expect(screen.getByRole("region", { name: "Jeu Tuiles logiques" }).className).toMatch(/fullscreen/);
     expect(stat("Déplacements")).toBe("1");
     rerender(<GrilleMagiqueGame onFullscreenChange={vi.fn()} />);
     expect(stat("Déplacements")).toBe("1");
@@ -236,10 +236,10 @@ describe("Tuiles magiques : interface jouable", () => {
   it("pause : les tuiles, la carte et l'indice sont bloqués ; Reprendre rend le plateau", async () => {
     const user = userEvent.setup();
     renderGame();
-    const board = within(screen.getByRole("region", { name: "Jeu Les Tuiles magiques" }));
+    const board = within(screen.getByRole("region", { name: "Jeu Tuiles logiques" }));
     await user.click(screen.getByRole("button", { name: "Pause" }));
     expect(board.getAllByRole("button", { name: /Ligne \d, colonne \d, valeur \d, non déplaçable\./ })).toHaveLength(8);
-    expect(screen.getByRole("button", { name: /Carte magique, valeur cachée/ })).toBeDisabled();
+    expect(screen.getByRole("button", { name: /Carte cachée, valeur inconnue/ })).toBeDisabled();
     expect(screen.getByRole("button", { name: "Demander un indice" })).toBeDisabled();
     expect(stat("Déplacements")).toBe("0");
     await user.click(screen.getByRole("button", { name: "Reprendre" }));
@@ -264,7 +264,7 @@ describe("Tuiles magiques : interface jouable", () => {
     expect(screen.queryByRole("region", { name: "Comment jouer" })).not.toBeInTheDocument();
     await user.click(screen.getByRole("button", { name: "Comment jouer" }));
     const panel = within(screen.getByRole("region", { name: "Comment jouer" }));
-    for (const title of ["Observe les sommes", "Déplace les tuiles", "Place la carte magique", "Valide et gagne"]) {
+    for (const title of ["Observe les sommes", "Déplace les tuiles", "Place la carte cachée", "Valide et gagne"]) {
       expect(panel.getByText(title)).toBeInTheDocument();
     }
     expect(panel.getByText("Chaque ligne et chaque colonne doit donner le résultat indiqué.")).toBeInTheDocument();
@@ -275,7 +275,7 @@ describe("Tuiles magiques : interface jouable", () => {
   it("neuf cases, tactile compris : toucher une tuile voisine de la case vide la déplace, une autre est ignorée", async () => {
     const user = userEvent.setup();
     renderGame();
-    const within9 = within(screen.getByRole("region", { name: "Jeu Les Tuiles magiques" }));
+    const within9 = within(screen.getByRole("region", { name: "Jeu Tuiles logiques" }));
     const blocked = within9.getByRole("button", { name: "Ligne 2, colonne 2, valeur 3, non déplaçable." });
     expect(blocked).toBeDisabled();
     // Évènements tactiles : un toucher produit pointerdown puis click.
@@ -289,8 +289,8 @@ describe("Tuiles magiques : interface jouable", () => {
     renderGame();
     await user.click(screen.getByRole("button", { name: "Ligne 1, colonne 2, valeur 2, déplaçable vers la case vide." }));
     await user.click(screen.getByRole("button", { name: "Ligne 2, colonne 2, valeur 3, déplaçable vers la case vide." }));
-    await user.click(screen.getByRole("button", { name: /Carte magique, valeur cachée/ }));
-    await user.click(screen.getByRole("button", { name: /Carte magique révélée/ }));
+    await user.click(screen.getByRole("button", { name: /Carte cachée, valeur inconnue/ }));
+    await user.click(screen.getByRole("button", { name: /Carte révélée/ }));
     expect(screen.getByText("Bravo ! Toutes les égalités sont vérifiées.")).toBeInTheDocument();
     expect(stat("Score")).not.toBe("0");
     await user.click(screen.getByRole("button", { name: "Demander un indice" }));
@@ -315,7 +315,7 @@ const hand = () => screen.queryByTestId("tutorial-hand");
 // La main s’efface en douceur : elle reste dans la page mais n’est plus affichée (classe handShown retirée).
 const handVisible = () => /handShown/.test(hand()?.className ?? "");
 
-describe("Tuiles magiques : tutoriel de la première partie", () => {
+describe("Tuiles logiques : tutoriel de la première partie", () => {
   beforeEach(() => {
     window.localStorage.clear();
     vi.spyOn(Math, "random").mockImplementation(seededRandom());
@@ -332,20 +332,20 @@ describe("Tuiles magiques : tutoriel de la première partie", () => {
     expect(screen.getByRole("button", { name: "Revoir le tutoriel" })).toBeInTheDocument();
   });
 
-  it("commence par la carte magique : la main la désigne, elle est cachée, et l'enfant doit la toucher", () => {
+  it("commence par la carte cachée : la main la désigne, elle est cachée, et l'enfant doit la toucher", () => {
     renderGame({ tutorial: "auto" });
-    expect(screen.getByTestId("tutorial-panel")).toHaveTextContent("Touche la carte magique pour la révéler.");
+    expect(screen.getByTestId("tutorial-panel")).toHaveTextContent("Touche la carte cachée pour la révéler.");
     expect(hand()).toBeInTheDocument();
     expect(hand()).toHaveAttribute("aria-hidden", "true");
-    expect(target()).toBe(screen.getByRole("button", { name: /Carte magique, valeur cachée/ }));
+    expect(target()).toBe(screen.getByRole("button", { name: /Carte cachée, valeur inconnue/ }));
     // La main ne fait rien à la place de l'enfant : la carte est toujours cachée.
-    expect(screen.getByRole("button", { name: /Carte magique, valeur cachée/ })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /Carte cachée, valeur inconnue/ })).toBeInTheDocument();
   });
 
   it("explique une ligne puis une colonne, avec le bouton « J’ai compris », avant le premier déplacement", async () => {
     const user = userEvent.setup();
     renderGame({ tutorial: "on" });
-    await user.click(screen.getByRole("button", { name: /Carte magique, valeur cachée/ }));
+    await user.click(screen.getByRole("button", { name: /Carte cachée, valeur inconnue/ }));
     expect(screen.getByTestId("tutorial-panel")).toHaveTextContent("Chaque ligne doit donner le résultat indiqué à droite.");
     // La main pointe le bouton « J’ai compris » (la vraie action) ; la ligne est entourée d'un cadre, et aucun résultat n'est désigné comme cliquable.
     expect(target()).toHaveTextContent("J’ai compris");
@@ -360,9 +360,9 @@ describe("Tuiles magiques : tutoriel de la première partie", () => {
     const user = userEvent.setup();
     renderGame({ tutorial: "auto" });
 
-    // 1. Révéler la carte magique.
+    // 1. Révéler la carte cachée.
     await user.click(target() as HTMLElement);
-    expect(screen.getByRole("button", { name: /Carte magique révélée/ })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /Carte révélée/ })).toBeInTheDocument();
     // 2. Comprendre le plateau : une ligne, une colonne.
     await user.click(screen.getByRole("button", { name: "J’ai compris" }));
     await user.click(screen.getByRole("button", { name: "J’ai compris" }));
@@ -382,8 +382,8 @@ describe("Tuiles magiques : tutoriel de la première partie", () => {
     expect(moves).toBeLessThanOrEqual(6);
 
     // 5. La case vide est au centre : la main montre la carte, l'enfant la pose.
-    expect(screen.getByTestId("tutorial-panel")).toHaveTextContent("La case vide est au centre : touche la carte magique pour la poser.");
-    expect(target()).toBe(screen.getByRole("button", { name: /Carte magique révélée/ }));
+    expect(screen.getByTestId("tutorial-panel")).toHaveTextContent("La case vide est au centre : touche la carte cachée pour la poser.");
+    expect(target()).toBe(screen.getByRole("button", { name: /Carte révélée/ }));
     await user.click(target() as HTMLElement);
 
     // 6. Victoire déclarée par le vrai moteur : message de fête, score, niveau suivant.
@@ -428,7 +428,7 @@ describe("Tuiles magiques : tutoriel de la première partie", () => {
     expect(stat("Déplacements")).toBe("1");
 
     await user.click(screen.getByRole("button", { name: "Revoir le tutoriel" }));
-    expect(screen.getByTestId("tutorial-panel")).toHaveTextContent("Touche la carte magique pour la révéler.");
+    expect(screen.getByTestId("tutorial-panel")).toHaveTextContent("Touche la carte cachée pour la révéler.");
     expect(hand()).toBeInTheDocument();
     expect(stat("Déplacements")).toBe("0");
     expect(stat("Niveau")).toBe("1");
@@ -440,7 +440,7 @@ describe("Tuiles magiques : tutoriel de la première partie", () => {
     await user.click(target() as HTMLElement);
     await user.click(screen.getByRole("button", { name: "J’ai compris" }));
     await user.click(screen.getByRole("button", { name: "Recommencer avec une nouvelle grille" }));
-    expect(screen.getByTestId("tutorial-panel")).toHaveTextContent("Touche la carte magique pour la révéler.");
+    expect(screen.getByTestId("tutorial-panel")).toHaveTextContent("Touche la carte cachée pour la révéler.");
     await user.click(screen.getByRole("button", { name: "Moyen" }));
     expect(screen.queryByTestId("tutorial-panel")).not.toBeInTheDocument();
     expect(handVisible()).toBe(false);
