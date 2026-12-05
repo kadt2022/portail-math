@@ -38,7 +38,7 @@ function formatElapsed(totalSeconds: number): string {
 
 const HINT_DURATION_MS = 5000;
 
-// Musique d'ambiance des Tuiles magiques : téléchargée seulement à l'ouverture du jeu. Elle est mixée un peu plus doucement que
+// Musique d'ambiance des Tuiles logiques : téléchargée seulement à l'ouverture du jeu. Elle est mixée un peu plus doucement que
 // celle de Turbo Pulse : un volume de 30 % la place au même niveau d'écoute, discret.
 const loadAmbiance = () => import("../../assets/grille-magique/tuiles-magiques-ambiance.mp3");
 const AMBIANCE_VOLUME = 0.3;
@@ -74,7 +74,7 @@ export interface GrilleMagiqueGameProps {
   tutorial?: "auto" | "on" | "off";
 }
 
-// Interface jouable des Tuiles magiques. Le moteur (grille-magique-engine) est inchangé : ce composant n'en modifie
+// Interface jouable des Tuiles logiques. Le moteur (grille-magique-engine) est inchangé : ce composant n'en modifie
 // aucune règle. L'état de la partie vit ici : passer du mode normal au plein écran ne remonte pas le composant, donc rien n'est perdu.
 export function GrilleMagiqueGame({
   fullscreen = false,
@@ -86,7 +86,7 @@ export function GrilleMagiqueGame({
   tutorial = "off",
 }: GrilleMagiqueGameProps) {
   const { t } = useTranslation("games");
-  // Chargeur commun : Tuiles magiques n'attend aucune ressource (jeu en HTML, musique qui arrive pendant la partie) ; il
+  // Chargeur commun : Tuiles logiques n'attend aucune ressource (jeu en HTML, musique qui arrive pendant la partie) ; il
   // est prêt dès son montage.
   const loading = useGameLoading();
   useEffect(() => {

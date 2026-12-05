@@ -57,12 +57,12 @@ describe("Routeur du portail React", () => {
 
   it("affiche le tableau de bord sur /app", () => {
     renderAt("/app");
-    expect(screen.getByRole("heading", { level: 1, name: /choisir un parcours/i })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Parcours primaire" })).toBeInTheDocument();
   });
 
   it("présente le mode d'emploi complet sur la page principale", () => {
     renderAt("/app");
-    const howTo = screen.getByRole("region", { name: "Comment utiliser Mbuyamba ?" });
+    const howTo = screen.getByRole("region", { name: "Comment utiliser Yamba Academy ?" });
     expect(within(howTo).getAllByRole("article")).toHaveLength(4);
     for (const title of ["Choisis ton parcours", "Découvre et comprends", "Exerce-toi et joue", "Progresse à ton rythme"]) {
       expect(within(howTo).getByRole("heading", { level: 3, name: title })).toBeInTheDocument();
@@ -74,7 +74,7 @@ describe("Routeur du portail React", () => {
     renderAt("/app/a-propos");
     expect(screen.getByRole("heading", { level: 1, name: "Une autre façon d'apprendre" })).toBeInTheDocument();
     expect(screen.getByRole("heading", { name: "Construire l'école de demain, aujourd'hui" })).toBeInTheDocument();
-    expect(screen.queryByRole("region", { name: "Comment utiliser Mbuyamba ?" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("region", { name: "Comment utiliser Yamba Academy ?" })).not.toBeInTheDocument();
     const nav = screen.getByRole("navigation", { name: /navigation principale/i });
     expect(within(nav).getByRole("link", { name: "À propos" })).toHaveAttribute("href", "/app/a-propos");
   });
@@ -190,7 +190,7 @@ describe("Routeur du portail React", () => {
     // les hrefs générés par la navigation.
     const nav = screen.getByRole("navigation", { name: /navigation principale/i });
 
-    expect(within(nav).getByRole("link", { name: /tableau de bord/i })).toHaveAttribute(
+    expect(within(nav).getByRole("link", { name: /^accueil$/i })).toHaveAttribute(
       "href",
       "/app",
     );
@@ -199,7 +199,7 @@ describe("Routeur du portail React", () => {
       "href",
       "/app/bibliotheque",
     );
-    expect(within(nav).getByRole("link", { name: /^ma progression$/i })).toHaveAttribute(
+    expect(within(nav).getByRole("link", { name: /^mes progrès$/i })).toHaveAttribute(
       "href",
       "/app/progression",
     );

@@ -5,7 +5,7 @@ import { useTranslation } from "react-i18next";
 import { LanguageSwitcher } from "../components/LanguageSwitcher";
 import { GamesHeaderSearch } from "../games/GamesHeaderSearch";
 import { useSyncDocumentLanguage } from "../i18n/useSyncDocumentLanguage";
-import { CourseNavigation } from "./CourseNavigation";
+import { HeaderSearch } from "./HeaderSearch";
 import { Sidebar } from "./Sidebar";
 import styles from "./AppLayout.module.css";
 
@@ -120,8 +120,8 @@ export function AppLayout() {
           </span>
         </Link>
 
-        {/* Page Jeux : une grande recherche centrale remplace les liens de cours (toujours dans le menu principal ☰). */}
-        {space === "games" ? <GamesHeaderSearch /> : <CourseNavigation />}
+        {/* Recherche centrale : celle des jeux filtre le catalogue ; ailleurs, la recherche ouvre un cours, un jeu ou une page. */}
+        {space === "games" ? <GamesHeaderSearch /> : <HeaderSearch />}
 
         <LanguageSwitcher />
 

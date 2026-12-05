@@ -45,8 +45,8 @@
   --pm-header-hover: rgb(255 255 255 / 12%);
   --pm-header-control-bg: rgb(255 255 255 / 8%);
   --pm-header-control-border: rgb(255 255 255 / 24%);
-  --pm-header-language-active-bg: #f3f8ff;
-  --pm-header-language-active-ink: #23496c;
+  --pm-header-language-active-bg: #ffffff;
+  --pm-header-language-active-ink: #0c1230;
   position: relative;
   flex: 0 0 auto;
   z-index: 50;
@@ -56,9 +56,16 @@
   height: var(--pm-topbar);
   padding: 0 clamp(14px, 3vw, 24px);
   border-bottom: 1px solid rgb(255 255 255 / 12%);
-  background: linear-gradient(110deg, #182c50 0%, #24476d 54%, #246b75 100%);
+  background: #151337;
   color: #fff;
-  box-shadow: 0 4px 18px rgb(18 40 62 / 12%);
+  box-shadow: 0 4px 18px rgb(12 18 48 / 18%);
+}
+
+/* Ordinateur et tablette : même bleu nuit que le menu vertical (les habillages Jeux et Bibliothèque, plus bas, gardent le leur). */
+@media (min-width: 900px) {
+  .header {
+    background: #0b1c3f;
+  }
 }
 
 .header :is(a, button):focus-visible {
@@ -165,7 +172,7 @@
   margin-top: 8px;
   padding: 18px clamp(16px, 3vw, 36px);
   border-top: 1px solid rgb(255 255 255 / 8%);
-  background: linear-gradient(135deg, #353a38 0%, #292e2c 52%, #1d211f 100%);
+  background: #0c1230;
   color: rgb(255 255 255 / 74%);
 }
 
@@ -416,6 +423,17 @@
 /* Habillage « Games » : appliqué au seul catalogue /jeux. Les jetons --pm-* redéfinis ici
    recolorent aussi les menus déroulants de l'en-tête, sans toucher le thème global. */
 .gamesTheme {
+  /* Valeurs d'origine conservées : ces deux espaces ne suivent pas la palette commune du portail. */
+  --pm-bg: #fbf7f0;
+  --pm-brand-dark: #0f332b;
+  --pm-accent-soft: #fce3cd;
+  --pm-radius-md: 16px;
+  --pm-radius-lg: 24px;
+  --pm-shadow-sm: 0 1px 3px rgb(31 42 36 / 8%);
+  --pm-shadow-md: 0 8px 24px rgb(31 42 36 / 10%);
+  --pm-shadow-lg: 0 24px 60px rgb(15 51 43 / 22%);
+  --pm-topbar: 70px;
+  --pm-accent: #ff6415;
   --pm-surface: #171926;
   --pm-surface-warm: #1f2233;
   --pm-ink: #f2f4ff;
@@ -451,6 +469,16 @@
 
 /* Habillage « Bibliothèque » : noir comme l'espace des jeux, touches dorées. Limité au catalogue /bibliotheque. */
 .libraryTheme {
+  /* Valeurs d'origine conservées : ces deux espaces ne suivent pas la palette commune du portail. */
+  --pm-bg: #fbf7f0;
+  --pm-brand-dark: #0f332b;
+  --pm-accent-soft: #fce3cd;
+  --pm-radius-md: 16px;
+  --pm-radius-lg: 24px;
+  --pm-shadow-sm: 0 1px 3px rgb(31 42 36 / 8%);
+  --pm-shadow-md: 0 8px 24px rgb(31 42 36 / 10%);
+  --pm-shadow-lg: 0 24px 60px rgb(15 51 43 / 22%);
+  --pm-topbar: 70px;
   --pm-surface: #171926;
   --pm-surface-warm: #1f2233;
   --pm-ink: #f2f4ff;
@@ -482,6 +510,29 @@
 .libraryTheme .footer {
   border-top-color: rgb(255 255 255 / 10%);
   background: linear-gradient(135deg, #0a0b12 0%, #10111b 100%);
+}
+
+@media (max-width: 767px) {
+  .gamesTheme,
+  .libraryTheme {
+    --pm-topbar: 60px;
+  }
+}
+
+/* Largeur d'origine du menu pour ces deux espaces. Sur ordinateur, elle ne doit pas écraser le menu replié
+   (.sidebarCollapsed, 76 px) : sinon le bouton menu n'a plus d'effet. */
+@media (max-width: 899px) {
+  .gamesTheme,
+  .libraryTheme {
+    --pm-sidebar: 278px;
+  }
+}
+
+@media (min-width: 900px) {
+  .gamesTheme:not(.sidebarCollapsed),
+  .libraryTheme:not(.sidebarCollapsed) {
+    --pm-sidebar: 278px;
+  }
 }
 
 /* Jeux et Bibliothèque sur téléphone : la barre basse fixe ne doit pas masquer le pied de page. */

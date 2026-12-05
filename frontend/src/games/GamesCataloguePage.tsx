@@ -42,7 +42,7 @@ export function GamesCataloguePage() {
   const searchId = "games-search";
   const filtersId = "games-filters";
 
-  // Jeu intégré à la page (Turbo Pulse, Les Tuiles magiques). Sur ordinateur, il s'ouvre dans le lecteur de la page. Sur téléphone,
+  // Jeu intégré à la page (Turbo Pulse, Tuiles logiques). Sur ordinateur, il s'ouvre dans le lecteur de la page. Sur téléphone,
   // le lecteur occupe tout l'écran dès l'ouverture, avec sa barre, et l'écran passe en paysage : le navigateur ne permet de tourner
   // l'écran qu'en plein écran natif, demandé ici dans le geste du clic (après, il serait refusé). Le bouton Plein écran ne fait
   // ensuite que masquer la barre. Une fois ouvert, le jeu reste monté (partie conservée) jusqu’au départ de la page.

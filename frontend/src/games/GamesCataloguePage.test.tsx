@@ -144,9 +144,9 @@ describe("GamesCataloguePage", () => {
     renderPage();
     await user.click(screen.getByRole("button", { name: "Logique" }));
     const cards = screen.getAllByRole("link", { name: /^Jouer à/ });
-    // Les Tuiles magiques et Raster Puzzle, deux jeux de réflexion.
+    // Tuiles logiques et Raster Puzzle, deux jeux de réflexion.
     expect(cards).toHaveLength(2);
-    expect(cards[0]).toHaveAccessibleName("Jouer à Les Tuiles magiques");
+    expect(cards[0]).toHaveAccessibleName("Jouer à Tuiles logiques");
     expect(cards[1]).toHaveAccessibleName("Jouer à Raster Puzzle");
     expect(screen.getByRole("button", { name: "Logique" })).toHaveAttribute("aria-pressed", "true");
   });
@@ -263,7 +263,7 @@ describe("Barre basse mobile des jeux", () => {
   });
 });
 
-// --- Les Tuiles magiques jouables dans la page Jeux (ordinateur) et en plein écran immersif (téléphone) ---
+// --- Tuiles logiques jouables dans la page Jeux (ordinateur) et en plein écran immersif (téléphone) ---
 
 // Téléphone tenu en paysage (le sens imposé par défaut aux jeux) : seule la requête d'appareil répond.
 function stubDevice(immersive: boolean) {
@@ -274,12 +274,12 @@ function stubDevice(immersive: boolean) {
   }));
 }
 
-const tilesLink = () => screen.getByRole("link", { name: "Jouer à Les Tuiles magiques" });
+const tilesLink = () => screen.getByRole("link", { name: "Jouer à Tuiles logiques" });
 // Le jeu est chargé à la demande : on laisse le temps au chargement du module même sur une machine chargée.
-const gameRegion = () => screen.findByRole("region", { name: "Jeu Les Tuiles magiques" }, { timeout: 8000 });
+const gameRegion = () => screen.findByRole("region", { name: "Jeu Tuiles logiques" }, { timeout: 8000 });
 const movesOf = (region: HTMLElement) => within(region).getAllByRole("term").find((t) => t.textContent === "Déplacements")?.nextElementSibling?.textContent;
 
-describe("Les Tuiles magiques dans la page Jeux", () => {
+describe("Tuiles logiques dans la page Jeux", () => {
   afterEach(() => {
     vi.unstubAllGlobals();
     vi.restoreAllMocks();
@@ -290,7 +290,7 @@ describe("Les Tuiles magiques dans la page Jeux", () => {
     const user = userEvent.setup();
     renderPage();
     expect(tilesLink()).toHaveAttribute("href", "/jeux/grille-magique");
-    expect(screen.queryByRole("region", { name: "Jeu Les Tuiles magiques" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("region", { name: "Jeu Tuiles logiques" })).not.toBeInTheDocument();
     await user.click(tilesLink());
     expect(await gameRegion()).toBeInTheDocument();
   });
@@ -302,7 +302,7 @@ describe("Les Tuiles magiques dans la page Jeux", () => {
     await user.keyboard("{Control>}");
     await user.click(tilesLink());
     await user.keyboard("{/Control}");
-    expect(screen.queryByRole("region", { name: "Jeu Les Tuiles magiques" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("region", { name: "Jeu Tuiles logiques" })).not.toBeInTheDocument();
   });
 
   it("ordinateur : le jeu se joue dans la page, les autres jeux restent en dessous, sans quitter la page", async () => {
@@ -316,7 +316,7 @@ describe("Les Tuiles magiques dans la page Jeux", () => {
     const heading = screen.getByRole("heading", { level: 2, name: "Autres jeux du portail" });
     expect(region.compareDocumentPosition(heading) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     // Le jeu ouvert n'est plus proposé en dessous, les autres si ; la bannière de Léo laisse la place.
-    expect(screen.queryByRole("link", { name: "Jouer à Les Tuiles magiques" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("link", { name: "Jouer à Tuiles logiques" })).not.toBeInTheDocument();
     expect(screen.getAllByRole("link", { name: /^Jouer à/ }).length).toBeGreaterThan(0);
     expect(screen.getByRole("heading", { level: 1, name: "Les jeux" })).toBeInTheDocument();
     // Les 9 cases sont jouables sur place.
@@ -354,7 +354,7 @@ describe("Les Tuiles magiques dans la page Jeux", () => {
     renderPage();
     await user.click(tilesLink());
     const region = await gameRegion();
-    expect(within(region).getByTestId("tutorial-panel")).toHaveTextContent("Touche la carte magique pour la révéler.");
+    expect(within(region).getByTestId("tutorial-panel")).toHaveTextContent("Touche la carte cachée pour la révéler.");
     await user.click(within(region).getByRole("button", { name: "Passer le tutoriel" }));
     expect(within(region).queryByTestId("tutorial-panel")).not.toBeInTheDocument();
     expect(window.localStorage.getItem("mbuyamba:tuiles-magiques:tutoriel")).toBe("fait");
@@ -396,7 +396,7 @@ describe("Les Tuiles magiques dans la page Jeux", () => {
     await user.click(within(region).getByRole("button", { name: "Fermer le jeu et retrouver les autres jeux" }));
     expect(region.closest("[hidden]")).not.toBeNull();
     expect(document.querySelectorAll("[inert]")).toHaveLength(0);
-    expect(screen.getByRole("link", { name: "Jouer à Les Tuiles magiques" })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Jouer à Tuiles logiques" })).toBeInTheDocument();
     expect(screen.getAllByRole("link", { name: /^Jouer à/ }).length).toBeGreaterThan(1);
     await user.click(tilesLink());
     expect(region.closest("[hidden]")).toBeNull();
@@ -453,9 +453,9 @@ describe("Disposition lecteur, recommandations et autres jeux", () => {
     await gameRegion();
 
     // Sous le lecteur : nom, description, matière, niveau (rien d'inventé : ni likes ni compteurs).
-    const info = screen.getByRole("region", { name: "À propos de Les Tuiles magiques" });
-    expect(within(info).getByRole("heading", { level: 2, name: "Les Tuiles magiques" })).toBeInTheDocument();
-    expect(within(info).getByText(/pose la carte magique pour résoudre les égalités/)).toBeInTheDocument();
+    const info = screen.getByRole("region", { name: "À propos de Tuiles logiques" });
+    expect(within(info).getByRole("heading", { level: 2, name: "Tuiles logiques" })).toBeInTheDocument();
+    expect(within(info).getByText(/pose la carte cachée pour résoudre les égalités/)).toBeInTheDocument();
     for (const tag of ["Maths", "Primaire", "Logique"]) {
       expect(within(info).getByText(tag)).toBeInTheDocument();
     }
@@ -465,14 +465,14 @@ describe("Disposition lecteur, recommandations et autres jeux", () => {
     const recommended = within(aside).getAllByRole("link", { name: /^Jouer à/ });
     expect(recommended).toHaveLength(4);
     const recommendedNames = recommended.map((link) => link.getAttribute("aria-label"));
-    expect(recommendedNames).not.toContain("Jouer à Les Tuiles magiques");
+    expect(recommendedNames).not.toContain("Jouer à Tuiles logiques");
 
     // En dessous : « Autres jeux du portail » reprend les quatre recommandations en tête, puis le reste ; jamais le jeu ouvert.
     expect(screen.getByRole("heading", { level: 2, name: "Autres jeux du portail" })).toBeInTheDocument();
     const below = screen.getAllByRole("link", { name: /^Jouer à/ }).filter((link) => !aside.contains(link));
     const belowNames = below.map((link) => link.getAttribute("aria-label"));
     expect(belowNames.slice(0, 4)).toEqual(recommendedNames);
-    expect(belowNames).not.toContain("Jouer à Les Tuiles magiques");
+    expect(belowNames).not.toContain("Jouer à Tuiles logiques");
     expect(new Set(belowNames).size).toBe(belowNames.length);
     expect(below).toHaveLength(playableGames.length - 1);
   });
@@ -487,11 +487,11 @@ describe("Disposition lecteur, recommandations et autres jeux", () => {
     const aside = screen.getByRole("complementary", { name: "À voir aussi" });
     await user.click(within(aside).getByRole("link", { name: "Jouer à Turbo Pulse" }));
     expect(await screen.findByRole("region", { name: "Turbo Pulse" }, { timeout: 8000 })).toBeInTheDocument();
-    // La disposition suit : Turbo Pulse décrit sous le lecteur, et Les Tuiles magiques redeviennent un jeu à découvrir.
+    // La disposition suit : Turbo Pulse décrit sous le lecteur, et Tuiles logiques redeviennent un jeu à découvrir.
     expect(screen.getByRole("region", { name: "À propos de Turbo Pulse" })).toBeInTheDocument();
     const asideAfter = screen.getByRole("complementary", { name: "À voir aussi" });
-    // Les Tuiles magiques redeviennent un jeu à découvrir (recommandé ou dans « Autres jeux du portail »), jamais en doublon.
-    expect(screen.getAllByRole("link", { name: "Jouer à Les Tuiles magiques" })).toHaveLength(1);
+    // Tuiles logiques redeviennent un jeu à découvrir (recommandé ou dans « Autres jeux du portail »), jamais en doublon.
+    expect(screen.getAllByRole("link", { name: "Jouer à Tuiles logiques" })).toHaveLength(1);
     expect(within(asideAfter).queryByRole("link", { name: "Jouer à Turbo Pulse" })).not.toBeInTheDocument();
   });
 
@@ -546,7 +546,7 @@ describe("Disposition lecteur, recommandations et autres jeux", () => {
     const region = await gameRegion();
     await user.click(within(region).getByRole("button", { name: "Fermer le jeu et retrouver les autres jeux" }));
     expect(screen.queryByRole("complementary", { name: "À voir aussi" })).not.toBeInTheDocument();
-    expect(screen.queryByRole("region", { name: "À propos de Les Tuiles magiques" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("region", { name: "À propos de Tuiles logiques" })).not.toBeInTheDocument();
   });
 });
 
@@ -635,7 +635,7 @@ describe("Conduire avec Léo dans la page Jeux", () => {
     expect(document.querySelectorAll("[data-phase]")).toHaveLength(1);
     await user.click(tilesLink());
     await gameRegion();
-    // Tuiles magiques est prêt dès son montage : plus aucun chargeur affiché, pas même celui de Léo, masqué.
+    // Tuiles logiques est prêt dès son montage : plus aucun chargeur affiché, pas même celui de Léo, masqué.
     expect(document.querySelectorAll("[data-phase]")).toHaveLength(0);
   });
 

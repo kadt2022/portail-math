@@ -52,6 +52,13 @@ describe("Sidebar mobile de l'en-tête", () => {
     renderLayout();
     expect(screen.getByRole("navigation", { name: /navigation principale/i })).toBeInTheDocument();
   });
+  it("remplace les liens de cours du haut par la recherche, les cours restant dans le menu latéral", () => {
+    renderLayout();
+    const header = screen.getByRole("banner");
+    expect(within(header).getByRole("search")).toBeInTheDocument();
+    expect(screen.queryByRole("navigation", { name: /navigation des cours/i })).not.toBeInTheDocument();
+    expect(within(screen.getByRole("navigation", { name: /navigation principale/i })).getByRole("button", { name: "Niveaux du primaire" })).toBeInTheDocument();
+  });
   it("réserve tout le viewport au lecteur sur une route de livre", () => {
     render(
       <MemoryRouter initialEntries={["/bibliotheque/math-primary-one"]}>
@@ -116,7 +123,7 @@ describe("Menu compact sur ordinateur", () => {
     const expand = screen.getByTitle("Déployer le menu");
     expect(expand).toHaveAttribute("aria-expanded", "false");
     expect(expand).toHaveAttribute("aria-controls", nav.parentElement?.id);
-    for (const name of ["Tableau de bord", "Bibliothèque", "Jeux", "Ma progression", "À propos"]) {
+    for (const name of ["Accueil", "Bibliothèque", "Jeux", "Mes progrès", "À propos"]) {
       expect(within(nav).getByRole("link", { name })).toHaveAttribute("title", name);
     }
     expect(document.body.style.overflow).not.toBe("hidden");

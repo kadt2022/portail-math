@@ -1,0 +1,725 @@
+/* Parcours primaire et secondaire.
+   Base = version téléphone (moins de 600 px), inchangée : cartes blanches, 2 par rangée.
+   À partir de 600 px, le primaire se pose sur une toile douce dans les teintes du bandeau (violet, rose, bleu nuit),
+   avec des cartes pastel plus petites : 2 par rangée, puis 3 (2 rangées), puis 6 sur une seule rangée.
+   Les colonnes suivent la largeur du bloc, pas celle de l'écran : le menu latéral ouvert ou replié ne les casse pas. */
+
+.pathways {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* Primaire puis secondaire, l'un sous l'autre. */
+.cycles {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 40px;
+}
+
+.primary,
+.secondary {
+  min-width: 0;
+}
+
+.primary {
+  container-type: inline-size;
+}
+
+.cycleHeading {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.cycleHeading > svg {
+  flex: 0 0 auto;
+  width: 38px;
+  height: 38px;
+  color: #12305a;
+}
+
+/* Icône « deux livres » du parcours primaire, à la place du pictogramme. */
+.cycleIcon {
+  display: block;
+  flex: 0 0 auto;
+  width: 52px;
+  height: auto;
+}
+
+.cycleHeading > svg:has(+ .cycleIcon) {
+  display: none;
+}
+
+.cycleHeading h2 {
+  margin: 0 0 4px;
+  color: #12305a;
+  font-size: clamp(22px, 2vw, 30px);
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+}
+
+.cycleHeading p {
+  margin: 0;
+  color: #4a5a6e;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.levelGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.level {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  min-height: 170px;
+  padding: 16px;
+  border: 1.5px solid #e1e6ef;
+  border-radius: 20px;
+  background: linear-gradient(160deg, #ffffff 0%, #f5f8fc 100%);
+  color: #0c1230;
+  text-decoration: none;
+  line-height: 1.2;
+  box-shadow: 0 4px 0 #d3dae7, 0 12px 26px rgb(12 18 48 / 6%);
+  transition: transform 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+}
+
+/* Scène 3D en fond de carte : réservée à l'ordinateur et à la tablette ; le téléphone garde ses cartes blanches. */
+.levelArt {
+  display: none;
+}
+
+.levelName {
+  display: block;
+  letter-spacing: -0.025em;
+}
+
+.levelNumber {
+  display: block;
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.levelCycle {
+  display: block;
+  margin-top: 6px;
+  color: #5f6f77;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.levelFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.levelAction {
+  min-width: 0;
+  overflow: hidden;
+  color: #12305a;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.levelArrow {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #ff5b10;
+  color: #fff;
+  font-size: 18px;
+  line-height: 1;
+  transition: transform 150ms ease;
+}
+
+a.level:hover {
+  transform: translateY(-3px);
+  border-color: #ff5b10;
+  box-shadow: 0 7px 0 #ff5b10, 0 16px 30px rgb(12 18 48 / 8%);
+}
+
+a.level:hover .levelArrow {
+  transform: translateX(3px);
+}
+
+a.level:active {
+  transform: translateY(3px);
+  box-shadow: 0 0 0 #ff5b10;
+}
+
+a.level:focus-visible {
+  outline: 3px solid #ff5b10;
+  outline-offset: 3px;
+}
+
+.locked {
+  border-style: dashed;
+  border-color: #d5dbe6;
+  background: #eef1f6;
+  color: #7d8696;
+  box-shadow: none;
+}
+
+.locked .levelCycle {
+  color: #8a93a3;
+}
+
+.locked small {
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .level,
+  .levelArrow {
+    transition: none;
+  }
+
+  a.level:hover,
+  a.level:hover .levelArrow {
+    transform: none;
+  }
+}
+
+/* ───────── Ordinateur et tablette (600 px et plus) ───────── */
+@media (min-width: 600px) {
+  .cycleIcon {
+    width: 58px;
+    height: auto;
+    margin: -8px 0 -6px;
+  }
+
+  .primary {
+    position: relative;
+    isolation: isolate;
+    padding: 28px 22px 26px;
+  }
+
+  /* La toile : un dégradé lavande très clair et une onde discrète, reprise de la scène du bandeau. */
+  .primary::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: 32px;
+    /* Bord net et légère ombre : la zone des classes se détache du fond de la page et du bandeau. */
+    border: 1px solid rgb(150 125 230 / 38%);
+    box-shadow: 0 14px 34px -16px rgb(88 70 180 / 28%), inset 0 1px 0 rgb(255 255 255 / 85%);
+    background: linear-gradient(135deg, #efedfc 0%, #ece9fb 100%);
+  }
+
+  .cycleHeading > svg {
+    width: 40px;
+    height: 40px;
+  }
+
+  /* Petit trait orange sous le titre. */
+  .cycleHeading > div::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 5px;
+    margin-top: 12px;
+    border-radius: 3px;
+    background: #ff5b10;
+  }
+
+  /* Une teinte pastel par classe, sans saturation excessive. */
+  .levelGrid > :nth-child(1) { --tone-a: #eef5f1; --tone-b: #d4e5db; }
+  .levelGrid > :nth-child(2) { --tone-a: #edf3f9; --tone-b: #d3e1ef; }
+  .levelGrid > :nth-child(3) { --tone-a: #f1eff8; --tone-b: #dcd6ee; }
+  .levelGrid > :nth-child(4) { --tone-a: #ebf4f3; --tone-b: #d0e5e2; }
+  .levelGrid > :nth-child(5) { --tone-a: #f7f1ea; --tone-b: #e9dac9; }
+  .levelGrid > :nth-child(6) { --tone-a: #efedf6; --tone-b: #d9d4e7; }
+
+  /* Perspective commune : au survol, la carte se redresse et se soulève comme un objet posé sur la toile. */
+  .levelGrid {
+    perspective: 1100px;
+  }
+
+  .level {
+    gap: 12px;
+    aspect-ratio: 3 / 4;
+    min-height: 0;
+    padding: 16px 14px 14px;
+    overflow: hidden;
+    border-color: rgb(255 255 255 / 90%);
+    border-radius: 24px;
+    background: linear-gradient(165deg, var(--tone-a, #f3f5fb) 0%, var(--tone-b, #e1e7f4) 100%);
+    /* Relief : reflet fin en haut, ombre interne en bas, épaisseur de la tranche, puis ombres portées en couches. */
+    box-shadow:
+      inset 0 1.5px 0 rgb(255 255 255 / 95%),
+      inset 0 -18px 30px -14px rgb(12 18 48 / 9%),
+      0 3px 0 rgb(18 48 90 / 10%),
+      0 8px 12px -4px rgb(40 50 120 / 12%),
+      0 22px 34px -10px rgb(40 50 120 / 18%);
+    transform-style: preserve-3d;
+    transition: transform 200ms ease, box-shadow 200ms ease;
+  }
+
+  .levelName,
+  .levelFooter,
+  .locked small {
+    position: relative;
+    z-index: 2;
+  }
+
+  /* Carte avec une scène : l'image occupe le bas de la carte et se fond vers le haut dans la teinte, pour laisser le titre respirer. */
+  .levelArt {
+    position: absolute;
+    inset: auto 0 0 0;
+    z-index: 0;
+    display: block;
+    width: 100%;
+    height: 64%;
+    object-fit: cover;
+    object-position: 50% 78%;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 26%);
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 26%);
+    transform-origin: 50% 80%;
+    transition: transform 350ms ease;
+  }
+
+
+  a.level:hover .levelArt {
+    transform: scale(1.05);
+  }
+
+  /* Carte avec photo : texte blanc sur un dégradé sombre côté gauche, pour rester lisible sur le bois. */
+  .withArt::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(90deg, rgb(12 18 48 / 60%) 0%, rgb(12 18 48 / 28%) 42%, rgb(12 18 48 / 0%) 72%);
+    pointer-events: none;
+  }
+
+  .withArt .levelNumber {
+    color: #fff;
+  }
+
+  /* Photo claire (2e) : texte bleu nuit, sans dégradé sombre. */
+  .artLight::after {
+    display: none;
+  }
+
+  .withArt.artLight .levelNumber {
+    color: #0c1230;
+  }
+
+  .withArt.artLight .levelCycle {
+    color: #3d4d66;
+  }
+
+  /* Carte à venir avec photo : le texte reste grisé. */
+  .withArt.artLight.locked .levelNumber {
+    color: #5f6b80;
+  }
+
+  .withArt.artLight.locked .levelCycle {
+    color: #7d8696;
+  }
+
+  .withArt .levelCycle {
+    color: rgb(255 255 255 / 92%);
+  }
+
+  .levelNumber {
+    font-size: 38px;
+  }
+
+  .levelCycle {
+    margin-top: 4px;
+    color: #4d5d72;
+    font-weight: 600;
+  }
+
+  /* Bouton blanc givré : texte bleu nuit et petite pastille orange pour la flèche. Au survol il passe en bleu nuit. */
+  .levelFooter {
+    justify-content: center;
+    gap: 8px;
+    min-height: 42px;
+    padding: 0 18px;
+    border: 0;
+    border-radius: 999px;
+    background: #ffffff;
+    color: #0c1230;
+    box-shadow: none;
+    transition: background 150ms ease;
+  }
+
+  .levelAction {
+    color: #12305a;
+    font-size: 15px;
+    font-weight: 750;
+    transition: color 150ms ease;
+  }
+
+  .levelArrow {
+    display: block;
+    width: auto;
+    height: auto;
+    border-radius: 0;
+    background: transparent;
+    color: #ff5b10;
+    font-size: 18px;
+    font-weight: 800;
+  }
+
+  a.level:hover {
+    transform: translateY(-6px) rotateX(5deg);
+    border-color: rgb(255 255 255 / 90%);
+    box-shadow:
+      inset 0 1.5px 0 rgb(255 255 255 / 95%),
+      inset 0 -18px 30px -14px rgb(12 18 48 / 9%),
+      0 4px 0 rgb(18 48 90 / 10%),
+      0 14px 18px -6px rgb(40 50 120 / 16%),
+      0 34px 46px -12px rgb(40 50 120 / 26%);
+  }
+
+  a.level:hover .levelFooter {
+    background: #eef2ff;
+  }
+
+  a.level:active {
+    transform: translateY(2px);
+    box-shadow: 0 4px 0 rgb(18 48 90 / 9%);
+  }
+
+  /* Classes pas encore ouvertes : même carte, teinte éteinte, pas de relief. */
+  .locked {
+    border-color: rgb(125 134 150 / 45%);
+    box-shadow: none;
+    filter: saturate(0.5);
+    color: #6b7587;
+  }
+
+  .locked small {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    border-radius: 999px;
+    background: #e6e9f2;
+    color: #6b7587;
+    font-weight: 700;
+  }
+
+  /* 3 cartes par rangée, 2 rangées, en format paysage : le texte à gauche, la scène de la classe à droite. */
+  @container (min-width: 520px) {
+    .levelGrid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    /* Cartes basses (moitié de la hauteur précédente) : le nom tient sur une ligne, le bouton dessous. */
+    .level {
+      aspect-ratio: 2 / 1;
+      min-height: 130px;
+      padding: 16px 18px;
+    }
+
+    .levelName {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .levelNumber {
+      font-size: 40px;
+    }
+
+    .levelCycle {
+      margin-top: 0;
+      font-size: 15px;
+    }
+
+    /* Bouton à sa taille naturelle, calé à gauche, comme dans la maquette. */
+    .levelFooter {
+      align-self: flex-start;
+      min-height: 38px;
+      padding: 0 18px;
+    }
+
+    .levelAction {
+      font-size: 15px;
+    }
+
+    .locked small {
+      align-self: flex-start;
+      min-height: 38px;
+      padding: 0 18px;
+    }
+
+    /* La photo couvre toute la carte, et la scène des cubes y est petite : découpage en 9 zones (border-image). Le centre de la
+       photo, avec les cubes, tient dans une petite boîte à droite ; les bords de la photo s'étirent pour couvrir le reste de la carte.
+       Boîte : 58 % de la largeur et 41 % de la hauteur, soit le format 16/9 de la photo, donc sans déformation. */
+    .withArt::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      /* Photo nette, sans zone étirée ni estompée : elle couvre la carte à son échelle, calée en bas à droite. */
+      background: var(--art) right bottom / cover no-repeat;
+    }
+
+    .withArt > .levelArt {
+      display: none;
+    }
+
+  }
+
+  /* Grand écran : cartes plus petites, toujours 3 par rangée sur 2 rangées, centrées. La taille se règle avec --carte-max. */
+  @container (min-width: 880px) {
+    .levelGrid {
+      --carte-max: 440px;
+      grid-template-columns: repeat(3, minmax(0, var(--carte-max)));
+      justify-content: center;
+      gap: 24px;
+    }
+
+    .level {
+      /* Hauteur minimale plutôt qu'un ratio : si le texte est plus haut (police de remplacement), la carte grandit en hauteur et ne déborde jamais en largeur. */
+      aspect-ratio: auto;
+      min-height: 148px;
+      padding: 16px 20px;
+    }
+
+    .levelNumber {
+      font-size: 42px;
+    }
+
+    .levelCycle {
+      font-size: 16px;
+    }
+
+    .levelFooter,
+    .locked small {
+      min-height: 38px;
+      padding: 0 20px;
+    }
+
+    .levelAction {
+      font-size: 15px;
+    }
+  }
+
+}
+
+/* Secondaire : une carte horizontale pour l'instant, en attendant l'ouverture des cours. */
+.soonIcons {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 4px;
+  width: 100%;
+  max-width: 280px;
+  margin-bottom: 6px;
+  opacity: 0.55;
+  filter: saturate(0.7);
+}
+
+.soonIcons img {
+  width: 100%;
+  height: auto;
+}
+
+.soonCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 140px;
+  padding: 20px 16px;
+  border: 1.5px dashed #c9d2e0;
+  border-radius: 20px;
+  background: #fff;
+  color: #12305a;
+  text-align: center;
+}
+
+.soonCard strong {
+  font-size: 20px;
+  letter-spacing: -0.02em;
+}
+
+.soonCard span {
+  color: #4a6078;
+  font-size: 15px;
+}
+
+/* Ordinateur et tablette : deux couleurs entre les zones. Le haut (bandeau et classes) reste bleu-lavande ; à partir du secondaire,
+   le fond devient lavande violette jusqu'au pied de page. */
+@media (min-width: 900px) {
+  .secondary {
+    position: relative;
+  }
+
+  /* Le fond est dessiné par une ombre étalée (elle ne crée aucun défilement) ; le clip-path garde le bord haut net. */
+  .secondary::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: -20px;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: #e7e3f6;
+    box-shadow: 0 0 0 300vmax #e7e3f6;
+    clip-path: inset(0 -300vmax -300vmax -300vmax);
+  }
+}
+
+/* ───────── Téléphone (moins de 600 px) : retour à l'aspect d'origine ─────────
+   Un panneau blanc posé sur le fond de la page, avec un encadré crème (primaire) et un encadré bleu clair (secondaire),
+   et de petites cartes blanches. Rien de ce bloc ne s'applique à l'ordinateur ni à la tablette. */
+@media (max-width: 599px) {
+  .pathways {
+    gap: 0;
+    padding: 16px 12px 12px;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0 5px 20px rgb(52 40 20 / 6%);
+  }
+
+  .cycles {
+    gap: 12px;
+  }
+
+  .primary,
+  .secondary {
+    padding: 16px 13px 13px;
+    border-radius: 19px;
+  }
+
+  .primary {
+    background: #fff8ee;
+  }
+
+  .secondary {
+    background: #edf9ff;
+  }
+
+  .cycleHeading {
+    gap: 12px;
+    min-height: 90px;
+    margin-bottom: 0;
+  }
+
+  .cycleHeading > svg {
+    width: 36px;
+    height: 36px;
+    color: #246b75;
+  }
+
+  .cycleHeading h2 {
+    margin: 0 0 10px;
+    color: #246b75;
+    font-size: 20px;
+    line-height: 1.3;
+  }
+
+  .cycleHeading p {
+    color: #69717b;
+    font-size: 13px;
+    line-height: 1.65;
+  }
+
+  .secondary .cycleHeading > svg {
+    color: #008dff;
+  }
+
+  .secondary .cycleHeading h2 {
+    color: #1110c5;
+  }
+
+  .levelGrid {
+    gap: 10px;
+  }
+
+  .level {
+    gap: 8px;
+    min-height: 99px;
+    padding: 14px 11px;
+    border-color: #f6dcc3;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 4px 0 #f0c9a6;
+  }
+
+  .levelName {
+    font-size: 17px;
+  }
+
+  .levelNumber {
+    font-size: 1.65em;
+  }
+
+  .levelCycle {
+    margin-top: 4px;
+    font-size: 0.72em;
+  }
+
+  .levelFooter {
+    gap: 6px;
+  }
+
+  .levelAction {
+    color: #246b75;
+    font-size: 12px;
+  }
+
+  .levelArrow {
+    width: 28px;
+    height: 28px;
+    background: #246b75;
+    font-size: 16px;
+  }
+
+  a.level:hover {
+    transform: translateY(-2px);
+    border-color: #246b75;
+    box-shadow: 0 6px 0 #246b75;
+  }
+
+  a.level:active {
+    transform: translateY(4px);
+    box-shadow: 0 0 0 #246b75;
+  }
+
+  a.level:focus-visible {
+    outline-color: #246b75;
+    outline-offset: 2px;
+  }
+
+  .locked {
+    border-color: #ecdcca;
+    background: #fbf3ea80;
+    color: #8a8178;
+  }
+
+  .locked .levelCycle {
+    color: #9a9086;
+  }
+
+  .locked small {
+    font-size: 12px;
+  }
+}

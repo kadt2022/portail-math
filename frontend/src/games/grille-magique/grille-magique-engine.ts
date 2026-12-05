@@ -40,7 +40,7 @@ export const DIFFICULTY_ORDER: Difficulty[] = ["facile", "moyen"];
 
 export interface GridSpec {
   difficulty: Difficulty;
-  /** Disposition canonique (celle qui a servi à la génération) : 9 valeurs, dont la case centrale porte la valeur de la carte magique. */
+  /** Disposition canonique (celle qui a servi à la génération) : 9 valeurs, dont la case centrale porte la valeur de la carte cachée. */
   canonicalTiles: number[];
   magicValue: number;
   rowOperators: OperatorPair[];

@@ -1,20 +1,20 @@
 /* Jetons de l'identité visuelle du portail React, chargés globalement par AppLayout. */
 
 :root {
-  /* Couleurs chaudes, lumineuses et calmes. */
-  --pm-bg: #fbf7f0;
-  scrollbar-color: rgb(36 107 117 / 32%) rgb(36 107 117 / 4%);
+  /* Palette unique : bleu nuit (structure), blanc et gris froid (surfaces), orange (seul accent). */
+  --pm-bg: #f4f6fa;
+  scrollbar-color: rgb(18 48 90 / 32%) rgb(18 48 90 / 4%);
   --pm-surface: #ffffff;
-  --pm-surface-warm: #fef3e6;
-  --pm-ink: #1f2a24;
-  --pm-ink-soft: #5b6660;
-  --pm-line: #ece9e4;
+  --pm-surface-warm: #eef2f8;
+  --pm-ink: #0c1230;
+  --pm-ink-soft: #4a5a6e;
+  --pm-line: #e1e6ef;
 
-  --pm-brand: #17493f;
-  --pm-brand-dark: #0f332b;
-  --pm-accent: #ff6415;
-  --pm-accent-dark: #b85c1c;
-  --pm-accent-soft: #fce3cd;
+  --pm-brand: #12305a;
+  --pm-brand-dark: #0c1230;
+  --pm-accent: #ff5b10;
+  --pm-accent-dark: #c24408;
+  --pm-accent-soft: #ffe6d8;
 
   --pm-success: #0b9667;
   --pm-success-soft: #e1f6ec;
@@ -22,20 +22,20 @@
   --pm-focus: #123c8f;
 
   --pm-radius-sm: 10px;
-  --pm-radius-md: 16px;
-  --pm-radius-lg: 24px;
+  --pm-radius-md: 14px;
+  --pm-radius-lg: 20px;
 
-  --pm-shadow-sm: 0 1px 3px rgb(31 42 36 / 8%);
-  --pm-shadow-md: 0 8px 24px rgb(31 42 36 / 10%);
-  --pm-shadow-lg: 0 24px 60px rgb(15 51 43 / 22%);
+  --pm-shadow-sm: 0 1px 3px rgb(12 18 48 / 8%);
+  --pm-shadow-md: 0 8px 24px rgb(12 18 48 / 10%);
+  --pm-shadow-lg: 0 24px 60px rgb(12 18 48 / 22%);
 
   /* Forme signature : coins asymétriques, utilisée sur les badges numérotés
      de la nav et des cartes. Reconnaissable sans dépendre d'une couleur. */
   --pm-radius-signature: 18px 6px 18px 6px;
 
   --pm-max-width: 1560px;
-  --pm-sidebar: 278px;
-  --pm-topbar: 70px;
+  --pm-sidebar: 264px;
+  --pm-topbar: 68px;
   --pm-course-nav-height: 56px;
 }
 

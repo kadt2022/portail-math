@@ -595,12 +595,12 @@
     }
   },
   "grilleMagique": {
-    "name": "Les Tuiles magiques",
-    "description": "Fais glisser les tuiles et pose la carte magique pour résoudre les égalités.",
+    "name": "Tuiles logiques",
+    "description": "Fais glisser les tuiles et pose la carte cachée pour résoudre les égalités.",
     "cta": "Jouer",
     "game": {
-      "title": "Les Tuiles magiques",
-      "instructions": "Révèle la carte magique, puis fais glisser les tuiles pour respecter toutes les opérations. Ramène la case vide au centre et pose la carte pour valider ta grille.",
+      "title": "Tuiles logiques",
+      "instructions": "Révèle la carte cachée, puis fais glisser les tuiles pour respecter toutes les opérations. Ramène la case vide au centre et pose la carte pour valider ta grille.",
       "difficultyLabel": "Difficulté",
       "difficulty": {
         "facile": "Facile",
@@ -613,10 +613,10 @@
         "level": "Niveau"
       },
       "card": {
-        "heading": "La carte magique",
-        "hiddenAria": "Carte magique, valeur cachée. Appuie pour la révéler.",
-        "revealedAria": "Carte magique révélée : {{value}}.",
-        "placeAria": "Poser la carte magique au centre de la grille.",
+        "heading": "La carte cachée",
+        "hiddenAria": "Carte cachée, valeur inconnue. Appuie pour la révéler.",
+        "revealedAria": "Carte révélée : {{value}}.",
+        "placeAria": "Poser la carte cachée au centre de la grille.",
         "placeHintReady": "La case vide est au centre : pose la carte pour valider ta grille.",
         "placeHintNotReady": "Ramène la case vide au centre pour pouvoir poser la carte.",
         "wonLabel": "Carte posée : {{value}}."
@@ -634,13 +634,13 @@
       },
       "tutorial": {
         "progress": "Étape {{current}} sur {{total}}",
-        "reveal": "Touche la carte magique pour la révéler.",
+        "reveal": "Touche la carte cachée pour la révéler.",
         "rows": "Chaque ligne doit donner le résultat indiqué à droite.",
         "cols": "Chaque colonne doit donner le résultat indiqué en bas.",
         "moveFirst": "Touche cette tuile pour la glisser vers la case vide.",
         "move": "Bien joué ! Touche la tuile suivante pour la glisser vers la case vide.",
         "replan": "On s’adapte ! Voici la prochaine tuile à toucher.",
-        "place": "Parfait ! La case vide est au centre : touche la carte magique pour la poser.",
+        "place": "Parfait ! La case vide est au centre : touche la carte cachée pour la poser.",
         "victory": "Bravo ! Tu as résolu ta première partie !",
         "next": "J’ai compris",
         "skip": "Passer le tutoriel",
@@ -648,11 +648,11 @@
       },
       "hint": {
         "move": "Indice : le {{value}} va en ligne {{row}}, colonne {{col}}.",
-        "center": "Tout est en place : ramène la case vide au centre, puis pose la carte.",
+        "center": "Tout est en place : pose la carte pour valider ta grille.",
         "done": "Bravo, la grille est terminée !"
       },
       "screen": {
-        "label": "Jeu Les Tuiles magiques"
+        "label": "Jeu Tuiles logiques"
       },
       "actions": {
         "newGrid": "Nouvelle grille",
@@ -665,8 +665,8 @@
         "step1": "Chaque ligne et chaque colonne doit donner le résultat indiqué.",
         "step2Title": "Déplace les tuiles",
         "step2": "Fais glisser les tuiles vers la case vide pour organiser les nombres.",
-        "step3Title": "Place la carte magique",
-        "step3": "Ramène la case vide au centre, puis place la carte magique.",
+        "step3Title": "Place la carte cachée",
+        "step3": "Ramène la case vide au centre, puis place la carte cachée.",
         "step4Title": "Valide et gagne",
         "step4": "Lorsque toutes les opérations sont correctes, termine le niveau et gagne des étoiles."
       }

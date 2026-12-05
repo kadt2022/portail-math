@@ -595,12 +595,12 @@
     }
   },
   "grilleMagique": {
-    "name": "The Magic Tiles",
-    "description": "Slide the tiles and place the magic card to solve the equations.",
+    "name": "Logic Tiles",
+    "description": "Slide the tiles and place the hidden card to solve the equations.",
     "cta": "Play",
     "game": {
-      "title": "The Magic Tiles",
-      "instructions": "Reveal the magic card, then slide the tiles so every equation checks out. Bring the empty space back to the center and place the card to check your grid.",
+      "title": "Logic Tiles",
+      "instructions": "Reveal the hidden card, then slide the tiles so every equation checks out. Bring the empty space back to the center and place the card to check your grid.",
       "difficultyLabel": "Difficulty",
       "difficulty": {
         "facile": "Easy",
@@ -613,10 +613,10 @@
         "level": "Level"
       },
       "card": {
-        "heading": "The magic card",
-        "hiddenAria": "Magic card, hidden value. Tap to reveal it.",
-        "revealedAria": "Magic card revealed: {{value}}.",
-        "placeAria": "Place the magic card at the center of the grid.",
+        "heading": "The hidden card",
+        "hiddenAria": "Hidden card, unknown value. Tap to reveal it.",
+        "revealedAria": "Card revealed: {{value}}.",
+        "placeAria": "Place the hidden card at the center of the grid.",
         "placeHintReady": "The empty space is at the center: place the card to check your grid.",
         "placeHintNotReady": "Bring the empty space back to the center to place the card.",
         "wonLabel": "Card placed: {{value}}."
@@ -634,13 +634,13 @@
       },
       "tutorial": {
         "progress": "Step {{current}} of {{total}}",
-        "reveal": "Tap the magic card to reveal it.",
+        "reveal": "Tap the hidden card to reveal it.",
         "rows": "Each row must give the result shown on the right.",
         "cols": "Each column must give the result shown below.",
         "moveFirst": "Tap this tile to slide it into the empty cell.",
         "move": "Well done! Tap the next tile to slide it into the empty cell.",
         "replan": "No problem, we adapt! Here is the next tile to tap.",
-        "place": "Perfect! The empty cell is in the centre: tap the magic card to place it.",
+        "place": "Perfect! The empty cell is in the centre: tap the hidden card to place it.",
         "victory": "Well done! You solved your first game!",
         "next": "I understand",
         "skip": "Skip the tutorial",
@@ -648,11 +648,11 @@
       },
       "hint": {
         "move": "Hint: the {{value}} goes in row {{row}}, column {{col}}.",
-        "center": "Everything is in place: bring the empty cell back to the centre, then place the card.",
+        "center": "Everything is in place: place the card to check your grid.",
         "done": "Well done, the grid is complete!"
       },
       "screen": {
-        "label": "Magic Tiles game"
+        "label": "Logic Tiles game"
       },
       "actions": {
         "newGrid": "New grid",
@@ -665,8 +665,8 @@
         "step1": "Every row and every column must give the result shown.",
         "step2Title": "Move the tiles",
         "step2": "Slide tiles into the empty space to arrange the numbers.",
-        "step3Title": "Place the magic card",
-        "step3": "Bring the empty space to the centre, then place the magic card.",
+        "step3Title": "Place the hidden card",
+        "step3": "Bring the empty space to the centre, then place the hidden card.",
         "step4Title": "Check and win",
         "step4": "When every sum is correct, finish the level and earn stars."
       }
