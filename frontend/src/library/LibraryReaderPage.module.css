@@ -1,4 +1,10 @@
 .page {
+  /* Valeurs d'origine de la palette : cette page n'est pas concernée par la refonte des couleurs. */
+  --pm-brand: #17493f;
+  --pm-accent-dark: #b85c1c;
+  --pm-ink-soft: #5b6660;
+  --pm-line: #ece9e4;
+  --pm-surface-warm: #fef3e6;
   width: 100%;
   height: 100vh;
   height: 100dvh;

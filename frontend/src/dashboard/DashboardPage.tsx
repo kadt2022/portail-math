@@ -2,25 +2,47 @@ import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 
 import { PRIMARY_COURSES } from "../app/course-navigation";
-import { PortalIcon, type PortalIconName } from "../components/PortalIcon";
-import { FreePathSection } from "../free-path/FreePathSection";
-import childrenArt from "../../../src/main/resources/static/images/enfants-revision.webp";
-import yambaHead from "../assets/yamba-head.jpg";
-import libraryArt from "../assets/dashboard/library.webp";
-import controllerArt from "../assets/dashboard/controller.webp";
-import progressArt from "../assets/dashboard/progress.webp";
+import { PortalIcon } from "../components/PortalIcon";
+import heroArt from "../assets/dashboard/hero-bandeau.webp";
+import freePathArt from "../assets/dashboard/icones/carte-parcours-libre.png";
+import controllerArt from "../assets/dashboard/icones/carte-jeux.png";
+import booksIcon from "../assets/dashboard/icones/icone-livres.png";
+import progressArt from "../assets/dashboard/icones/carte-progression.png";
+import atomIcon from "../assets/dashboard/icones/sec-1-atome.png";
+import chartIcon from "../assets/dashboard/icones/sec-2-graphique.png";
+import squareIcon from "../assets/dashboard/icones/sec-3-x2.png";
+import microscopeIcon from "../assets/dashboard/icones/sec-4-microscope.png";
+import codeIcon from "../assets/dashboard/icones/sec-5-code.png";
+import moleculeIcon from "../assets/dashboard/icones/sec-6-molecule.png";
 import exetatArt from "../assets/dashboard/exetat.webp";
 import gamesArt from "../assets/dashboard/games-afro-canadiens-v2.webp";
 import { HowToUse } from "./HowToUse";
 import styles from "./DashboardPage.module.css";
+import path from "./Pathways.module.css";
+import abacusScene from "../assets/dashboard/cartes/carte-1re-abaque.webp";
+import pencilsScene from "../assets/dashboard/cartes/carte-2e-crayons.webp";
+import globeScene from "../assets/dashboard/cartes/carte-3e-globe.webp";
+import compassScene from "../assets/dashboard/cartes/carte-4e-compas.webp";
+import scienceScene from "../assets/dashboard/cartes/carte-5e-sciences.webp";
+import synthesisScene from "../assets/dashboard/cartes/carte-6e-synthese.webp";
+
+// Scène 3D de chaque classe, posée en fond de carte (ordinateur et tablette seulement). Une classe sans image garde son halo.
+const LEVEL_ART: Record<number, string | undefined> = { 1: abacusScene, 2: pencilsScene, 3: globeScene, 4: compassScene, 5: scienceScene, 6: synthesisScene };
+// Photos claires : le texte de la carte reste en bleu nuit (les photos sombres passent le texte en blanc).
+const ART_LIGHT = new Set([1, 2, 3, 4, 5, 6]);
+
+// La même photo prolonge aussi le haut de la carte (variable CSS), pour que la photo entière puisse être réduite sans laisser de vide.
+const artStyle = (level: number): React.CSSProperties | undefined => (LEVEL_ART[level] ? ({ "--art": `url(${LEVEL_ART[level]})` } as React.CSSProperties) : undefined);
+
+const SECONDARY_ICONS = [atomIcon, chartIcon, squareIcon, microscopeIcon, codeIcon, moleculeIcon];
 
 // "1re primaire" devient un grand "1re" surmontant "primaire" : le nom accessible reste la phrase complète.
 function LevelName({ label }: { label: string }) {
   const [number, ...cycle] = label.split(" ");
   return (
-    <span className={styles.levelName}>
-      <span className={styles.levelNumber}>{number}</span>
-      <span className={styles.levelCycle}>{cycle.join(" ")}</span>
+    <span className={path.levelName}>
+      <span className={path.levelNumber}>{number}</span>
+      <span className={path.levelCycle}>{cycle.join(" ")}</span>
     </span>
   );
 }
@@ -28,97 +50,86 @@ function LevelName({ label }: { label: string }) {
 export function DashboardPage() {
   const { t } = useTranslation("dashboard");
   const { t: common } = useTranslation("common");
-  const features: { id: string; to: string; icon: PortalIconName; art: string }[] = [
-    { id: "library", to: "/bibliotheque", icon: "book", art: libraryArt },
-    { id: "play", to: "/jeux", icon: "game", art: controllerArt },
-    { id: "progress", to: "/progression", icon: "progress", art: progressArt },
-  ];
+  const quickCards = [
+    { id: "games", to: "/jeux", art: controllerArt },
+    { id: "freePath", to: "/parcours-libre", art: freePathArt },
+    { id: "progress", to: "/progression", art: progressArt },
+  ] as const;
 
   return (
     <div className={styles.page}>
-      <div className={styles.topGrid}>
-        <section className={styles.pathways} aria-labelledby="pathways-title">
-          <div className={styles.sectionHeading}>
-            <span className={`${styles.iconBadge} ${styles.orange}`}><PortalIcon name="book" /></span>
-            <div>
-              <h1 id="pathways-title">{t("home.title")}</h1>
-              <p>{t("home.description")}</p>
-            </div>
+      <section className={styles.hero} style={{ "--hero-art": `url(${heroArt})` } as React.CSSProperties} aria-label={t("home.greeting")}>
+        <img className={styles.heroArt} src={heroArt} alt="" fetchPriority="high" />
+        {/* Nom écrit sur l'écran de la tablette de l'image (décoratif) ; affiché seulement quand le bandeau est assez large pour que sa position soit exacte. */}
+        <span className={styles.heroTabletText} aria-hidden="true"><b>Yamba</b><i>Academy</i></span>
+        <div className={styles.heroText}>
+          <p className={styles.heroSub}>{t("home.greetingSub")}</p>
+          <div className={styles.heroActions}>
+            <Link className={`${styles.heroButton} ${styles.heroSecondary}`} to="/jeux">{t("home.heroCta.games")}</Link>
           </div>
-          <div className={styles.cycles}>
-            <section className={styles.primary} aria-labelledby="primary-title">
-              <div className={styles.cycleHeading}>
-                <PortalIcon name="school" />
-                <div><h2 id="primary-title">{t("home.primary.title")}</h2><p>{t("home.primary.description")}</p></div>
-              </div>
-              <div className={styles.levelGrid}>
-                {PRIMARY_COURSES.map((course) => course.availability === "available" ? (
-                  <Link key={course.id} to={course.route} className={styles.level}>
-                    <LevelName label={t(`home.primary.level${course.level}`)} />
-                    <span className={styles.levelFooter}>
-                      <span className={styles.levelAction}>{t("home.start")}</span>
-                      <span className={styles.levelArrow} aria-hidden="true">→</span>
-                    </span>
-                  </Link>
-                ) : (
-                  <div key={course.id} className={`${styles.level} ${styles.locked}`} aria-disabled="true">
-                    <LevelName label={t(`home.primary.level${course.level}`)} /><small>{common("courseNavigation.comingSoon")}</small>
-                  </div>
-                ))}
-              </div>
-            </section>
-            <section className={styles.secondary} aria-labelledby="secondary-title">
-              <div className={styles.cycleHeading}>
-                <PortalIcon name="cap" />
-                <div><h2 id="secondary-title">{t("home.secondary.title")}</h2><p>{t("home.secondary.description")}</p></div>
-              </div>
-              <div className={styles.levelGrid}>
-                {[1, 2, 3, 4, 5, 6].map((level) => (
-                  <div key={level} className={`${styles.level} ${styles.locked}`} aria-disabled="true">
-                    <LevelName label={t(`home.secondary.level${level}`)} /><small>{common("courseNavigation.comingSoon")}</small>
-                  </div>
-                ))}
-              </div>
-            </section>
-          </div>
-          <FreePathSection />
-        </section>
-
-        <section className={styles.welcome} aria-labelledby="welcome-title">
-          <img className={styles.children} src={childrenArt} alt="" fetchPriority="high" />
-          <div className={styles.welcomeContent}>
-            <p className={styles.eyebrow}>{t("home.welcome.eyebrow")}</p>
-            <div className={styles.welcomeTitleRow}>
-              <h2 id="welcome-title">{t("home.welcome.title")}</h2>
-            </div>
-            <p className={styles.welcomeDescription}>{t("home.welcome.description")}</p>
-            <Link className={styles.orangeButton} to="/a-propos">{t("home.welcome.cta")}<span aria-hidden="true">→</span></Link>
-          </div>
-        </section>
-      </div>
-
-      <div className={styles.featureGrid}>
-        {features.map(({ id, to, icon, art }) => (
-          <Link key={id} to={to} className={`${styles.feature} ${styles[id]}`}>
-            <span className={`${styles.iconBadge} ${id === "library" ? styles.purple : id === "play" ? styles.green : styles.orange}`}><PortalIcon name={icon} /></span>
-            <h2>{t(`home.features.${id}.title`)}</h2>
-            <p>{t(`home.features.${id}.description`)}</p>
-            <span className={styles.roundArrow} aria-hidden="true">→</span>
-            <img className={styles.featureArt} src={art} alt="" />
-          </Link>
-        ))}
-      </div>
-
-      <section className={styles.yamba} aria-labelledby="yamba-title">
-        <img className={styles.yambaAvatar} src={yambaHead} alt="" loading="lazy" />
-        <div>
-          <h2 id="yamba-title" className={styles.yambaTitle}>{t("about.yamba.title")}</h2>
-          <p className={styles.yambaText}>{t("about.yamba.text")}</p>
         </div>
       </section>
 
+      <section className={path.pathways} aria-label="Choix des parcours">
+        <div className={path.cycles}>
+          <section className={path.primary} aria-labelledby="primary-title">
+            <div className={path.cycleHeading}>
+              <PortalIcon name="school" />
+              <img className={path.cycleIcon} src={booksIcon} alt="" />
+              <div><h2 id="primary-title">{t("home.primary.title")}</h2><p>{t("home.primary.description")}</p></div>
+            </div>
+            <div className={path.levelGrid}>
+              {PRIMARY_COURSES.map((course) => course.availability === "available" ? (
+                <Link key={course.id} to={course.route} className={LEVEL_ART[course.level] ? `${path.level} ${path.withArt}${ART_LIGHT.has(course.level) ? ` ${path.artLight}` : ""}` : path.level} style={artStyle(course.level)}>
+                  {LEVEL_ART[course.level] ? <img className={path.levelArt} src={LEVEL_ART[course.level]} alt="" loading="lazy" /> : null}
+                  <LevelName label={t(`home.primary.level${course.level}`)} />
+                  <span className={path.levelFooter}>
+                    <span className={path.levelAction}>{t("home.start")}</span>
+                    <span className={path.levelArrow} aria-hidden="true">→</span>
+                  </span>
+                </Link>
+              ) : (
+                <div key={course.id} className={`${path.level} ${path.locked}${LEVEL_ART[course.level] ? ` ${path.withArt}${ART_LIGHT.has(course.level) ? ` ${path.artLight}` : ""}` : ""}`} style={artStyle(course.level)} aria-disabled="true">
+                  {LEVEL_ART[course.level] ? <img className={path.levelArt} src={LEVEL_ART[course.level]} alt="" loading="lazy" /> : null}
+                  <LevelName label={t(`home.primary.level${course.level}`)} />
+                  <small>{common("courseNavigation.comingSoon")}</small>
+                </div>
+              ))}
+            </div>
+          </section>
+          <section className={path.secondary} aria-labelledby="secondary-title">
+            <div className={path.cycleHeading}>
+              <PortalIcon name="cap" />
+              <div><h2 id="secondary-title">{t("home.secondary.title")}</h2><p>{t("home.secondary.description")}</p></div>
+            </div>
+            {/* Aucun niveau du secondaire n'est ouvert : une seule carte au lieu de six tuiles inactives. */}
+            <div className={path.soonCard} aria-disabled="true">
+              <span className={path.soonIcons} aria-hidden="true">
+                {SECONDARY_ICONS.map((icon) => <img key={icon} src={icon} alt="" loading="lazy" />)}
+              </span>
+              <strong>{t("home.secondary.soon")}</strong>
+              <span>{t("home.secondary.range")}</span>
+            </div>
+          </section>
+        </div>
+
+        <div className={styles.quickGrid}>
+          {quickCards.map(({ id, to, art }) => (
+            <Link key={id} to={to} className={styles.quick}>
+              <img className={styles.quickArt} src={art} alt="" loading="lazy" />
+              <span className={styles.quickText}>
+                <strong>{t(`home.quick.${id}.title`)}</strong>
+                <span>{t(`home.quick.${id}.description`)}</span>
+              </span>
+              <span className={styles.quickChevron} aria-hidden="true">›</span>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+
       <div className={styles.bannerGrid}>
-        <section className={`${styles.banner} ${styles.gamesBanner}`} style={{ backgroundImage: `linear-gradient(90deg, #00291d99, #003b2933 65%, transparent), url(${gamesArt})` }} aria-labelledby="games-title">
+        <section className={`${styles.banner} ${styles.gamesBanner}`} style={{ backgroundImage: `linear-gradient(90deg, rgb(12 18 48 / 78%), rgb(12 18 48 / 20%) 65%, transparent), url(${gamesArt})` }} aria-labelledby="games-title">
           <div className={styles.bannerContent}>
             <p className={styles.bannerEyebrow}>{t("home.games.eyebrow")}</p>
             <h2 id="games-title">{t("home.games.title")}<br /><span>{t("home.games.highlight")}</span></h2>
@@ -138,6 +149,7 @@ export function DashboardPage() {
       </div>
 
       <HowToUse />
+
     </div>
   );
 }

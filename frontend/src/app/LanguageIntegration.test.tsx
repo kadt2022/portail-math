@@ -23,11 +23,11 @@ describe("Changement de langue dans l'application", () => {
     const user = userEvent.setup();
     renderAt("/app");
 
-    expect(screen.getByRole("heading", { level: 1, name: /choisir un parcours/i })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Parcours primaire" })).toBeInTheDocument();
 
     await user.click(screen.getByRole("button", { name: /^english$/i }));
 
-    await screen.findByRole("heading", { level: 1, name: /choose a learning path/i });
+    await screen.findByRole("heading", { name: "Primary learning path" });
     expect(window.location.pathname).toBe("/app");
   });
 

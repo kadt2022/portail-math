@@ -4,15 +4,15 @@
   --rd-bg: #f3f7fb;
   --rd-surface: #fff;
   --rd-surface-2: #f7fafc;
-  --rd-surface-3: #edf5f8;
+  --rd-surface-3: #e8eef8;
   --rd-text: #16314a;
   --rd-muted: #61778c;
   --rd-border: #dce6ee;
-  --rd-navy: #112c48;
-  --rd-navy-2: #194a64;
-  --rd-teal: #067d80;
-  --rd-teal-dark: #086a71;
-  --rd-aqua: #d8f2ee;
+  --rd-navy: #0c1230;
+  --rd-navy-2: #12305a;
+  --rd-teal: #12305a;
+  --rd-teal-dark: #12305a;
+  --rd-aqua: #e8eef8;
   --rd-orange: #ff791d;
   --rd-shadow: 0 14px 45px rgb(19 46 72 / 7.5%);
   --rd-shadow-small: 0 5px 16px rgb(19 46 72 / 6%);
@@ -28,15 +28,15 @@
   --rd-bg: #0b1724;
   --rd-surface: #142536;
   --rd-surface-2: #172c3d;
-  --rd-surface-3: #1a3945;
+  --rd-surface-3: #12305a;
   --rd-text: #e3f1fa;
   --rd-muted: #abc0cf;
   --rd-border: #315066;
   --rd-navy: #061524;
-  --rd-navy-2: #113b4d;
-  --rd-teal: #38c9c4;
-  --rd-teal-dark: #5fd8d3;
-  --rd-aqua: #193e45;
+  --rd-navy-2: #12305a;
+  --rd-teal: #9fb8e8;
+  --rd-teal-dark: #9fb8e8;
+  --rd-aqua: #12305a;
   --rd-shadow: 0 14px 45px rgb(0 0 0 / 18%);
   --rd-shadow-small: 0 5px 16px rgb(0 0 0 / 16%);
 }
@@ -50,7 +50,7 @@
 .reader button:focus-visible,
 .reader a:focus-visible,
 .reader input:focus-visible {
-  outline: 3px solid #67c8e1;
+  outline: 3px solid #9fb8e8;
   outline-offset: 3px;
 }
 
@@ -78,7 +78,7 @@
   gap: 21px;
   height: var(--rd-top);
   padding: 0 22px;
-  background: linear-gradient(104deg, var(--rd-navy) 5%, var(--rd-navy-2) 68%, #117481 120%);
+  background: linear-gradient(104deg, var(--rd-navy) 5%, var(--rd-navy-2) 68%, #12305a 120%);
   box-shadow: 0 7px 20px rgb(8 42 72 / 11%);
   color: #fff;
 }
@@ -409,7 +409,7 @@
   overflow: hidden;
   padding: 42px clamp(23px, 5vw, 58px);
   border-radius: 23px;
-  background: linear-gradient(117deg, #0f3854 5%, #086b75 85%);
+  background: linear-gradient(117deg, #0c1230 5%, #12305a 85%);
   box-shadow: var(--rd-shadow);
   color: #fff;
 }
@@ -470,7 +470,7 @@
 .heroLead {
   max-width: 700px;
   margin: 0 0 21px;
-  color: #e6f2f5;
+  color: #e8eef8;
   font-size: 16px;
   line-height: 1.75;
 }
@@ -489,7 +489,7 @@
   border: 1px solid rgb(255 255 255 / 25%);
   border-radius: 999px;
   background: rgb(255 255 255 / 8%);
-  color: #e9f8f8;
+  color: #e8eef8;
   font-size: 12px;
   font-weight: 630;
 }
@@ -503,7 +503,7 @@
   border-radius: 10px;
   background: #fff;
   box-shadow: 0 8px 18px rgb(10 32 52 / 15%);
-  color: #123a54;
+  color: #12305a;
   font-size: 13px;
   font-weight: 780;
   text-decoration: none;

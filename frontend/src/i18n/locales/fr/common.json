@@ -10,26 +10,26 @@
   "mainNavigation": "Navigation principale",
   "navSectionLabel": "Portail",
   "nav": {
-    "dashboard": "Tableau de bord",
+    "dashboard": "Accueil",
     "exetat": "Préparer l'EXETAT",
     "library": "Bibliothèque",
     "games": "Jeux",
-    "progress": "Ma progression",
+    "progress": "Mes progrès",
     "about": "À propos",
     "freePath": "Parcours libre"
   },
   "navGroups": {
     "learning": "Parcours",
     "resources": "Ressources",
-    "reference": "Repères"
+    "reference": "Mon espace"
   },
   "courseNavigation": {
     "label": "Navigation des cours",
     "mobileSectionLabel": "Parcours scolaires",
-    "primary": "Cours primaires",
-    "secondary": "Cours secondaires",
+    "primary": "Parcours primaire",
+    "secondary": "Parcours secondaire",
     "exetat": "Préparation EXETAT",
-    "progress": "Ma progression",
+    "progress": "Mes progrès",
     "comingSoon": "À venir",
     "primaryLevels": "Niveaux du primaire",
     "secondaryInformation": "Disponibilité des cours secondaires",
@@ -69,7 +69,7 @@
     "imageAlt": "Une enseignante accompagne des élèves utilisant des tablettes et des ordinateurs dans une classe moderne.",
     "imageCaption": "Le numérique comme outil d'apprentissage, au service de l'élève et de l'enseignant.",
     "howEyebrow": "Mode d'emploi",
-    "howTitle": "Comment utiliser Mbuyamba ?",
+    "howTitle": "Comment utiliser Yamba Academy ?",
     "howLead": "Ton parcours commence là où tu en as besoin. Tu peux venir pour découvrir, revoir, t'entraîner ou apprendre en jouant.",
     "steps": {
       "choose": {
@@ -123,5 +123,18 @@
     "sections": "Sections du Parcours libre",
     "tests": "Tests de raisonnement",
     "exams": "Préparations aux examens"
+  },
+  "headerSearch": {
+    "label": "Rechercher un cours, un jeu ou une page",
+    "placeholder": "Rechercher un cours, un jeu…",
+    "results": "Résultats de la recherche",
+    "empty": "Aucun résultat pour « {{query}} »",
+    "count_one": "{{count}} résultat",
+    "count_other": "{{count}} résultats",
+    "groups": {
+      "courses": "Cours",
+      "games": "Jeu",
+      "pages": "Page"
+    }
   }
 }

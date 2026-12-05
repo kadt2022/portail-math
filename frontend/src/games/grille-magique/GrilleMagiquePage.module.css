@@ -1,5 +1,11 @@
 /* Page de jeu autonome : le jeu lui-même est mis en forme par GrilleMagiqueGame.module.css. */
 .page {
+  /* Valeurs d'origine de la palette : cette page n'est pas concernée par la refonte des couleurs. */
+  --pm-brand: #17493f;
+  --pm-accent-dark: #b85c1c;
+  --pm-ink-soft: #5b6660;
+  --pm-line: #ece9e4;
+  --pm-surface-warm: #fef3e6;
   display: flex;
   max-width: 1100px;
   flex-direction: column;

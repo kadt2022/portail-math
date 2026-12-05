@@ -69,7 +69,7 @@
     "imageAlt": "A teacher supports students using tablets and computers in a modern classroom.",
     "imageCaption": "Digital tools used to support students and teachers.",
     "howEyebrow": "How it works",
-    "howTitle": "How do you use Mbuyamba?",
+    "howTitle": "How do you use Yamba Academy?",
     "howLead": "Your path starts wherever you need it to. Come to discover something new, review, practise, or learn through play.",
     "steps": {
       "choose": {
@@ -123,5 +123,18 @@
     "sections": "Free learning path sections",
     "tests": "Reasoning tests",
     "exams": "Exam preparation"
+  },
+  "headerSearch": {
+    "label": "Search for a course, a game or a page",
+    "placeholder": "Search for a course, a game…",
+    "results": "Search results",
+    "empty": "No result for “{{query}}”",
+    "count_one": "{{count}} result",
+    "count_other": "{{count}} results",
+    "groups": {
+      "courses": "Course",
+      "games": "Game",
+      "pages": "Page"
+    }
   }
 }
