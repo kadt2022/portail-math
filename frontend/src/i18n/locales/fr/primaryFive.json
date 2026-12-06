@@ -1,0 +1,2706 @@
+{
+  "course": {
+    "eyebrow": "Parcours de mathématiques",
+    "title": "5e primaire",
+    "lead": "Bienvenue au degré terminal ! Les nombres deviennent très grands, les problèmes demandent plusieurs étapes. Comprends avant de calculer : représente, estime, calcule, vérifie, puis explique. Ton avancement reste disponible pendant cette session.",
+    "published": "{{count}} leçons disponibles aujourd’hui"
+  },
+  "yamba": {
+    "name": "Yamba",
+    "courseWelcome": "Bienvenue en 5e primaire ! Je suis Yamba. Je te laisse chercher d'abord, puis je t'aide si tu en as besoin.",
+    "lessonTip": "Lis la situation deux fois. Que sais-tu ? Que cherches-tu ? Ensuite seulement, calcule.",
+    "lessonComplete": "Bravo ! Cette étape est terminée, on continue quand tu veux."
+  },
+  "status": {
+    "not-started": "À commencer",
+    "in-progress": "En cours",
+    "completed": "Terminé",
+    "coming-soon": "À venir"
+  },
+  "progress": {
+    "overall": "Ma progression générale",
+    "lessons": "{{completed}} / {{total}} leçons",
+    "moduleLessons": "{{completed}} / {{total}} leçons",
+    "plannedLessons": "{{total}} leçons prévues",
+    "module": "Progression du module {{number}}",
+    "steps": "{{completed}} / {{total}} étapes réussies",
+    "item": "Progression de {{title}}"
+  },
+  "actions": {
+    "start": "Commencer mon parcours",
+    "resume": "Reprendre la leçon",
+    "next-lesson": "Leçon suivante",
+    "next-module": "Module suivant",
+    "return-to-modules": "Retour à mes modules",
+    "review": "Revoir",
+    "backToCourse": "Retour au cours"
+  },
+  "moduleActions": {
+    "not-started": "Commencer",
+    "in-progress": "Reprendre",
+    "completed": "Revoir",
+    "view": "Voir le module"
+  },
+  "modules": {
+    "eyebrow": "10 modules · 40 leçons · 1 grand bilan",
+    "title": "Mon parcours de 5e primaire",
+    "orderHint": "Chaque leçon terminée fait avancer le compteur sur les 40 leçons de l'année.",
+    "number": "Module {{number}}",
+    "m1": {
+      "title": "Les nombres jusqu'au million"
+    },
+    "m2": {
+      "title": "Addition et soustraction"
+    },
+    "m3": {
+      "title": "Multiplier et diviser"
+    },
+    "m4": {
+      "title": "Fractions"
+    },
+    "m5": {
+      "title": "Nombres décimaux"
+    },
+    "m6": {
+      "title": "Proportionnalité et monnaie"
+    },
+    "m7": {
+      "title": "Mesures et conversions"
+    },
+    "m8": {
+      "title": "Géométrie, périmètre et aire"
+    },
+    "m9": {
+      "title": "Solides, volume et repérage"
+    },
+    "m10": {
+      "title": "Données et résolution de problèmes"
+    }
+  },
+  "module": {
+    "referenceLead": "Les quatre leçons et l’évaluation de ce module sont publiées : observe, manipule, puis vérifie tes réponses.",
+    "pendingLead": "Ce module est planifié. Ses activités seront ajoutées après validation pédagogique.",
+    "pathEyebrow": "Petites étapes",
+    "pathTitle": "Les leçons du module",
+    "pathHint": "Un contenu à venir ne produit jamais de progression."
+  },
+  "lessons": {
+    "number": "Leçon {{number}}",
+    "plannedTitle": "Titre pédagogique à confirmer",
+    "u01l01": {
+      "title": "Valeur de position"
+    },
+    "u01l02": {
+      "title": "Lire et écrire"
+    },
+    "u01l03": {
+      "title": "Comparer et encadrer"
+    },
+    "u01l04": {
+      "title": "Arrondir et estimer"
+    },
+    "u02l01": {
+      "title": "Calcul mental"
+    },
+    "u02l02": {
+      "title": "Addition posée"
+    },
+    "u02l03": {
+      "title": "Soustraction posée"
+    },
+    "u02l04": {
+      "title": "Problèmes additifs"
+    },
+    "u03l01": {
+      "title": "Multiples et facteurs"
+    },
+    "u03l02": {
+      "title": "Multiplication posée"
+    },
+    "u03l03": {
+      "title": "Division posée"
+    },
+    "u03l04": {
+      "title": "Quotient et reste"
+    },
+    "u04l01": {
+      "title": "Fractions équivalentes"
+    },
+    "u04l02": {
+      "title": "Comparer des fractions"
+    },
+    "u04l03": {
+      "title": "Additionner des fractions"
+    },
+    "u04l04": {
+      "title": "Fraction d'une quantité"
+    },
+    "u05l01": {
+      "title": "Dixièmes et centièmes"
+    },
+    "u05l02": {
+      "title": "Comparer des décimaux"
+    },
+    "u05l03": {
+      "title": "Additionner et soustraire des décimaux"
+    },
+    "u05l04": {
+      "title": "Multiplier un décimal"
+    },
+    "u06l01": {
+      "title": "Prix unitaire"
+    },
+    "u06l02": {
+      "title": "Tableau proportionnel"
+    },
+    "u06l03": {
+      "title": "Budget et monnaie"
+    },
+    "u06l04": {
+      "title": "Échelles simples"
+    },
+    "u07l01": {
+      "title": "Longueurs"
+    },
+    "u07l02": {
+      "title": "Masses et capacités"
+    },
+    "u07l03": {
+      "title": "Durées"
+    },
+    "u07l04": {
+      "title": "Mesures composées"
+    },
+    "u08l01": {
+      "title": "Triangles et quadrilatères"
+    },
+    "u08l02": {
+      "title": "Construire avec précision"
+    },
+    "u08l03": {
+      "title": "Périmètre"
+    },
+    "u08l04": {
+      "title": "Aire du rectangle et du triangle"
+    },
+    "u09l01": {
+      "title": "Solides usuels"
+    },
+    "u09l02": {
+      "title": "Patrons"
+    },
+    "u09l03": {
+      "title": "Volume par cubes-unités"
+    },
+    "u09l04": {
+      "title": "Coordonnées et déplacements"
+    },
+    "u10l01": {
+      "title": "Tableaux et graphiques"
+    },
+    "u10l02": {
+      "title": "Moyenne simple"
+    },
+    "u10l03": {
+      "title": "Problèmes à plusieurs étapes"
+    },
+    "u10l04": {
+      "title": "Créer, expliquer, vérifier"
+    }
+  },
+  "evaluation": {
+    "label": "Évaluation du module",
+    "title": "Évaluation",
+    "u01": {
+      "title": "Évaluation - Unité 1"
+    },
+    "u02": {
+      "title": "Évaluation - Unité 2"
+    },
+    "u03": {
+      "title": "Évaluation - Unité 3"
+    },
+    "u04": {
+      "title": "Évaluation - Unité 4"
+    },
+    "u05": {
+      "title": "Évaluation - Unité 5"
+    },
+    "u06": {
+      "title": "Évaluation - Unité 6"
+    },
+    "u07": {
+      "title": "Évaluation - Unité 7"
+    },
+    "u08": {
+      "title": "Évaluation - Unité 8"
+    },
+    "u09": {
+      "title": "Évaluation - Unité 9"
+    },
+    "u10": {
+      "title": "Évaluation - Unité 10"
+    },
+    "finalTitle": "Grand bilan final"
+  },
+  "steps": {
+    "situation": "Situation de départ",
+    "discover": "Je découvre",
+    "manipulate": "Je manipule",
+    "example": "Exemple guidé",
+    "practice": "Je m'entraîne",
+    "reflect": "Je réfléchis",
+    "play": "Mini-jeu",
+    "remember": "Je retiens",
+    "check": "Je vérifie",
+    "assess": "Auto-évaluation"
+  },
+  "breadcrumbs": {
+    "label": "Fil d'Ariane du cours",
+    "course": "5e primaire"
+  },
+  "lesson": {
+    "label": "Leçon",
+    "loading": "Chargement du contenu de la leçon…",
+    "objectiveLabel": "Mon objectif",
+    "duration": "Environ 40 minutes",
+    "stepProgress": "Étape {{current}} sur {{total}} — {{label}}",
+    "progressLabel": "Progression dans la leçon",
+    "back": "Retour au module",
+    "continue": "Continuer",
+    "finish": "Terminer la leçon",
+    "finishEvaluation": "Terminer l'évaluation"
+  },
+  "activity": {
+    "validate": "Vérifier ma réponse",
+    "validating": "Vérification…",
+    "validationUnavailable": "La vérification est momentanément indisponible. Réessaie.",
+    "success": "Bravo, cette activité est réussie !",
+    "progressRound": "{{current}} / {{total}}"
+  },
+  "blocks": {
+    "situation": {
+      "eyebrow": "Situation de départ"
+    },
+    "discover": {
+      "eyebrow": "Je découvre et je comprends"
+    },
+    "example": {
+      "eyebrow": "Exemple guidé"
+    },
+    "remember": {
+      "eyebrow": "Je retiens"
+    },
+    "confirmContinue": "J’ai compris, je continue",
+    "assess": {
+      "eyebrow": "Auto-évaluation",
+      "prompt": "Comment as-tu réussi cette évaluation ?",
+      "options": {
+        "alone": "Réussi seul",
+        "withSupport": "Réussi avec un schéma",
+        "retry": "Leçon à reprendre"
+      },
+      "confirm": "Valider mon auto-évaluation"
+    }
+  },
+  "exercise": {
+    "placeValue": {
+      "target": "Forme le nombre {{number}}",
+      "cm": "CM",
+      "dm": "DM",
+      "um": "UM",
+      "c": "C",
+      "d": "D",
+      "u": "U",
+      "decrease": "Enlever un compteur de {{label}}",
+      "increase": "Ajouter un compteur à {{label}}",
+      "representation": "{{cm}} CM, {{dm}} DM, {{um}} UM, {{c}} C, {{d}} D et {{u}} U"
+    },
+    "words": {
+      "choose": "Choisis la bonne écriture"
+    },
+    "compare": {
+      "chooseSymbol": "Choisis le bon symbole",
+      "symbolLabel": {
+        "less": "plus petit que",
+        "greater": "plus grand que",
+        "equal": "égal à"
+      }
+    },
+    "sequence": {
+      "blankLabel": "Nombre manquant"
+    },
+    "order": {
+      "available": "Nombres à ranger",
+      "pick": "Placer le nombre {{number}}",
+      "placed": "Nombres déjà rangés",
+      "removeFromPosition": "Retirer le nombre {{number}} de la position {{position}}"
+    },
+    "numberInRange": {
+      "prompt": "Écris un nombre compris entre {{min}} et {{max}}."
+    },
+    "numeric": {
+      "answerLabel": "Ma réponse"
+    },
+    "measure": {
+      "fieldLabel": "Ma réponse en {{unit}}"
+    },
+    "fraction": {
+      "target": "Colorie {{shaded}} parts sur {{parts}}",
+      "bar": "Bande de {{parts}} parts égales",
+      "part": "Part {{number}}",
+      "count": "{{shaded}} parts coloriées sur {{parts}}"
+    },
+    "column": {
+      "label": "Opération posée : {{operation}}",
+      "units": "Chiffre des unités",
+      "tens": "Chiffre des dizaines",
+      "hundreds": "Chiffre des centaines",
+      "thousands": "Chiffre des unités de mille",
+      "tenThousands": "Chiffre des dizaines de mille",
+      "hundredThousands": "Chiffre des centaines de mille",
+      "millions": "Chiffre des millions"
+    },
+    "grid": {
+      "target": "Amène le pion en ({{column}}, {{row}})",
+      "position": "Le pion est en ({{column}}, {{row}})",
+      "status": "Position ({{column}}, {{row}}) · déplacements : {{count}}",
+      "up": "↑ Haut",
+      "down": "↓ Bas",
+      "left": "← Gauche",
+      "right": "→ Droite",
+      "restart": "Recommencer"
+    },
+    "steps": {
+      "available": "Étapes à placer",
+      "placed": "Étapes rangées",
+      "remove": "Retirer l'étape {{position}}"
+    },
+    "visual": {
+      "fractionBars": "Bandes partagées en parts égales",
+      "fractionBar": "Bande de {{parts}} parts égales dont {{shaded}} colorées",
+      "barChart": "Diagramme en bâtons, 1 case = {{value}}",
+      "barCells": "{{label}} : {{count}} cases",
+      "barLegend": "Échelle : 1 case = {{value}}",
+      "numberLine": "Droite graduée de {{from}} à {{to}}",
+      "shape": {
+        "square": "Quadrilatère à quatre côtés égaux et quatre angles droits",
+        "rectangle": "Quadrilatère à quatre angles droits",
+        "isosceles-triangle": "Triangle avec deux côtés égaux",
+        "right-triangle": "Triangle avec un angle droit",
+        "trapezoid": "Quadrilatère avec une seule paire de côtés parallèles",
+        "rhombus": "Quadrilatère à quatre côtés égaux, posé sur la pointe",
+        "circle": "Cercle avec son centre et un rayon",
+        "cube": "Solide à six faces carrées",
+        "cuboid": "Solide à six faces rectangulaires",
+        "cylinder": "Solide avec deux bases rondes et une surface courbe",
+        "cone": "Solide avec une base ronde et une pointe",
+        "cube-net": "Six carrés assemblés en croix",
+        "broken-net": "Six carrés alignés"
+      }
+    }
+  },
+  "lessonComplete": {
+    "eyebrow": "Bravo",
+    "title": "Leçon terminée !",
+    "evaluationTitle": "Évaluation terminée !",
+    "message": "Ta progression est enregistrée pour cette session.",
+    "backToModule": "Retour au module",
+    "nextLesson": "Leçon suivante",
+    "nextEvaluation": "Passer l'évaluation",
+    "nextModule": "Module suivant",
+    "backToCourse": "Retour à mes modules"
+  },
+  "errors": {
+    "moduleNotFound": "Ce module n'existe pas.",
+    "lessonNotFound": "Cette leçon n'est pas disponible.",
+    "contentUnavailable": "Le contenu de cette leçon est momentanément indisponible."
+  },
+  "content": {
+    "common": {
+      "title": {
+        "manipulate": "Je manipule",
+        "practice": "À toi de jouer",
+        "reflect": "Je réfléchis",
+        "play": "Mini-jeu",
+        "check": "Je vérifie",
+        "question": "Question"
+      },
+      "instruction": {
+        "numeric": "Calcule, puis écris ta réponse (avec une virgule si besoin).",
+        "choice": "Lis bien, puis choisis la bonne réponse.",
+        "measure": "Écris ta réponse dans chaque case, avec la bonne unité.",
+        "column": "Pose l'opération et écris le résultat chiffre par chiffre.",
+        "placeValue": "Règle les compteurs pour former le nombre.",
+        "words": "Associe chaque nombre à son écriture.",
+        "compare": "Choisis le bon symbole pour chaque paire.",
+        "order": "Range les nombres dans l'ordre demandé.",
+        "orderAscending": "Range ces nombres du plus petit au plus grand.",
+        "orderDescending": "Range ces nombres du plus grand au plus petit.",
+        "range": "Plusieurs réponses sont justes : écris-en une.",
+        "fraction": "Colorie le bon nombre de parts.",
+        "grid": "Guide le pion avec les flèches jusqu'à la case cible.",
+        "steps": "Touche les étapes dans le bon ordre."
+      },
+      "evaluationIntro": "Travaille seul d'abord. Montre tes étapes sur ton cahier et explique au moins une réponse.",
+      "unit": {
+        "fc": "FC",
+        "mm": "mm",
+        "cm": "cm",
+        "m": "m",
+        "km": "km",
+        "g": "g",
+        "kg": "kg",
+        "ml": "mL",
+        "l": "L",
+        "h": "h",
+        "min": "min",
+        "cm2": "cm²",
+        "m2": "m²",
+        "cubes": "cubes-unités",
+        "objects": "objets",
+        "boxes": "boîtes pleines",
+        "packs": "paquets",
+        "leftover": "restants",
+        "teams": "équipes",
+        "bottles": "bouteilles",
+        "spent": "FC dépensés",
+        "left": "FC restants",
+        "points": "points",
+        "portions": "portions",
+        "fruits": "fruits",
+        "squares": "cases",
+        "units": "unités",
+        "layers": "couches",
+        "marbles": "billes",
+        "times": "fois",
+        "faces": "faces",
+        "angles": "angles droits",
+        "summits": "sommet(s)",
+        "rectangles": "rectangles",
+        "tiles": "carreaux",
+        "unitSquares": "carrés-unités",
+        "shapeSquares": "carrés"
+      }
+    },
+    "u01l01": {
+      "objective": "Je peux donner la valeur d'un chiffre dans un grand nombre.",
+      "situation": "Au bureau de l'environnement d'une province imaginaire, Chantal lit l'affiche : « 348 726 arbres recensés ». Son frère Mbuyi demande : « Que vaut le chiffre 4 dans ce nombre ? Et le 8 ? Ce sont pourtant de simples chiffres ! »",
+      "discover": "Dans notre système décimal, chaque rang vaut dix fois celui placé à sa droite. De droite à gauche : unités (U), dizaines (D), centaines (C), unités de mille (UM), dizaines de mille (DM), centaines de mille (CM). La valeur absolue d'un chiffre est le chiffre lui-même ; sa valeur relative dépend de sa place. Dans 348 726, le 4 est au rang des dizaines de mille : il vaut 4 × 10 000 = 40 000. Le 8 est au rang des unités de mille : il vaut 8 000.",
+      "remember": "Dans notre système décimal, chaque rang vaut dix fois celui placé à sa droite. La valeur d'un chiffre dépend de sa place dans le nombre.",
+      "example": {
+        "steps": [
+          "Je place 348 726 dans le tableau : 3 CM, 4 DM, 8 UM, 7 C, 2 D et 6 U.",
+          "Le chiffre 4 est au rang des dizaines de mille.",
+          "Sa valeur est 4 × 10 000 = 40 000."
+        ],
+        "easy": "Facile. Décompose 507 304.",
+        "medium": "Intermédiaire. Quelle est la valeur du 8 dans 682 150 ?",
+        "reflection": "Réflexion. Forme le nombre qui a 9 CM, 2 UM, 6 D et 3 U."
+      },
+      "manipulate": {
+        "hint": "Commence par le chiffre de gauche : c'est celui des centaines de mille.",
+        "strongHint": "Lis le nombre par tranches : la tranche des milliers donne CM, DM et UM ; la tranche des unités donne C, D et U. Un zéro laisse le compteur à 0.",
+        "instruction": "Règle les six compteurs CM, DM, UM, C, D et U pour former chaque nombre."
+      },
+      "practice": {
+        "hint": "Place chaque chiffre de 507 304 dans le tableau : il y a un zéro au rang des dizaines de mille.",
+        "strongHint": "5 CM = 500 000 ; 0 DM ; 7 UM = 7 000 ; 3 C = 300 ; 0 D ; 4 U.",
+        "prompt": "Quelle est la décomposition de 507 304 ?",
+        "c0": "50 000 + 7 000 + 300 + 4",
+        "c1": "500 000 + 7 000 + 300 + 4",
+        "c2": "500 000 + 70 000 + 300 + 4"
+      },
+      "reflect": {
+        "hint": "Écris un chiffre par rang, de CM à U, sans oublier les zéros.",
+        "strongHint": "CM 9, DM 0, UM 2, C 0, D 6, U 3.",
+        "prompt": "Quel nombre a 9 centaines de mille, 2 unités de mille, 6 dizaines et 3 unités ? Les autres rangs valent 0."
+      },
+      "play": {
+        "hint": "Compte les rangs depuis la droite : U, D, C, UM, DM.",
+        "strongHint": "Le 2e chiffre en partant de la gauche est celui des dizaines de mille.",
+        "prompt": "Dans 482 716, quel chiffre habite la maison des dizaines de mille ?",
+        "title": "Chaque chiffre dans sa maison"
+      },
+      "check": {
+        "hint": "Repère le rang du 8 en comptant depuis la droite.",
+        "strongHint": "Le 8 est au rang des dizaines de mille : 8 × 10 000.",
+        "prompt": "Quelle est la valeur du chiffre 8 dans 682 150 ?"
+      }
+    },
+    "u01l02": {
+      "objective": "Je peux passer des chiffres aux mots et inversement.",
+      "situation": "Le registre de la bibliothèque indique 604 018 consultations (nombre imaginaire). La bibliothécaire demande à Chantal de lire ce nombre à voix haute pendant la réunion. Comment ne pas se tromper avec ce zéro au milieu ?",
+      "discover": "On lit un grand nombre par tranches de trois chiffres, en partant de la gauche : d'abord la classe des milliers, suivie du mot « mille », puis la classe des unités. Un rang vide est marqué par un zéro : il ne se lit pas, mais il tient la place. 604 018 se lit « six cent quatre mille dix-huit ». « Mille » ne prend jamais de s, et devant « mille », « cent » et « vingt » ne prennent pas de s : deux cent mille, quatre-vingt mille.",
+      "remember": "On lit la classe des milliers, puis celle des unités ; un rang vide reste marqué par un zéro.",
+      "example": {
+        "steps": [
+          "Je sépare les tranches : 604 | 018.",
+          "Tranche des milliers : 604 → « six cent quatre », puis « mille ».",
+          "Tranche des unités : 018 → « dix-huit » ; le zéro ne se lit pas.",
+          "604 018 se lit : six cent quatre mille dix-huit."
+        ],
+        "easy": "Facile. Écris en chiffres : huit cent trente mille quarante-deux.",
+        "medium": "Intermédiaire. Écris 275 106 en lettres.",
+        "reflection": "Réflexion. Quel nombre vient juste après 999 999 ?"
+      },
+      "manipulate": {
+        "hint": "Sépare les tranches de trois chiffres : la tranche de gauche est suivie de « mille ».",
+        "strongHint": "604 018 = 604 mille et 18 ; 830 042 = 830 mille et 42.",
+        "instruction": "Associe chaque nombre à son écriture en lettres ou en chiffres."
+      },
+      "practice": {
+        "hint": "Tranche des milliers : 830. Tranche des unités : quarante-deux.",
+        "strongHint": "Quarante-deux s'écrit 042 dans la tranche des unités : 830 042.",
+        "prompt": "Écris en chiffres : huit cent trente mille quarante-deux."
+      },
+      "reflect": {
+        "hint": "Ajoute 1 : chaque 9 devient 0 et la retenue avance jusqu'au million.",
+        "strongHint": "999 999 + 1 = un million, soit 1 suivi de six zéros.",
+        "prompt": "Quel nombre vient juste après 999 999 ?"
+      },
+      "play": {
+        "hint": "Lis la tranche des milliers, puis celle des unités.",
+        "strongHint": "275 106 : 275 mille et 106 ; un million s'écrit avec six zéros.",
+        "title": "Le nombre et son écriture"
+      },
+      "check": {
+        "hint": "Sépare 275 | 106.",
+        "strongHint": "275 → deux cent soixante-quinze, puis mille, puis 106 → cent six.",
+        "prompt": "Comment écrit-on 275 106 en lettres ?",
+        "c0": "deux cent cinquante-sept mille cent six",
+        "c1": "deux cent soixante-quinze mille seize",
+        "c2": "deux cent soixante-quinze mille cent six"
+      }
+    },
+    "u01l03": {
+      "objective": "Je peux ordonner et encadrer de grands nombres.",
+      "situation": "Deux zones de reboisement annoncent leurs résultats : la zone A a planté 425 980 arbres, la zone B 425 908 (nombres imaginaires). Les deux nombres se ressemblent beaucoup ! Quelle zone a planté le plus ?",
+      "discover": "Pour comparer deux nombres entiers, on compte d'abord leurs chiffres : celui qui en a le plus est le plus grand. S'ils ont autant de chiffres, on compare de gauche à droite, rang par rang, jusqu'au premier chiffre différent. Pour encadrer un nombre entre deux milliers consécutifs, on cherche le millier juste avant et le millier juste après : 347 000 < 347 825 < 348 000.",
+      "remember": "On compare les chiffres de gauche à droite, au premier rang différent.",
+      "example": {
+        "steps": [
+          "425 980 et 425 908 ont six chiffres chacun.",
+          "Je compare de gauche à droite : 4 = 4, 2 = 2, 5 = 5, 9 = 9.",
+          "Aux dizaines : 8 dizaines > 0 dizaine, donc 425 980 > 425 908."
+        ],
+        "easy": "Facile. Compare 425 980 et 425 908.",
+        "medium": "Intermédiaire. Range 98 999, 100 001 et 99 100 du plus petit au plus grand.",
+        "reflection": "Réflexion. Encadre 347 825 entre deux milliers consécutifs."
+      },
+      "manipulate": {
+        "hint": "Compte d'abord les chiffres, puis compare de gauche à droite.",
+        "strongHint": "Le premier chiffre différent décide : le nombre qui l'a le plus grand est le plus grand.",
+        "instruction": "Compare chaque paire de nombres avec <, > ou =."
+      },
+      "practice": {
+        "hint": "Les quatre premiers chiffres sont les mêmes… regarde bien les dizaines.",
+        "strongHint": "Dizaines : 8 contre 0."
+      },
+      "reflect": {
+        "hint": "Garde les chiffres jusqu'aux unités de mille, puis remplace le reste par des zéros.",
+        "strongHint": "Le millier juste avant est 347 000 ; le suivant est 348 000.",
+        "prompt": "Entre quels milliers consécutifs se trouve 347 825 ?",
+        "c0": "Entre 340 000 et 350 000",
+        "c1": "Entre 347 000 et 348 000",
+        "c2": "Entre 347 800 et 347 900"
+      },
+      "play": {
+        "hint": "Le nombre doit commencer par 425 mille.",
+        "strongHint": "425 908 est plus grand que 425 000 et plus petit que 426 000.",
+        "prompt": "Quel nombre est compris entre 425 000 et 426 000 ?",
+        "c0": "426 100",
+        "c1": "424 980",
+        "c2": "425 908",
+        "title": "Les bornes qui encadrent le nombre"
+      },
+      "check": {
+        "hint": "Compte les chiffres : un des nombres en a six.",
+        "strongHint": "98 999 < 99 100 < 100 001."
+      }
+    },
+    "u01l04": {
+      "objective": "Je peux choisir un arrondi utile.",
+      "situation": "Au stade, le compteur affiche 46 580 visiteurs. Le lendemain, le journal écrit : « Environ 47 000 spectateurs ». Mbuyi s'indigne : « Ce n'est pas le bon nombre ! » Le journaliste a-t-il menti ?",
+      "discover": "Arrondir, c'est remplacer un nombre par un nombre proche, plus simple. On regarde le chiffre juste à droite du rang demandé : s'il vaut 0, 1, 2, 3 ou 4, le chiffre du rang ne change pas ; s'il vaut 5, 6, 7, 8 ou 9, on ajoute 1 au chiffre du rang. Les chiffres à droite deviennent des zéros. 46 580 arrondi au millier donne 47 000, car le chiffre des centaines est 5. Arrondir permet d'estimer vite un résultat.",
+      "remember": "On regarde le chiffre juste à droite du rang demandé : 5 ou plus fait augmenter le rang ; 4 ou moins le laisse tel quel.",
+      "example": {
+        "steps": [
+          "Je veux arrondir 46 580 au millier.",
+          "Le chiffre des unités de mille est 6 ; le chiffre juste à sa droite (les centaines) est 5.",
+          "5 ou plus : j'ajoute 1 au chiffre des milliers et je mets des zéros à droite.",
+          "46 580 arrondi au millier donne 47 000."
+        ],
+        "easy": "Facile. Arrondis 83 249 à la centaine.",
+        "medium": "Intermédiaire. Arrondis 596 700 à la dizaine de mille.",
+        "reflection": "Réflexion. Estime 198 400 + 301 900."
+      },
+      "manipulate": {
+        "hint": "Le milieu entre 40 000 et 50 000 est 45 000.",
+        "strongHint": "46 580 est après 45 000 : il est plus proche de 50 000.",
+        "prompt": "Sur la droite graduée de 40 000 à 50 000, le point A marque 46 580. De quelle dizaine de mille est-il le plus proche ?",
+        "c0": "De 40 000",
+        "c1": "De 50 000",
+        "c2": "Il est exactement au milieu",
+        "instruction": "Observe la position du point sur la droite, puis choisis."
+      },
+      "practice": {
+        "hint": "Le chiffre des centaines est 2 ; regarde le chiffre des dizaines.",
+        "strongHint": "4 < 5 : on garde 2 centaines et on met des zéros à droite.",
+        "prompt": "Arrondis 83 249 à la centaine."
+      },
+      "reflect": {
+        "hint": "198 400 est proche de 200 000.",
+        "strongHint": "200 000 + 300 000 = 500 000.",
+        "prompt": "Estime 198 400 + 301 900 en arrondissant chaque nombre à la centaine de mille."
+      },
+      "play": {
+        "hint": "Regarde le chiffre des centaines.",
+        "strongHint": "Le chiffre des centaines est 4 : on garde 72 milliers.",
+        "prompt": "Arrondis 72 450 au millier le plus proche.",
+        "title": "Vers la borne la plus proche"
+      },
+      "check": {
+        "hint": "Le chiffre des dizaines de mille est 9 ; regarde le chiffre des unités de mille.",
+        "strongHint": "6 ≥ 5 : 59 dizaines de mille deviennent 60 dizaines de mille, soit 600 000.",
+        "prompt": "Arrondis 596 700 à la dizaine de mille."
+      }
+    },
+    "u01eval": {
+      "q1": {
+        "hint": "Repère le rang du 8.",
+        "strongHint": "Le 8 est au rang des dizaines de mille.",
+        "prompt": "Quelle est la valeur du chiffre 8 dans 682 150 ?"
+      },
+      "q2": {
+        "hint": "Sépare les tranches : 275 | 106.",
+        "strongHint": "275 mille, puis cent six.",
+        "prompt": "Comment écrit-on 275 106 en lettres ?",
+        "c0": "deux cent soixante-quinze mille cent six",
+        "c1": "deux cent cinquante-sept mille cent six",
+        "c2": "deux cent soixante-quinze mille seize"
+      },
+      "q3": {
+        "hint": "Compte d'abord les chiffres de chaque nombre.",
+        "strongHint": "Le nombre à six chiffres est le plus grand."
+      },
+      "q4": {
+        "hint": "Regarde le chiffre des unités de mille.",
+        "strongHint": "6 ≥ 5 : on passe à la dizaine de mille supérieure.",
+        "prompt": "Arrondis 596 700 à la dizaine de mille."
+      }
+    },
+    "u02l01": {
+      "objective": "Je peux utiliser la décomposition et la compensation.",
+      "situation": "Une caisse de l'école contient 2 998 fiches. Le directeur en reçoit 305 de plus. Kasongo veut connaître le total sans poser l'opération. Il se dit : « 2 998, c'est presque 3 000 ! »",
+      "discover": "Pour calculer vite et juste, on peut remplacer un nombre par un nombre rond proche, puis corriger l'écart : c'est la compensation. 2 998 + 305 = 3 000 + 305 − 2 = 3 303. On peut aussi décomposer : 8 250 − 990 = 8 250 − 900 − 90 = 7 350 − 90 = 7 260. Dans une soustraction, ajouter le même nombre aux deux termes ne change pas la différence.",
+      "remember": "On peut remplacer 2 998 par 3 000, puis corriger l'écart : c'est la compensation.",
+      "example": {
+        "steps": [
+          "2 998 est proche de 3 000 : il manque 2.",
+          "Je calcule 3 000 + 305 = 3 305.",
+          "J'ai ajouté 2 de trop : 3 305 − 2 = 3 303.",
+          "Je vérifie par estimation : 3 000 + 300 = 3 300, c'est proche."
+        ],
+        "easy": "Facile. Calcule 4 999 + 640.",
+        "medium": "Intermédiaire. Calcule 8 250 − 990.",
+        "reflection": "Réflexion. Complète : 3 750 + … = 5 000."
+      },
+      "manipulate": {
+        "hint": "Les bonds doivent faire 640 en tout.",
+        "strongHint": "1 + 639 = 640 : on passe par 5 000, puis on ajoute ce qui reste.",
+        "prompt": "Sur la ligne numérique, quels bonds calculent 4 999 + 640 ?",
+        "c0": "+ 1 pour arriver à 5 000, puis + 639",
+        "c1": "+ 1 pour arriver à 5 000, puis + 640",
+        "c2": "− 1, puis + 640",
+        "instruction": "Choisis la suite de bonds qui donne le bon total."
+      },
+      "practice": {
+        "hint": "4 999 est presque 5 000.",
+        "strongHint": "5 000 + 640 = 5 640, puis on enlève 1.",
+        "prompt": "Calcule 4 999 + 640."
+      },
+      "reflect": {
+        "hint": "Avance par bonds : de 3 750 à 4 000, puis à 5 000.",
+        "strongHint": "250 + 1 000 = 1 250.",
+        "prompt": "Complète : 3 750 + … = 5 000."
+      },
+      "play": {
+        "hint": "Compte les bonds de chaque chemin.",
+        "strongHint": "Passer par le nombre rond 3 000 ne demande que deux bonds.",
+        "prompt": "Pour aller de 2 998 à 3 303, quel chemin a le moins de bonds ?",
+        "c0": "+ 100 trois fois, puis + 5",
+        "c1": "+ 2 jusqu'à 3 000, puis + 303",
+        "c2": "+ 1, trois cent cinq fois",
+        "title": "Le chemin le plus court"
+      },
+      "check": {
+        "hint": "990 est presque 1 000.",
+        "strongHint": "8 250 − 1 000 = 7 250 ; on a enlevé 10 de trop : on les rajoute.",
+        "prompt": "Calcule 8 250 − 990."
+      }
+    },
+    "u02l02": {
+      "objective": "Je peux additionner plusieurs grands nombres.",
+      "situation": "Trois écoles participent à un concours de lecture. Elles annoncent 48 765, 36 890 et 7 945 pages lues (nombres imaginaires). Combien de pages ont-elles lues ensemble ?",
+      "discover": "Pour additionner de grands nombres, on les pose en colonnes en alignant les rangs : unités sous unités, dizaines sous dizaines, et ainsi de suite. On calcule de droite à gauche. Quand la somme d'un rang dépasse 9, on écrit le chiffre des unités et on retient la dizaine au rang suivant. On vérifie ensuite par une estimation.",
+      "remember": "On aligne les rangs et on traite les retenues de droite à gauche.",
+      "example": {
+        "steps": [
+          "Unités : 5 + 0 + 5 = 10 → j'écris 0 et je retiens 1.",
+          "Dizaines : 1 + 6 + 9 + 4 = 20 → j'écris 0 et je retiens 2.",
+          "Centaines : 2 + 7 + 8 + 9 = 26 → j'écris 6 et je retiens 2.",
+          "Milliers : 2 + 8 + 6 + 7 = 23 → j'écris 3 et je retiens 2. Dizaines de mille : 2 + 4 + 3 = 9.",
+          "48 765 + 36 890 + 7 945 = 93 600 pages."
+        ],
+        "easy": "Facile. Calcule 67 845 + 28 967.",
+        "medium": "Intermédiaire. Calcule 105 608 + 9 794 + 888.",
+        "reflection": "Réflexion. Estime, puis calcule 249 650 + 151 275."
+      },
+      "manipulate": {
+        "hint": "Commence par les unités : 5 + 0 + 5.",
+        "strongHint": "Pense aux retenues : unités 10, dizaines 20, centaines 26, milliers 23.",
+        "instruction": "Pose l'addition des trois nombres et écris le total chiffre par chiffre."
+      },
+      "practice": {
+        "hint": "Aligne les unités et calcule de droite à gauche.",
+        "strongHint": "Unités : 5 + 7 = 12 → j'écris 2 et je retiens 1."
+      },
+      "reflect": {
+        "hint": "L'estimation donne environ 400 000 : ton résultat doit être proche.",
+        "strongHint": "Pose l'addition : 0 + 5 = 5 ; 5 + 7 = 12 ; 6 + 2 + 1 = 9…",
+        "prompt": "Estime d'abord (250 000 + 150 000), puis calcule exactement 249 650 + 151 275."
+      },
+      "play": {
+        "hint": "Les unités de 728 doivent être sous les unités de 4 506.",
+        "strongHint": "4 506 + 728 : 6 + 8 = 14, 0 + 2 + 1 = 3, 5 + 7 = 12, 4 + 1 = 5.",
+        "prompt": "Neema a posé 4 506 + 728 en alignant les nombres à gauche et a trouvé 11 786. Quelle est la bonne somme ?",
+        "c0": "11 786",
+        "c1": "5 334",
+        "c2": "5 234",
+        "title": "Répare l'alignement"
+      },
+      "check": {
+        "hint": "Pose les trois nombres en alignant bien les unités.",
+        "strongHint": "Unités : 8 + 4 + 8 = 20 → j'écris 0 et je retiens 2.",
+        "prompt": "Calcule 105 608 + 9 794 + 888."
+      }
+    },
+    "u02l03": {
+      "objective": "Je peux calculer un reste ou un écart.",
+      "situation": "Un dépôt imaginaire possède 100 000 cahiers. Il en distribue 47 856 aux écoles de la province. Combien de cahiers reste-t-il dans le dépôt ?",
+      "discover": "Pour soustraire, on pose le grand nombre en haut et on aligne les rangs. On calcule de droite à gauche. Si un chiffre du haut est trop petit, on échange : on prend 1 au rang de gauche, qui devient 10 au rang de droite. La valeur totale ne change pas. On vérifie par l'addition : différence + petit nombre = grand nombre.",
+      "remember": "On échange entre les rangs sans changer la valeur totale, puis on vérifie par l'addition.",
+      "example": {
+        "steps": [
+          "100 000 : j'échange 1 centaine de mille contre 9 DM, 9 UM, 9 C, 9 D et 10 U.",
+          "Je soustrais rang par rang : 10 − 6 = 4 ; 9 − 5 = 4 ; 9 − 8 = 1 ; 9 − 7 = 2 ; 9 − 4 = 5.",
+          "100 000 − 47 856 = 52 144.",
+          "Je vérifie : 52 144 + 47 856 = 100 000."
+        ],
+        "easy": "Facile. Calcule 80 305 − 26 978.",
+        "medium": "Intermédiaire. Calcule 500 000 − 198 765.",
+        "reflection": "Réflexion. Quel est l'écart entre 275 900 et 199 850 ?"
+      },
+      "manipulate": {
+        "hint": "100 000 n'a que des zéros : il faut échanger 1 centaine de mille.",
+        "strongHint": "Après l'échange, le haut devient 9, 9, 9, 9 et 10 aux unités : 10 − 6, 9 − 5, 9 − 8, 9 − 7, 9 − 4.",
+        "instruction": "Pose la soustraction et écris la différence chiffre par chiffre."
+      },
+      "practice": {
+        "hint": "Aux unités, 5 est plus petit que 8, et il n'y a pas de dizaine : échange d'abord 1 centaine contre 10 dizaines, puis 1 dizaine contre 10 unités.",
+        "strongHint": "Vérifie ton résultat en lui ajoutant 26 978 : tu dois retrouver 80 305."
+      },
+      "reflect": {
+        "hint": "L'écart se calcule par une soustraction : grand nombre − petit nombre.",
+        "strongHint": "275 900 − 199 850 ; vérifie en ajoutant 199 850 au résultat.",
+        "prompt": "Quel est l'écart entre 275 900 et 199 850 ?"
+      },
+      "play": {
+        "hint": "Compare chaque chiffre du haut avec celui du bas.",
+        "strongHint": "2 ≥ 1, 5 ≥ 3, 4 ≥ 2 et 6 ≥ 1 : aucun échange n'est utile.",
+        "prompt": "Pour calculer 6 452 − 1 231, faut-il faire un échange ?",
+        "c0": "Oui, aux unités",
+        "c1": "Oui, aux centaines",
+        "c2": "Non : chaque chiffre du haut est assez grand",
+        "title": "Seulement les échanges utiles"
+      },
+      "check": {
+        "hint": "Comme pour 100 000, il faut échanger 1 centaine de mille.",
+        "strongHint": "Vérifie : ton résultat + 198 765 doit donner 500 000.",
+        "prompt": "Calcule 500 000 − 198 765."
+      }
+    },
+    "u02l04": {
+      "objective": "Je peux modéliser une situation à plusieurs étapes.",
+      "situation": "Une collecte de livres pour la bibliothèque du quartier compte 12 500 livres. Elle en reçoit encore 8 750, puis elle en distribue 6 400 à des écoles. Combien de livres reste-t-il ? Avant de calculer, Tshala se demande : que sais-je ? Que cherche-t-on ?",
+      "discover": "Un problème contient des données (ce que l'on sait) et une question (ce que l'on cherche). Un schéma en barres aide à distinguer le total, les parties, l'ajout, le retrait et l'écart. On suit cinq étapes : je lis deux fois, je repère les données et la question, je choisis les opérations, je calcule, puis je réponds par une phrase et je vérifie.",
+      "remember": "Un schéma en barres aide à distinguer le total, les parties, l'ajout, le retrait et l'écart.",
+      "example": {
+        "steps": [
+          "Données : 12 500 livres ; 8 750 reçus ; 6 400 distribués. Question : combien en reste-t-il ?",
+          "Je dessine une barre et j'ajoute : 12 500 + 8 750 = 21 250 livres.",
+          "Je retire ce qui est distribué : 21 250 − 6 400 = 14 850.",
+          "Phrase-réponse : il reste 14 850 livres."
+        ],
+        "easy": "Facile. 18 750 objets arrivent dans un dépôt vide, puis 4 980 repartent. Combien en reste-t-il ?",
+        "medium": "Intermédiaire. Un stock de 35 000 objets ; 18 450 sont déjà utilisés. Combien en reste-t-il ?",
+        "reflection": "Réflexion. Invente une histoire pour le calcul 50 000 − 17 650."
+      },
+      "manipulate": {
+        "hint": "On ne calcule jamais avant d'avoir compris la question.",
+        "strongHint": "Lire, repérer, choisir, calculer, répondre.",
+        "s0": "Je lis l'énoncé deux fois.",
+        "s1": "Je repère les données et la question.",
+        "s2": "Je choisis les opérations.",
+        "s3": "Je calcule.",
+        "s4": "J'écris une phrase-réponse et je vérifie.",
+        "instruction": "Remets les cinq étapes de la résolution d'un problème dans l'ordre."
+      },
+      "practice": {
+        "hint": "Des objets partent : c'est un retrait.",
+        "strongHint": "18 750 − 4 980 ; vérifie en ajoutant 4 980.",
+        "prompt": "18 750 objets arrivent dans un dépôt vide, puis 4 980 repartent. Combien en reste-t-il ?"
+      },
+      "reflect": {
+        "hint": "Le calcul est une soustraction : l'histoire doit parler d'un retrait ou d'un reste.",
+        "strongHint": "Dépenser fait diminuer la somme : il reste 32 350 FC.",
+        "prompt": "Quelle histoire correspond au calcul 50 000 − 17 650 ?",
+        "c0": "Une classe a 50 000 FC et reçoit 17 650 FC. Combien a-t-elle ?",
+        "c1": "Une classe a 50 000 FC et dépense 17 650 FC. Combien lui reste-t-il ?",
+        "c2": "Une classe dépense 17 650 FC chaque jour pendant 50 000 jours."
+      },
+      "play": {
+        "hint": "Recevoir fait augmenter le stock, livrer le fait diminuer.",
+        "strongHint": "D'abord 24 000 + 6 500, ensuite on retire 9 800.",
+        "prompt": "Un dépôt a 24 000 sacs, en reçoit 6 500, puis en livre 9 800. Quelles opérations faut-il, dans l'ordre ?",
+        "c0": "Deux additions",
+        "c1": "Une soustraction, puis une multiplication",
+        "c2": "Une addition, puis une soustraction",
+        "title": "Les opérations avant le calcul"
+      },
+      "check": {
+        "hint": "Le total est connu, une partie aussi : cherche l'autre partie.",
+        "strongHint": "35 000 − 18 450 ; vérifie : résultat + 18 450 = 35 000.",
+        "prompt": "Un stock de 35 000 objets ; 18 450 sont déjà utilisés. Combien en reste-t-il ?"
+      }
+    },
+    "u02eval": {
+      "q1": {
+        "hint": "990 est presque 1 000.",
+        "strongHint": "8 250 − 1 000 + 10.",
+        "prompt": "Calcule 8 250 − 990."
+      },
+      "q2": {
+        "hint": "Aligne les unités des trois nombres.",
+        "strongHint": "Unités : 8 + 4 + 8 = 20 → j'écris 0, je retiens 2."
+      },
+      "q3": {
+        "hint": "Échange 1 centaine de mille.",
+        "strongHint": "Vérifie : résultat + 198 765 = 500 000."
+      },
+      "q4": {
+        "hint": "Cherche la partie qui manque.",
+        "strongHint": "35 000 − 18 450.",
+        "prompt": "Un stock de 35 000 objets ; 18 450 sont déjà utilisés. Combien en reste-t-il ?"
+      }
+    },
+    "u03l01": {
+      "objective": "Je peux reconnaître multiples, facteurs et divisibilité simple.",
+      "situation": "Le gérant d'un dépôt de boissons veut ranger 24 bouteilles en rangées égales, sans en laisser une seule de côté. Il peut faire 2 rangées de 12… mais existe-t-il d'autres façons ?",
+      "discover": "Un facteur (ou diviseur) d'un nombre le divise exactement, sans reste. Un multiple d'un nombre s'obtient en le multipliant par un nombre entier. 24 = 1 × 24 = 2 × 12 = 3 × 8 = 4 × 6 : les facteurs de 24 sont 1, 2, 3, 4, 6, 8, 12 et 24, et 24 est un multiple de chacun d'eux. Un nombre qui se termine par 0 ou 5 est un multiple de 5 ; un nombre pair est un multiple de 2.",
+      "remember": "Un facteur divise exactement un nombre ; un multiple est obtenu en multipliant.",
+      "example": {
+        "steps": [
+          "Je cherche les produits égaux à 24 : 1 × 24, 2 × 12, 3 × 8, 4 × 6.",
+          "Après 4 × 6, je retrouve les mêmes facteurs dans l'autre ordre : la liste est complète.",
+          "Les facteurs de 24 sont 1, 2, 3, 4, 6, 8, 12 et 24."
+        ],
+        "easy": "Facile. Donne les facteurs de 18.",
+        "medium": "Intermédiaire. 45 est-il un multiple de 5 ?",
+        "reflection": "Réflexion. Quel est le plus petit multiple commun non nul de 4 et de 6 ?"
+      },
+      "manipulate": {
+        "hint": "Une seule rangée de 24 jetons est aussi un rectangle.",
+        "strongHint": "5 × 5 = 25 : il faudrait un jeton de plus. Il y a quatre rectangles.",
+        "prompt": "Avec 24 jetons, quels rectangles peut-on construire sans reste ?",
+        "c0": "2 × 12, 3 × 8 et 4 × 6 seulement",
+        "c1": "1 × 24, 2 × 12, 3 × 8, 4 × 6",
+        "c2": "1 × 24, 2 × 12, 3 × 8, 5 × 5",
+        "instruction": "Imagine les rangées de jetons, puis choisis la liste complète et juste."
+      },
+      "practice": {
+        "hint": "Cherche les produits égaux à 18 : 1 × 18, 2 × 9…",
+        "strongHint": "18 = 1 × 18 = 2 × 9 = 3 × 6 ; 4 ne divise pas 18.",
+        "prompt": "Quels sont tous les facteurs de 18 ?",
+        "c0": "2, 3, 6 et 9",
+        "c1": "1, 2, 3, 4, 6, 9 et 18",
+        "c2": "1, 2, 3, 6, 9 et 18"
+      },
+      "reflect": {
+        "hint": "Écris les multiples de 4 : 4, 8, 12, 16… et ceux de 6 : 6, 12, 18…",
+        "strongHint": "Le premier nombre présent dans les deux listes est la réponse.",
+        "prompt": "Quel est le plus petit nombre non nul qui est à la fois un multiple de 4 et un multiple de 6 ?"
+      },
+      "play": {
+        "hint": "Cherche les produits égaux à 36, sans oublier 6 × 6.",
+        "strongHint": "1 × 36, 2 × 18, 3 × 12, 4 × 9, 6 × 6.",
+        "prompt": "Combien de rectangles différents peut-on construire avec 36 jetons ? (4 × 9 et 9 × 4 comptent pour un seul rectangle ; un carré compte aussi comme un rectangle.)",
+        "title": "Tous les rectangles possibles"
+      },
+      "check": {
+        "hint": "Regarde le dernier chiffre de 45.",
+        "strongHint": "Un nombre qui se termine par 0 ou 5 est un multiple de 5.",
+        "prompt": "45 est-il un multiple de 5 ?",
+        "c0": "Oui, car 45 = 9 × 5",
+        "c1": "Non, car 45 est impair",
+        "c2": "Non, car 45 n'est pas dans la table de 10"
+      }
+    },
+    "u03l02": {
+      "objective": "Je peux multiplier par un nombre de deux ou trois chiffres.",
+      "situation": "Une imprimerie imaginaire prépare 248 paquets de 36 fiches pour les écoles. Combien de fiches doit-elle imprimer ? Le calcul est trop long pour le faire de tête.",
+      "discover": "Pour multiplier par un nombre de deux ou trois chiffres, on décompose le multiplicateur : 36 = 30 + 6. On calcule les produits partiels (248 × 6, puis 248 × 30 en décalant d'un rang), puis on les additionne en respectant les rangs. On vérifie par une estimation : 250 × 36 = 9 000, proche du résultat.",
+      "remember": "On calcule les produits partiels, puis on les additionne en respectant les rangs.",
+      "example": {
+        "steps": [
+          "36 = 30 + 6.",
+          "Premier produit partiel : 248 × 6 = 1 488.",
+          "Deuxième produit partiel : 248 × 30 = 7 440 (on décale d'un rang).",
+          "J'additionne : 1 488 + 7 440 = 8 928 fiches."
+        ],
+        "easy": "Facile. Calcule 425 × 38.",
+        "medium": "Intermédiaire. Calcule 306 × 124.",
+        "reflection": "Réflexion. Estime 798 × 51."
+      },
+      "manipulate": {
+        "hint": "Sur ton cahier : 248 × 6, puis 248 × 30.",
+        "strongHint": "1 488 + 7 440 : écris le total ici.",
+        "instruction": "Calcule les produits partiels sur ton cahier, puis écris le produit final chiffre par chiffre."
+      },
+      "practice": {
+        "hint": "38 = 30 + 8 : calcule 425 × 8 et 425 × 30.",
+        "strongHint": "3 400 + 12 750."
+      },
+      "reflect": {
+        "hint": "798 est proche de 800 ; 51 est proche de 50.",
+        "strongHint": "800 × 50 = 40 000 (le calcul exact donne 40 698).",
+        "prompt": "Estime 798 × 51 en arrondissant chaque facteur."
+      },
+      "play": {
+        "hint": "Décompose 124 selon ses rangs.",
+        "strongHint": "124 = 100 + 20 + 4 : chaque chiffre garde la valeur de son rang.",
+        "prompt": "Pour calculer 306 × 124, quels produits partiels faut-il additionner ?",
+        "c0": "306 × 1, 306 × 2 et 306 × 4",
+        "c1": "306 × 4, 306 × 20 et 306 × 100",
+        "c2": "306 × 4, 306 × 2 et 306 × 1",
+        "title": "Assemble les produits partiels"
+      },
+      "check": {
+        "hint": "124 = 100 + 20 + 4.",
+        "strongHint": "1 224 + 6 120 + 30 600.",
+        "prompt": "Calcule 306 × 124."
+      }
+    },
+    "u03l03": {
+      "objective": "Je peux diviser par un nombre d'un ou deux chiffres.",
+      "situation": "Pour un grand concours, 4 368 fiches doivent être réparties également entre 24 groupes d'élèves. Combien de fiches chaque groupe recevra-t-il ?",
+      "discover": "Diviser, c'est partager en parts égales. On prend d'abord assez de chiffres du dividende pour que le diviseur y entre, on cherche combien de fois, on multiplie, on soustrait, puis on abaisse le chiffre suivant. À chaque étape, le reste partiel doit être plus petit que le diviseur. On vérifie par la multiplication : quotient × diviseur + reste = dividende.",
+      "remember": "À chaque étape, le reste partiel doit être plus petit que le diviseur ; on vérifie par la multiplication.",
+      "example": {
+        "steps": [
+          "Dans 43 (centaines), 24 entre 1 fois : 1 × 24 = 24, il reste 19.",
+          "J'abaisse 6 : dans 196, 24 entre 8 fois : 8 × 24 = 192, il reste 4.",
+          "J'abaisse 8 : dans 48, 24 entre 2 fois, il reste 0.",
+          "4 368 ÷ 24 = 182 ; je vérifie : 182 × 24 = 4 368."
+        ],
+        "easy": "Facile. Calcule 5 460 ÷ 15.",
+        "medium": "Intermédiaire. Calcule 9 072 ÷ 28.",
+        "reflection": "Réflexion. Vérifie que 7 560 ÷ 35 = 216."
+      },
+      "manipulate": {
+        "hint": "24 × 2 = 48 : est-ce plus petit que 43 ?",
+        "strongHint": "24 × 1 = 24 et il reste 19, plus petit que 24.",
+        "prompt": "Première étape de 4 368 ÷ 24 : combien de fois 24 entre-t-il dans 43 ?",
+        "instruction": "Commence la division : trouve le premier chiffre du quotient."
+      },
+      "practice": {
+        "hint": "Dans 54, combien de fois 15 ?",
+        "strongHint": "15 × 3 = 45, reste 9 ; on abaisse 6 : 96… Vérifie avec quotient × 15.",
+        "prompt": "Calcule 5 460 ÷ 15."
+      },
+      "reflect": {
+        "hint": "La division se vérifie avec l'opération inverse.",
+        "strongHint": "Quotient × diviseur = dividende : 216 × 35 = 7 560.",
+        "prompt": "Comment vérifier que 7 560 ÷ 35 = 216 ?",
+        "c0": "Je calcule 7 560 + 35",
+        "c1": "Je calcule 216 × 35 et je trouve 7 560",
+        "c2": "Je calcule 216 − 35"
+      },
+      "play": {
+        "hint": "Distribue d'abord les centaines : 8 ÷ 7.",
+        "strongHint": "1 centaine, reste 1 ; 19 dizaines ÷ 7 = 2, reste 5 ; 56 ÷ 7 = 8.",
+        "prompt": "896 cahiers sont répartis également entre 7 classes. Combien chaque classe en reçoit-elle ?",
+        "title": "Distribue chaque rang"
+      },
+      "check": {
+        "hint": "Dans 90, combien de fois 28 ?",
+        "strongHint": "28 × 3 = 84, reste 6 ; 67 ÷ 28 = 2, reste 11 ; 112 ÷ 28 = 4.",
+        "prompt": "Calcule 9 072 ÷ 28."
+      }
+    },
+    "u03l04": {
+      "objective": "Je peux prendre une décision avec le reste.",
+      "situation": "253 personnes partent en excursion dans des minibus de 18 places. L'organisateur calcule 253 ÷ 18 et trouve 14, reste 1. Faut-il commander 14 ou 15 minibus ?",
+      "discover": "Dans une division avec reste : dividende = diviseur × quotient + reste, et le reste est toujours plus petit que le diviseur. Selon la question, on garde le quotient ou on ajoute un groupe : pour que tout le monde voyage, la personne qui reste a aussi besoin d'une place.",
+      "remember": "Dividende = diviseur × quotient + reste, avec un reste plus petit que le diviseur ; certaines questions exigent un groupe de plus.",
+      "example": {
+        "steps": [
+          "253 ÷ 18 : 18 × 14 = 252, il reste 1.",
+          "Donc 253 = 18 × 14 + 1.",
+          "14 minibus sont pleins, mais 1 personne attend encore.",
+          "Il faut donc 15 minibus pour que tout le monde parte."
+        ],
+        "easy": "Facile. On range 347 objets dans des boîtes de 16. Combien de boîtes pleines ? Combien d'objets restent ?",
+        "medium": "Intermédiaire. 620 élèves forment des équipes de 24. Combien d'équipes faut-il pour que chacun en ait une ?",
+        "reflection": "Réflexion. Peut-on avoir un reste de 9 quand on divise par 7 ?"
+      },
+      "manipulate": {
+        "hint": "12 × 7 = 84 et 12 × 8 = 96 : lequel dépasse 89 ?",
+        "strongHint": "89 = 12 × 7 + 5.",
+        "prompt": "Tu groupes 89 jetons par paquets de 12. Combien de paquets complets fais-tu ? Combien de jetons restent ?",
+        "instruction": "Écris le nombre de paquets et le nombre de jetons restants."
+      },
+      "practice": {
+        "hint": "16 × 20 = 320 : continue à partir de là.",
+        "strongHint": "16 × 21 = 336 et 347 − 336 = 11.",
+        "prompt": "On range 347 objets dans des boîtes de 16. Combien de boîtes sont pleines ? Combien d'objets restent ?"
+      },
+      "reflect": {
+        "hint": "Avec un reste de 9, pourrait-on encore faire un groupe de 7 ?",
+        "strongHint": "9 = 7 + 2 : on ferait un groupe de plus et il resterait 2.",
+        "prompt": "Peut-on avoir un reste de 9 quand on divise par 7 ?",
+        "c0": "Oui, si le dividende est grand",
+        "c1": "Oui, le reste peut valoir n'importe quoi",
+        "c2": "Non : le reste doit être plus petit que 7"
+      },
+      "play": {
+        "hint": "100 = 45 × 2 + 10 : que fait-on des 10 élèves ?",
+        "strongHint": "Tout le monde part : les 10 élèves restants ont besoin d'un car de plus.",
+        "prompt": "Un car a 45 places. 100 élèves partent en excursion. Combien de cars faut-il ?",
+        "c0": "2 cars",
+        "c1": "3 cars",
+        "c2": "2 cars, et 10 élèves restent à l'école",
+        "title": "Que devient le reste ?"
+      },
+      "check": {
+        "hint": "620 ÷ 24 : 24 × 25 = 600.",
+        "strongHint": "25 équipes accueillent seulement 600 élèves : les 20 autres forment une équipe de plus.",
+        "prompt": "620 élèves forment des équipes de 24. Combien d'équipes faut-il pour que chacun en ait une ?"
+      }
+    },
+    "u03eval": {
+      "q1": {
+        "hint": "Regarde le dernier chiffre.",
+        "strongHint": "Se termine par 0 ou 5 : multiple de 5.",
+        "prompt": "45 est-il un multiple de 5 ?",
+        "c0": "Non, car 45 est impair",
+        "c1": "Oui, car 45 = 9 × 5",
+        "c2": "Non, car 45 n'est pas dans la table de 10"
+      },
+      "q2": {
+        "hint": "124 = 100 + 20 + 4 : calcule les produits partiels sur ton cahier.",
+        "strongHint": "1 224 + 6 120 + 30 600."
+      },
+      "q3": {
+        "hint": "Dans 90, combien de fois 28 ?",
+        "strongHint": "Vérifie : quotient × 28 = 9 072.",
+        "prompt": "Calcule 9 072 ÷ 28."
+      },
+      "q4": {
+        "hint": "24 × 25 = 600 : reste-t-il des élèves ?",
+        "strongHint": "Les 20 élèves restants forment une équipe de plus.",
+        "prompt": "620 élèves forment des équipes de 24. Combien d'équipes faut-il pour que chacun en ait une ?"
+      }
+    },
+    "u04l01": {
+      "objective": "Je peux produire des fractions de même valeur.",
+      "situation": "Neema et Baraka ont chacun une bande de papier de même longueur. Neema colorie 3 parts sur 4 ; Baraka partage sa bande en 8 et colorie 6 parts. En superposant les bandes, ils découvrent que les parties coloriées ont exactement la même longueur. Comment est-ce possible ?",
+      "discover": "Deux fractions sont équivalentes quand elles représentent la même part du même tout. Si on multiplie (ou divise) le numérateur et le dénominateur par le même nombre, la valeur ne change pas : 3/4 = 6/8, car chaque quart a été partagé en deux. Simplifier une fraction, c'est diviser ses deux termes par un même nombre : 12/18 = 2/3 (on divise par 6).",
+      "remember": "Multiplier ou diviser le numérateur et le dénominateur par le même nombre conserve la valeur de la fraction.",
+      "example": {
+        "steps": [
+          "3/4 : je colorie 3 parts sur 4.",
+          "Je partage chaque quart en deux : la bande a maintenant 8 parts.",
+          "Les 3 parts colorées deviennent 6 parts sur 8 : 3/4 = 6/8.",
+          "J'ai multiplié le numérateur et le dénominateur par 2."
+        ],
+        "easy": "Facile. Complète : 2/5 = …/15.",
+        "medium": "Intermédiaire. Simplifie 12/18.",
+        "reflection": "Réflexion. 4/6 et 10/15 sont-elles égales ?"
+      },
+      "manipulate": {
+        "hint": "Chaque quart de la bande correspond à 2 huitièmes.",
+        "strongHint": "3 quarts = 3 × 2 huitièmes = 6 huitièmes : colorie 6 parts.",
+        "instruction": "La bande est partagée en 8 parts égales. Colorie la même longueur que 3/4 de la bande."
+      },
+      "practice": {
+        "hint": "Par quel nombre multiplie-t-on 5 pour obtenir 15 ?",
+        "strongHint": "5 × 3 = 15, donc on multiplie aussi 2 par 3.",
+        "prompt": "Complète : 2/5 = …/15. Quel est le numérateur qui manque ?"
+      },
+      "reflect": {
+        "hint": "Simplifie chaque fraction.",
+        "strongHint": "4/6 = 2/3 (÷ 2) et 10/15 = 2/3 (÷ 5).",
+        "prompt": "4/6 et 10/15 sont-elles égales ?",
+        "c0": "Oui : elles valent toutes les deux 2/3",
+        "c1": "Non : leurs dénominateurs sont différents",
+        "c2": "Non : 10/15 est plus grande car 10 > 4"
+      },
+      "play": {
+        "hint": "La moitié d'une bande de 8 parts, c'est combien de parts ?",
+        "strongHint": "1/2 = 4/8 : on multiplie les deux termes par 4.",
+        "prompt": "Quelle fraction est équivalente à 1/2 ? Observe les bandes.",
+        "c0": "4/6",
+        "c1": "2/6",
+        "c2": "4/8",
+        "title": "Superpose les bandes"
+      },
+      "check": {
+        "hint": "Cherche le plus grand nombre qui divise 12 et 18.",
+        "strongHint": "12 ÷ 6 = 2 et 18 ÷ 6 = 3.",
+        "prompt": "Quelle est la forme la plus simple de 12/18 ?",
+        "c0": "6/9",
+        "c1": "2/3",
+        "c2": "3/2"
+      }
+    },
+    "u04l02": {
+      "objective": "Je peux ordonner des fractions.",
+      "situation": "Deux groupes d'élèves cultivent des parcelles identiques du jardin scolaire. Le groupe A a déjà planté les 2/3 de sa parcelle, le groupe B les 3/4. Quel groupe est le plus avancé ?",
+      "discover": "Avec le même dénominateur, la plus grande fraction a le plus grand numérateur : 5/8 > 3/8. Avec des dénominateurs différents, on cherche un dénominateur commun : 2/3 = 8/12 et 3/4 = 9/12, donc 2/3 < 3/4. Une fraction dont le numérateur est plus grand que le dénominateur est plus grande que 1 : 7/6 > 1.",
+      "remember": "Avec des dénominateurs différents, on cherche un dénominateur commun ou on représente les fractions.",
+      "example": {
+        "steps": [
+          "Je cherche un dénominateur commun à 3 et à 4 : 12.",
+          "2/3 = 8/12 (× 4) et 3/4 = 9/12 (× 3).",
+          "8/12 < 9/12, donc 2/3 < 3/4 : le groupe B est le plus avancé."
+        ],
+        "easy": "Facile. Compare 3/5 et 2/3.",
+        "medium": "Intermédiaire. Range 1/2, 3/8 et 5/8 du plus petit au plus grand.",
+        "reflection": "Réflexion. 7/6 est-il plus grand que 1 ?"
+      },
+      "manipulate": {
+        "hint": "Compare la longueur coloriée sur chaque bande.",
+        "strongHint": "Il ne manque qu'un quart à la deuxième bande, mais un tiers à la première.",
+        "prompt": "Observe les deux bandes identiques : la première montre 2/3, la seconde 3/4. Quelle fraction est la plus grande ?",
+        "c0": "2/3",
+        "c1": "Elles sont égales",
+        "c2": "3/4",
+        "instruction": "Compare les parties coloriées des deux bandes."
+      },
+      "practice": {
+        "hint": "Cherche un dénominateur commun à 5 et à 3.",
+        "strongHint": "3/5 = 9/15 et 2/3 = 10/15.",
+        "prompt": "Compare 3/5 et 2/3.",
+        "c0": "3/5 > 2/3",
+        "c1": "3/5 < 2/3",
+        "c2": "3/5 = 2/3"
+      },
+      "reflect": {
+        "hint": "Combien de sixièmes faut-il pour faire un tout ?",
+        "strongHint": "6/6 = 1 et 7/6 = 1 + 1/6.",
+        "prompt": "7/6 est-il plus grand que 1 ?",
+        "c0": "Non : une fraction est toujours plus petite que 1",
+        "c1": "Oui : 7 sixièmes, c'est un tout (6/6) et encore 1/6",
+        "c2": "Non : 7/6 est égal à 1"
+      },
+      "play": {
+        "hint": "Écris les trois fractions en douzièmes.",
+        "strongHint": "3/4 = 9/12, 5/6 = 10/12, 2/3 = 8/12.",
+        "prompt": "Quelle est la plus grande fraction ?",
+        "c0": "3/4",
+        "c1": "5/6",
+        "c2": "2/3",
+        "title": "La plus grande fraction"
+      },
+      "check": {
+        "hint": "Écris 1/2 en huitièmes.",
+        "strongHint": "1/2 = 4/8 : 3/8 < 4/8 < 5/8.",
+        "prompt": "Range 1/2, 3/8 et 5/8 du plus petit au plus grand.",
+        "c0": "1/2 ; 3/8 ; 5/8",
+        "c1": "5/8 ; 1/2 ; 3/8",
+        "c2": "3/8 ; 1/2 ; 5/8"
+      }
+    },
+    "u04l03": {
+      "objective": "Je peux additionner et soustraire des fractions de même dénominateur.",
+      "situation": "Pour une course de relais imaginaire, une équipe parcourt les 3/10 du trajet, puis une deuxième équipe en parcourt les 4/10. Quelle part du trajet ont-elles parcourue ensemble ? Quelle part reste-t-il ?",
+      "discover": "Pour additionner (ou soustraire) deux fractions de même dénominateur, on additionne (ou on soustrait) les numérateurs et on garde le dénominateur : 3/10 + 4/10 = 7/10. Le dénominateur indique la taille des parts : il ne change pas. Un tout s'écrit 10/10, 7/7… : il reste donc 3/10 du trajet.",
+      "remember": "Avec le même dénominateur, on additionne (ou on soustrait) les numérateurs et on garde le dénominateur.",
+      "example": {
+        "steps": [
+          "3/10 + 4/10 : les parts sont des dixièmes.",
+          "3 dixièmes + 4 dixièmes = 7 dixièmes.",
+          "3/10 + 4/10 = 7/10 ; il reste 10/10 − 7/10 = 3/10 du trajet."
+        ],
+        "easy": "Facile. Calcule 2/9 + 5/9.",
+        "medium": "Intermédiaire. Calcule 7/8 − 3/8.",
+        "reflection": "Réflexion. Complète : 3/7 + … = 1."
+      },
+      "manipulate": {
+        "hint": "Colorie d'abord 3 parts, puis encore 4 parts.",
+        "strongHint": "3 dixièmes + 4 dixièmes = 7 dixièmes.",
+        "instruction": "Le trajet est partagé en 10 parts égales. Colorie 3/10, puis encore 4/10."
+      },
+      "practice": {
+        "hint": "Le dénominateur ne change pas : ce sont toujours des neuvièmes.",
+        "strongHint": "2 neuvièmes + 5 neuvièmes = 7 neuvièmes.",
+        "prompt": "Calcule 2/9 + 5/9.",
+        "c0": "7/18",
+        "c1": "7/9",
+        "c2": "10/9"
+      },
+      "reflect": {
+        "hint": "Un tout, c'est 7/7.",
+        "strongHint": "3/7 + 4/7 = 7/7 = 1.",
+        "prompt": "Complète : 3/7 + …/7 = 1. Quel numérateur manque ?"
+      },
+      "play": {
+        "hint": "Une unité, c'est 5/5.",
+        "strongHint": "2 + 3 = 5 cinquièmes.",
+        "prompt": "Quelles parts forment exactement une unité ?",
+        "c0": "2/5 + 2/5",
+        "c1": "3/5 + 3/5",
+        "c2": "2/5 + 3/5",
+        "title": "Compose l'unité"
+      },
+      "check": {
+        "hint": "On soustrait les numérateurs, on garde les huitièmes.",
+        "strongHint": "7 − 3 = 4 huitièmes, et 4/8 = 1/2.",
+        "prompt": "Calcule 7/8 − 3/8.",
+        "c0": "10/8",
+        "c1": "4/16",
+        "c2": "4/8, soit 1/2"
+      }
+    },
+    "u04l04": {
+      "objective": "Je peux calculer une part d'un ensemble.",
+      "situation": "Au jardin scolaire, on a semé 40 jeunes plants. Le maître annonce que les 3/5 des plants sont prêts à être repiqués. Combien de plants cela représente-t-il ?",
+      "discover": "Pour calculer une fraction d'une quantité, on divise la quantité par le dénominateur (la valeur d'une part), puis on multiplie par le numérateur (le nombre de parts prises). 3/5 de 40 : 40 ÷ 5 = 8, puis 8 × 3 = 24. Pour retrouver le tout à partir d'une partie : si les 3/8 d'un nombre valent 18, alors 1/8 vaut 6, et le tout vaut 6 × 8 = 48.",
+      "remember": "On divise la quantité par le dénominateur, puis on multiplie par le numérateur.",
+      "example": {
+        "steps": [
+          "3/5 de 40 : je partage 40 en 5 parts égales.",
+          "40 ÷ 5 = 8 : une part vaut 8 plants.",
+          "Je prends 3 parts : 8 × 3 = 24.",
+          "24 plants sont prêts à être repiqués."
+        ],
+        "easy": "Facile. Calcule 1/4 de 60.",
+        "medium": "Intermédiaire. Calcule 2/3 de 45.",
+        "reflection": "Réflexion. Les 3/8 d'un nombre valent 18. Quel est ce nombre ?"
+      },
+      "manipulate": {
+        "hint": "Le dénominateur 5 indique le nombre de groupes égaux.",
+        "strongHint": "40 ÷ 5 : cherche 5 × ? = 40.",
+        "prompt": "Répartis les 40 plants en 5 groupes égaux. Combien de plants y a-t-il dans chaque groupe ?",
+        "instruction": "Partage les plants en groupes égaux pour trouver la valeur d'une part."
+      },
+      "practice": {
+        "hint": "Un quart : on partage en 4 parts égales.",
+        "strongHint": "60 ÷ 4 = 15.",
+        "prompt": "Calcule 1/4 de 60."
+      },
+      "reflect": {
+        "hint": "Si 3 parts valent 18, combien vaut une part ?",
+        "strongHint": "Une part : 18 ÷ 3 = 6 ; le tout a 8 parts.",
+        "prompt": "Les 3/8 d'un nombre valent 18. Quel est ce nombre ?"
+      },
+      "play": {
+        "hint": "Un cinquième est une part sur 5.",
+        "strongHint": "La somme entière a 5 parts de 1 200 FC.",
+        "prompt": "Le cinquième d'une somme vaut 1 200 FC. Quelle est la somme entière ?",
+        "title": "Reconstitue le tout"
+      },
+      "check": {
+        "hint": "Un tiers de 45 : 45 ÷ 3.",
+        "strongHint": "45 ÷ 3 = 15, puis 15 × 2.",
+        "prompt": "Calcule 2/3 de 45."
+      }
+    },
+    "u04eval": {
+      "q1": {
+        "hint": "Divise 12 et 18 par le même nombre.",
+        "strongHint": "÷ 6 : 12/18 = 2/3.",
+        "prompt": "Quelle est la forme la plus simple de 12/18 ?",
+        "c0": "2/3",
+        "c1": "3/2",
+        "c2": "6/9"
+      },
+      "q2": {
+        "hint": "Écris 1/2 en huitièmes.",
+        "strongHint": "1/2 = 4/8.",
+        "prompt": "Range 1/2, 3/8 et 5/8 du plus petit au plus grand.",
+        "c0": "3/8 ; 1/2 ; 5/8",
+        "c1": "1/2 ; 3/8 ; 5/8",
+        "c2": "5/8 ; 3/8 ; 1/2"
+      },
+      "q3": {
+        "hint": "On garde les huitièmes.",
+        "strongHint": "7 − 3 = 4 huitièmes.",
+        "prompt": "Calcule 7/8 − 3/8.",
+        "c0": "4/16",
+        "c1": "4/8, soit 1/2",
+        "c2": "10/8"
+      },
+      "q4": {
+        "hint": "Un tiers de 45 d'abord.",
+        "strongHint": "15 × 2.",
+        "prompt": "Calcule 2/3 de 45."
+      }
+    },
+    "u05l01": {
+      "objective": "Je peux relier fractions et écritures décimales.",
+      "situation": "Esther mesure un morceau de tissu avec le mètre ruban de sa mère couturière : il mesure 2 m et 37 cm. Sur le cahier de commandes, sa mère écrit « 2,37 m ». Que veut dire ce nombre avec une virgule ?",
+      "discover": "Une unité partagée en 10 parts égales donne des dixièmes : 1/10 = 0,1. Partagée en 100 parts, elle donne des centièmes : 1/100 = 0,01. La virgule sépare la partie entière de la partie décimale. Dans 2,37, il y a 2 unités, 3 dixièmes et 7 centièmes, donc 2,37 = 2 + 37/100. Ajouter un zéro à la fin de la partie décimale ne change pas la valeur : 2,5 = 2,50.",
+      "remember": "Dans 2,37, le 3 représente trois dixièmes et le 7 sept centièmes.",
+      "example": {
+        "steps": [
+          "37/100 : 37 cases coloriées sur une grille de 100 cases.",
+          "37 centièmes s'écrit 0,37.",
+          "2 unités et 37 centièmes s'écrivent 2,37 : le 3 vaut 3 dixièmes, le 7 vaut 7 centièmes."
+        ],
+        "easy": "Facile. Écris 8/10 sous forme décimale.",
+        "medium": "Intermédiaire. Écris 4,06 en unités et centièmes.",
+        "reflection": "Réflexion. Complète : 7/100 = …"
+      },
+      "manipulate": {
+        "hint": "0,8, c'est 8 dixièmes.",
+        "strongHint": "Chaque part de la bande vaut 0,1 : colorie 8 parts.",
+        "instruction": "Une unité est partagée en 10 parts égales. Colorie 0,8 de l'unité."
+      },
+      "practice": {
+        "hint": "Les dixièmes s'écrivent avec un chiffre après la virgule.",
+        "strongHint": "8 dixièmes : 0 unité, virgule, 8.",
+        "prompt": "Écris 8/10 sous forme décimale."
+      },
+      "reflect": {
+        "hint": "Les centièmes s'écrivent avec deux chiffres après la virgule.",
+        "strongHint": "7 centièmes : 0 dixième et 7 centièmes, donc un zéro juste après la virgule.",
+        "prompt": "Écris 7/100 sous forme décimale."
+      },
+      "play": {
+        "hint": "Une case vaut 1/100 de la grille.",
+        "strongHint": "45 centièmes = 0,45.",
+        "prompt": "Sur une grille de 100 cases, 45 cases sont coloriées. Quel nombre décimal représente la partie coloriée ?",
+        "title": "Colorie la quantité exacte"
+      },
+      "check": {
+        "hint": "Regarde le rang du 6 : est-il le premier ou le deuxième chiffre après la virgule ?",
+        "strongHint": "Le 0 est au rang des dixièmes, le 6 au rang des centièmes.",
+        "prompt": "Que représente 4,06 ?",
+        "c0": "4 unités et 6 dixièmes",
+        "c1": "4 unités et 6 centièmes",
+        "c2": "46 centièmes"
+      }
+    },
+    "u05l02": {
+      "objective": "Je peux ordonner des nombres décimaux.",
+      "situation": "Trois rubans mesurent 2,5 m, 2,45 m et 2,05 m. Fiston affirme : « Le ruban de 2,45 m est le plus long, car 45 est plus grand que 5. » A-t-il raison ?",
+      "discover": "Pour comparer des nombres décimaux, on compare d'abord les parties entières. Si elles sont égales, on compare les dixièmes, puis les centièmes, et ainsi de suite. On peut ajouter des zéros à la fin pour avoir le même nombre de chiffres après la virgule : 2,5 = 2,50 et 2,50 > 2,45. Attention : on ne compare pas 45 et 5 comme des nombres entiers !",
+      "remember": "On aligne les virgules et on complète mentalement avec des zéros avant de comparer.",
+      "example": {
+        "steps": [
+          "Les parties entières de 2,5, 2,45 et 2,05 sont égales (2).",
+          "Je complète avec des zéros : 2,50 ; 2,45 ; 2,05.",
+          "Je compare les dixièmes : 5 > 4 > 0.",
+          "2,50 > 2,45 > 2,05 : Fiston s'est trompé."
+        ],
+        "easy": "Facile. Compare 3,7 et 3,68.",
+        "medium": "Intermédiaire. Range 0,9 ; 0,09 et 0,99 du plus petit au plus grand.",
+        "reflection": "Réflexion. Trouve un nombre compris entre 4,2 et 4,3."
+      },
+      "manipulate": {
+        "hint": "Écris les trois mesures avec deux chiffres après la virgule.",
+        "strongHint": "2,50 ; 2,45 ; 2,05 : compare les dixièmes 5, 4 et 0.",
+        "instruction": "Range les longueurs des rubans de la plus grande à la plus petite."
+      },
+      "practice": {
+        "hint": "Écris les deux nombres avec le même nombre de chiffres après la virgule.",
+        "strongHint": "3,70 et 3,68 ; 0,09 et 0,10 ; 12,305 et 12,350."
+      },
+      "reflect": {
+        "hint": "4,2 = 4,20 et 4,3 = 4,30 : cherche un nombre de centièmes entre les deux.",
+        "strongHint": "Par exemple 4,25 : il est plus grand que 4,20 et plus petit que 4,30."
+      },
+      "play": {
+        "hint": "Sur une droite graduée, plus un nombre est grand, plus il est à droite.",
+        "strongHint": "2,45 est juste au milieu entre la 4e et la 5e graduation (2,4 et 2,5).",
+        "prompt": "Trois points A, B et C sont placés sur la droite graduée de 2 à 3, avec une graduation tous les dixièmes. Lequel marque 2,45 m ?",
+        "c0": "A",
+        "c1": "B",
+        "c2": "C",
+        "title": "Le bon emplacement sur la ligne"
+      },
+      "check": {
+        "hint": "Écris les trois nombres avec deux chiffres après la virgule.",
+        "strongHint": "0,09 < 0,90 < 0,99."
+      }
+    },
+    "u05l03": {
+      "objective": "Je peux additionner et soustraire des nombres décimaux.",
+      "situation": "Une couturière coud deux bandes de tissu bout à bout : l'une mesure 3,75 m, l'autre 1,8 m. Quelle est la longueur totale ? Attention : 8 dixièmes, ce n'est pas 8 centièmes !",
+      "discover": "Pour additionner ou soustraire des nombres décimaux, on aligne les virgules : unités sous unités, dixièmes sous dixièmes, centièmes sous centièmes. On complète avec des zéros : 1,8 = 1,80 ; 10 = 10,00. On calcule comme avec des entiers, puis on place la virgule du résultat sous les autres virgules. On vérifie par une estimation.",
+      "remember": "On aligne les virgules et les rangs avant d'effectuer le calcul.",
+      "example": {
+        "steps": [
+          "J'écris 1,8 avec deux décimales : 1,80.",
+          "J'aligne les virgules : 3,75 + 1,80.",
+          "Je calcule comme des centièmes : 375 + 180 = 555.",
+          "3,75 + 1,80 = 5,55 m ; estimation : 4 + 2 = 6, c'est proche."
+        ],
+        "easy": "Facile. Calcule 6,48 + 2,7.",
+        "medium": "Intermédiaire. Calcule 10 − 3,65.",
+        "reflection": "Réflexion. Complète : 4,25 + … = 7."
+      },
+      "manipulate": {
+        "hint": "Les unités doivent être sous les unités.",
+        "strongHint": "1,8 = 1,80 : on aligne les virgules, puis on calcule.",
+        "prompt": "Quelle façon de poser 3,75 + 1,8 est correcte ?",
+        "c0": "3,75 + 0,18, les chiffres alignés à droite",
+        "c1": "3,75 + 18, sans virgule",
+        "c2": "3,75 + 1,80, les virgules alignées",
+        "instruction": "Choisis la pose qui aligne bien les rangs."
+      },
+      "practice": {
+        "hint": "Écris 2,7 avec deux décimales.",
+        "strongHint": "6,48 + 2,70 : 8 + 0 = 8 ; 4 + 7 = 11…",
+        "prompt": "Calcule 6,48 + 2,7."
+      },
+      "reflect": {
+        "hint": "Le nombre manquant est 7 − 4,25.",
+        "strongHint": "Avance par bonds : de 4,25 à 5 (0,75), puis de 5 à 7 (2).",
+        "prompt": "Complète : 4,25 + … = 7."
+      },
+      "play": {
+        "hint": "Neema a aligné les chiffres à droite au lieu d'aligner les virgules.",
+        "strongHint": "4,20 + 3,15 = 7,35.",
+        "prompt": "Neema calcule 4,2 + 3,15 et écrit 3,57. Quel est le bon résultat ?",
+        "c0": "7,17",
+        "c1": "7,35",
+        "c2": "3,57",
+        "title": "Répare l'alignement des virgules"
+      },
+      "check": {
+        "hint": "Écris 10 sous la forme 10,00.",
+        "strongHint": "10,00 − 3,65 ; vérifie : résultat + 3,65 = 10.",
+        "prompt": "Calcule 10 − 3,65."
+      }
+    },
+    "u05l04": {
+      "objective": "Je peux multiplier un nombre décimal par un entier.",
+      "situation": "Pour attacher des colis, Kalala coupe 4 morceaux de corde de 1,25 m chacun. Quelle longueur de corde a-t-il utilisée en tout ?",
+      "discover": "Pour multiplier un nombre décimal par un entier, on peut additionner plusieurs fois : 1,25 + 1,25 + 1,25 + 1,25. On peut aussi multiplier comme avec des entiers (125 × 4 = 500), puis replacer la virgule : le résultat a autant de chiffres après la virgule que le nombre décimal, ici deux. 1,25 × 4 = 5,00 = 5.",
+      "remember": "On multiplie comme avec des entiers, puis on replace la virgule : autant de chiffres après la virgule que dans le nombre décimal.",
+      "example": {
+        "steps": [
+          "Je multiplie sans la virgule : 125 × 4 = 500.",
+          "1,25 a deux chiffres après la virgule : le résultat en a deux aussi.",
+          "1,25 × 4 = 5,00 = 5 m de corde."
+        ],
+        "easy": "Facile. Calcule 2,4 × 6.",
+        "medium": "Intermédiaire. Calcule 0,75 × 8.",
+        "reflection": "Réflexion. 5 objets coûtent 1 250,50 FC chacun. Quel est le prix total ?"
+      },
+      "manipulate": {
+        "hint": "Deux morceaux font 2,50 m.",
+        "strongHint": "2,50 + 2,50 = 5,00.",
+        "prompt": "Additionne les quatre morceaux : 1,25 + 1,25 + 1,25 + 1,25.",
+        "instruction": "Mets les morceaux bout à bout : additionne leurs longueurs."
+      },
+      "practice": {
+        "hint": "Calcule d'abord 24 × 6.",
+        "strongHint": "24 × 6 = 144 ; un chiffre après la virgule.",
+        "prompt": "Calcule 2,4 × 6."
+      },
+      "reflect": {
+        "hint": "Multiplie 1 250,50 par 5 : × 10, puis la moitié.",
+        "strongHint": "1 250,50 × 10 = 12 505 ; la moitié est 6 252,50.",
+        "prompt": "5 objets coûtent 1 250,50 FC chacun. Quel est le prix total ?"
+      },
+      "play": {
+        "hint": "235 × 3, puis replace la virgule.",
+        "strongHint": "235 × 3 = 705 : deux chiffres après la virgule.",
+        "prompt": "3 rubans de 2,35 m sont mis bout à bout. Quelle est la longueur totale ?",
+        "title": "Compose le total exact"
+      },
+      "check": {
+        "hint": "75 × 8, puis deux chiffres après la virgule.",
+        "strongHint": "75 × 8 = 600, donc 6,00 = 6.",
+        "prompt": "Calcule 0,75 × 8."
+      }
+    },
+    "u05eval": {
+      "q1": {
+        "hint": "Quel est le rang du 6 ?",
+        "strongHint": "Deuxième chiffre après la virgule : les centièmes.",
+        "prompt": "Que représente 4,06 ?",
+        "c0": "4 unités et 6 centièmes",
+        "c1": "46 centièmes",
+        "c2": "4 unités et 6 dixièmes"
+      },
+      "q2": {
+        "hint": "Complète avec des zéros.",
+        "strongHint": "0,09 < 0,90 < 0,99."
+      },
+      "q3": {
+        "hint": "10 = 10,00.",
+        "strongHint": "Vérifie : résultat + 3,65 = 10.",
+        "prompt": "Calcule 10 − 3,65."
+      },
+      "q4": {
+        "hint": "75 × 8 d'abord.",
+        "strongHint": "600 centièmes = 6.",
+        "prompt": "Calcule 0,75 × 8."
+      }
+    },
+    "u06l01": {
+      "objective": "Je peux passer d'une quantité au prix.",
+      "situation": "À la papeterie de Tonton Kasongo, un paquet de 3 cahiers coûte 4 500 FC (prix imaginaire). Mbuyi n'a besoin que d'un cahier. Combien doit-il payer si chaque cahier a le même prix ?",
+      "discover": "Le prix unitaire est le prix d'un seul objet. On le trouve en divisant le prix total par la quantité : 4 500 FC ÷ 3 = 1 500 FC. Inversement, prix total = quantité × prix unitaire. Pour passer de 6 kg à 4 kg, on peut d'abord chercher le prix d'un seul kilogramme.",
+      "remember": "Le prix unitaire se trouve en divisant le prix total par la quantité.",
+      "example": {
+        "steps": [
+          "Données : 3 cahiers, 4 500 FC en tout. Question : le prix d'un cahier.",
+          "Je partage le prix total en 3 : 4 500 ÷ 3 = 1 500.",
+          "Un cahier coûte 1 500 FC ; je vérifie : 3 × 1 500 = 4 500."
+        ],
+        "easy": "Facile. 5 objets coûtent 6 000 FC. Combien coûte un objet ?",
+        "medium": "Intermédiaire. Un objet vaut 750 FC. Combien coûtent 8 objets ?",
+        "reflection": "Réflexion. 6 kg coûtent 12 000 FC. Combien coûtent 4 kg ?"
+      },
+      "manipulate": {
+        "hint": "Partage les billets en 3 tas égaux.",
+        "strongHint": "4 500 ÷ 3 = 1 500 ; vérifie : 3 × 1 500 = 4 500.",
+        "prompt": "3 cahiers coûtent 4 500 FC. Combien coûte un cahier ?",
+        "instruction": "Partage la somme entre les trois cahiers."
+      },
+      "practice": {
+        "hint": "Prix unitaire = prix total ÷ quantité.",
+        "strongHint": "6 000 ÷ 5 : cherche 5 × ? = 6 000.",
+        "prompt": "5 objets coûtent 6 000 FC. Combien coûte un objet ?"
+      },
+      "reflect": {
+        "hint": "Cherche d'abord le prix d'un kilogramme.",
+        "strongHint": "1 kg : 12 000 ÷ 6 = 2 000 FC ; puis 4 × 2 000.",
+        "prompt": "6 kg coûtent 12 000 FC. Combien coûtent 4 kg ?"
+      },
+      "play": {
+        "hint": "Retrouve l'étiquette d'un seul kilogramme.",
+        "strongHint": "1 kg : 2 500 FC ; 7 kg : 7 × 2 500.",
+        "prompt": "2 kg de riz coûtent 5 000 FC. Quel est le prix de 7 kg ?",
+        "title": "Les étiquettes manquantes"
+      },
+      "check": {
+        "hint": "Prix total = quantité × prix unitaire.",
+        "strongHint": "8 × 750 = 8 × 700 + 8 × 50.",
+        "prompt": "Un objet vaut 750 FC. Combien coûtent 8 objets ?"
+      }
+    },
+    "u06l02": {
+      "objective": "Je peux compléter un tableau de valeurs.",
+      "situation": "Pour la fête de l'école, la cantine prépare des beignets. La recette indique : 2 tasses de farine pour 8 portions. Combien de tasses faut-il pour 16 portions ? Et pour 24 ?",
+      "discover": "Dans une situation de proportionnalité, quand une grandeur est multipliée (ou divisée) par un nombre, l'autre l'est aussi par le même nombre. 2 tasses donnent 8 portions ; 4 tasses (× 2) donnent 16 portions (× 2). On peut aussi utiliser le coefficient : ici, chaque tasse donne 4 portions.",
+      "remember": "Dans une situation proportionnelle, on multiplie ou on divise les deux grandeurs par le même nombre.",
+      "example": {
+        "steps": [
+          "2 tasses → 8 portions.",
+          "Pour 16 portions, le nombre de portions est multiplié par 2.",
+          "Je multiplie aussi les tasses par 2 : 2 × 2 = 4 tasses."
+        ],
+        "easy": "Facile. 3 paniers contiennent 18 fruits. Combien de fruits y a-t-il dans 5 paniers ?",
+        "medium": "Intermédiaire. 4 m de tissu coûtent 6 000 FC. Combien coûtent 10 m ?",
+        "reflection": "Réflexion. Dans un tableau proportionnel, 2 → 7. Que donne 6 ?"
+      },
+      "manipulate": {
+        "hint": "Combien de portions donne une seule tasse ?",
+        "strongHint": "1 tasse → 4 portions, donc 6 tasses → 6 × 4.",
+        "prompt": "Observe le tableau. Combien de portions obtient-on avec 6 tasses de farine ?",
+        "th0": "Tasses de farine",
+        "th1": "Portions",
+        "instruction": "Complète le tableau en gardant le même multiplicateur."
+      },
+      "practice": {
+        "hint": "Cherche d'abord le nombre de fruits dans un panier.",
+        "strongHint": "1 panier : 18 ÷ 3 = 6 fruits ; 5 paniers : 5 × 6.",
+        "prompt": "3 paniers contiennent 18 fruits. Combien de fruits y a-t-il dans 5 paniers ?"
+      },
+      "reflect": {
+        "hint": "Par combien multiplie-t-on 2 pour obtenir 6 ?",
+        "strongHint": "2 × 3 = 6, donc 7 × 3.",
+        "prompt": "Dans un tableau proportionnel, 2 → 7. Que donne 6 ?"
+      },
+      "play": {
+        "hint": "Proportionnel veut dire : on multiplie toujours par le même nombre.",
+        "strongHint": "5 × 3 = 15 ; « + 10 » ne marcherait pas pour d'autres valeurs.",
+        "prompt": "Dans un tableau proportionnel, 5 → 15. Quel multiplicateur relie les deux grandeurs ?",
+        "c0": "+ 10",
+        "c1": "× 3",
+        "c2": "× 5",
+        "title": "Le même multiplicateur"
+      },
+      "check": {
+        "hint": "Cherche le prix d'un mètre.",
+        "strongHint": "1 m : 6 000 ÷ 4 = 1 500 FC ; 10 m : 10 × 1 500.",
+        "prompt": "4 m de tissu coûtent 6 000 FC. Combien coûtent 10 m ?"
+      }
+    },
+    "u06l03": {
+      "objective": "Je peux préparer et contrôler un budget.",
+      "situation": "La classe de 5e A dispose d'un budget de 50 000 FC (somme imaginaire) pour acheter du matériel : 12 cahiers à 2 500 FC et 5 règles à 1 800 FC. Le budget suffit-il ? Combien restera-t-il ?",
+      "discover": "Préparer un budget, c'est calculer le coût de chaque achat (quantité × prix), additionner les coûts, puis comparer au budget disponible. Reste = budget − dépenses. Si les dépenses dépassent le budget, il faut changer un choix. À la maison, c'est la même idée : épargne = revenu − dépenses.",
+      "remember": "On calcule les coûts, on les compare au budget et on explique son choix.",
+      "example": {
+        "steps": [
+          "12 cahiers à 2 500 FC : 12 × 2 500 = 30 000 FC.",
+          "5 règles à 1 800 FC : 5 × 1 800 = 9 000 FC.",
+          "Total des dépenses : 30 000 + 9 000 = 39 000 FC.",
+          "Reste : 50 000 − 39 000 = 11 000 FC. Le budget suffit."
+        ],
+        "easy": "Facile. Budget 25 000 FC ; on dépense 18 750 FC. Combien reste-t-il ?",
+        "medium": "Intermédiaire. On achète 8 objets à 3 200 FC avec 30 000 FC. Quel est le coût ? Que reste-t-il ?",
+        "reflection": "Réflexion. Deux listes d'achats différentes peuvent-elles être correctes ?"
+      },
+      "manipulate": {
+        "hint": "Coût = quantité × prix unitaire.",
+        "strongHint": "12 × 2 500 = 10 × 2 500 + 2 × 2 500.",
+        "prompt": "Combien coûtent 12 cahiers à 2 500 FC ?",
+        "instruction": "Calcule le coût de la première ligne du budget."
+      },
+      "practice": {
+        "hint": "Reste = budget − dépenses.",
+        "strongHint": "De 18 750 à 19 000 : 250 ; de 19 000 à 25 000 : 6 000.",
+        "prompt": "Budget 25 000 FC ; on dépense 18 750 FC. Combien reste-t-il ?"
+      },
+      "reflect": {
+        "hint": "Un budget fixe une limite, pas une liste unique.",
+        "strongHint": "Une liste est correcte si elle répond au besoin sans dépasser la somme disponible.",
+        "prompt": "Deux listes d'achats différentes peuvent-elles être correctes ?",
+        "c0": "Non, il n'y a qu'une seule bonne liste",
+        "c1": "Oui, même si elles dépassent le budget",
+        "c2": "Oui, si elles répondent au besoin et respectent le budget"
+      },
+      "play": {
+        "hint": "Calcule le total de chaque panier et compare-le à 20 000 FC.",
+        "strongHint": "15 000 + 6 000 = 21 000 ; 9 000 + 8 000 = 17 000 ; 12 000 + 10 000 = 22 000.",
+        "prompt": "Budget : 20 000 FC. Quel panier respecte le budget ?",
+        "c0": "10 cahiers à 1 500 FC et 3 stylos à 2 000 FC",
+        "c1": "6 cahiers à 1 500 FC et 4 stylos à 2 000 FC",
+        "c2": "8 cahiers à 1 500 FC et 5 stylos à 2 000 FC",
+        "title": "Sans dépasser le budget"
+      },
+      "check": {
+        "hint": "Coût : 8 × 3 200. Reste : 30 000 − coût.",
+        "strongHint": "8 × 3 200 = 25 600 ; 30 000 − 25 600 = 4 400.",
+        "prompt": "On achète 8 objets à 3 200 FC avec 30 000 FC. Quel est le coût des achats ? Combien reste-t-il ?"
+      }
+    },
+    "u06l04": {
+      "objective": "Je peux agrandir ou réduire avec un rapport entier.",
+      "situation": "Le plan de la cour de l'école est dessiné à l'échelle : 1 cm sur le plan représente 5 m en réalité. Sur le plan, l'allée centrale mesure 7 cm. Quelle est sa longueur réelle ?",
+      "discover": "Une échelle relie une longueur dessinée à la longueur réelle avec un rapport constant. Sur un plan où 1 cm représente 5 m, 7 cm représentent 7 × 5 = 35 m. Pour dessiner une longueur réelle, on divise : 40 m ÷ 5 = 8 cm. Sans l'échelle, on ne peut pas passer du dessin à la réalité.",
+      "remember": "Une échelle relie une longueur dessinée à une longueur réelle selon un rapport constant.",
+      "example": {
+        "steps": [
+          "Échelle : 1 cm sur le plan → 5 m en réalité.",
+          "7 cm, c'est 7 fois 1 cm.",
+          "Longueur réelle : 7 × 5 = 35 m."
+        ],
+        "easy": "Facile. Si 1 cm représente 10 m, que représentent 6 cm ?",
+        "medium": "Intermédiaire. Avec 1 cm pour 5 m, combien de centimètres faut-il dessiner pour 40 m réels ?",
+        "reflection": "Réflexion. Pourquoi faut-il indiquer l'échelle sur un plan ?"
+      },
+      "manipulate": {
+        "hint": "Chaque centimètre du plan vaut 5 m.",
+        "strongHint": "3 cm → 3 × 5 m.",
+        "prompt": "Sur le plan, 1 cm représente 5 m. Un massif de fleurs mesure 3 cm sur le plan. Quelle est sa longueur réelle ?",
+        "instruction": "Utilise l'échelle pour passer du plan à la réalité."
+      },
+      "practice": {
+        "hint": "Multiplie le nombre de centimètres par 10.",
+        "strongHint": "6 × 10 m.",
+        "prompt": "Si 1 cm représente 10 m, que représentent 6 cm ?"
+      },
+      "reflect": {
+        "hint": "Sans échelle, que vaut 1 cm du dessin ?",
+        "strongHint": "L'échelle dit combien de mètres réels représente chaque centimètre.",
+        "prompt": "Pourquoi faut-il indiquer l'échelle sur un plan ?",
+        "c0": "Pour décorer le plan",
+        "c1": "Pour pouvoir convertir les longueurs du dessin en longueurs réelles",
+        "c2": "Pour connaître la couleur du terrain"
+      },
+      "play": {
+        "hint": "Combien de fois 5 m dans 25 m ?",
+        "strongHint": "25 ÷ 5 = 5 : tu traces 5 cm.",
+        "prompt": "Le trajet réel de la classe au puits mesure 25 m. Avec 1 cm pour 5 m, quelle longueur dessines-tu ?",
+        "title": "Le trajet à la bonne échelle"
+      },
+      "check": {
+        "hint": "Pour passer du réel au dessin, on divise.",
+        "strongHint": "40 ÷ 5.",
+        "prompt": "Avec 1 cm pour 5 m, combien de centimètres faut-il dessiner pour 40 m réels ?"
+      }
+    },
+    "u06eval": {
+      "q1": {
+        "hint": "Quantité × prix unitaire.",
+        "strongHint": "8 × 750.",
+        "prompt": "Un objet vaut 750 FC. Combien coûtent 8 objets ?"
+      },
+      "q2": {
+        "hint": "Prix d'un mètre d'abord.",
+        "strongHint": "1 500 FC le mètre.",
+        "prompt": "4 m de tissu coûtent 6 000 FC. Combien coûtent 10 m ?"
+      },
+      "q3": {
+        "hint": "Coût : 8 × 3 200.",
+        "strongHint": "30 000 − 25 600.",
+        "prompt": "On achète 8 objets à 3 200 FC avec 30 000 FC. Quel est le coût ? Combien reste-t-il ?"
+      },
+      "q4": {
+        "hint": "Du réel au dessin : on divise.",
+        "strongHint": "40 ÷ 5.",
+        "prompt": "Avec 1 cm pour 5 m, combien de centimètres faut-il dessiner pour 40 m réels ?"
+      }
+    },
+    "u07l01": {
+      "objective": "Je peux convertir et calculer des longueurs.",
+      "situation": "Pour aller puiser de l'eau, Amani marche de l'école au marché (3 km 250 m), puis du marché au point d'eau (1 km 875 m). Les distances sont imaginaires. Quelle distance parcourt-elle en tout ?",
+      "discover": "Le tableau des unités de longueur : km, hm, dam, m, dm, cm, mm. Chaque unité vaut 10 fois celle placée à sa droite : 1 km = 1 000 m ; 1 m = 100 cm = 1 000 mm. Pour additionner ou comparer, on convertit d'abord dans la même unité : 3 km 250 m + 1 km 875 m = 3 250 m + 1 875 m = 5 125 m = 5 km 125 m.",
+      "remember": "On convertit dans la même unité avant d'additionner ou de comparer.",
+      "example": {
+        "steps": [
+          "Je convertis en mètres : 3 km 250 m = 3 250 m et 1 km 875 m = 1 875 m.",
+          "J'additionne : 3 250 + 1 875 = 5 125 m.",
+          "Je réécris : 5 125 m = 5 km 125 m."
+        ],
+        "easy": "Facile. Convertis 4,5 km en mètres.",
+        "medium": "Intermédiaire. Convertis 2 m 35 cm en centimètres.",
+        "reflection": "Réflexion. Écris 7 250 m en km et m."
+      },
+      "manipulate": {
+        "hint": "1 km = 1 000 m.",
+        "strongHint": "3 km = 3 000 m, puis on ajoute 250 m.",
+        "prompt": "Convertis 3 km 250 m en mètres.",
+        "instruction": "Traverse le tableau des unités : écris la distance en mètres."
+      },
+      "practice": {
+        "hint": "1 km = 1 000 m.",
+        "strongHint": "4,5 × 1 000 : la virgule se déplace de trois rangs vers la droite.",
+        "prompt": "Convertis 4,5 km en mètres."
+      },
+      "reflect": {
+        "hint": "Combien de fois 1 000 m dans 7 250 m ?",
+        "strongHint": "7 250 m = 7 000 m + 250 m.",
+        "prompt": "Écris 7 250 m en kilomètres et mètres."
+      },
+      "play": {
+        "hint": "Convertis les trois longueurs en mètres.",
+        "strongHint": "1,2 km = 1 200 m ; 98 000 cm = 980 m.",
+        "prompt": "Quelle longueur est la plus grande ?",
+        "c0": "950 m",
+        "c1": "98 000 cm",
+        "c2": "1,2 km",
+        "title": "Traverse le tableau des unités"
+      },
+      "check": {
+        "hint": "1 m = 100 cm.",
+        "strongHint": "2 m = 200 cm, puis on ajoute 35 cm.",
+        "prompt": "Convertis 2 m 35 cm en centimètres."
+      }
+    },
+    "u07l02": {
+      "objective": "Je peux calculer avec kg, g, L et mL.",
+      "situation": "Au marché, Mama Esther pèse un sac de haricots de 2 kg 750 g et un sac de maïs de 1 kg 500 g. Elle verse aussi de l'huile dans des bouteilles. Quelle est la masse totale des deux sacs ?",
+      "discover": "Masses : 1 kg = 1 000 g ; 1 t = 1 000 kg. Capacités : 1 L = 1 000 mL. Comme pour les longueurs, on convertit avant de calculer : 2 kg 750 g + 1 kg 500 g = 2 750 g + 1 500 g = 4 250 g = 4 kg 250 g.",
+      "remember": "1 kg = 1 000 g et 1 L = 1 000 mL : on convertit avant de calculer.",
+      "example": {
+        "steps": [
+          "2 kg 750 g = 2 750 g et 1 kg 500 g = 1 500 g.",
+          "2 750 + 1 500 = 4 250 g.",
+          "4 250 g = 4 kg 250 g."
+        ],
+        "easy": "Facile. Écris 6 500 g en kg et g.",
+        "medium": "Intermédiaire. Convertis 3,5 L en mL.",
+        "reflection": "Réflexion. Calcule 5 L − 1 L 750 mL."
+      },
+      "manipulate": {
+        "hint": "1 kg = 1 000 g.",
+        "strongHint": "2 kg = 2 000 g, plus 750 g.",
+        "prompt": "Combien de grammes y a-t-il dans 2 kg 750 g ?",
+        "instruction": "Convertis la masse du sac en grammes."
+      },
+      "practice": {
+        "hint": "Combien de fois 1 000 g dans 6 500 g ?",
+        "strongHint": "6 500 g = 6 000 g + 500 g.",
+        "prompt": "Écris 6 500 g en kilogrammes et grammes."
+      },
+      "reflect": {
+        "hint": "Convertis tout en millilitres.",
+        "strongHint": "5 000 mL − 1 750 mL = 3 250 mL.",
+        "prompt": "Calcule 5 L − 1 L 750 mL."
+      },
+      "play": {
+        "hint": "2 L = 2 000 mL.",
+        "strongHint": "3 verres : 750 mL ; 2 000 − 750.",
+        "prompt": "Un bidon contient 2 L d'eau. On en verse 3 verres de 250 mL. Combien de millilitres restent dans le bidon ?",
+        "title": "Équilibre les réserves"
+      },
+      "check": {
+        "hint": "1 L = 1 000 mL.",
+        "strongHint": "3,5 × 1 000.",
+        "prompt": "Convertis 3,5 L en mL."
+      }
+    },
+    "u07l03": {
+      "objective": "Je peux calculer des horaires et des durées.",
+      "situation": "La journée sportive de l'école commence à 8 h 47 et se termine à 11 h 25. Le directeur veut écrire dans son rapport combien de temps elle a duré.",
+      "discover": "Une heure vaut 60 minutes. Pour calculer une durée, on peut passer par une heure ronde : de 8 h 47 à 9 h, il y a 13 min ; de 9 h à 11 h 25, il y a 2 h 25 min ; la durée totale est donc 2 h 38 min. Pour trouver l'heure de fin, on ajoute la durée à l'heure de départ ; 60 minutes font une heure de plus.",
+      "remember": "On peut passer par une heure ronde et additionner les intervalles ; 60 minutes font une heure.",
+      "example": {
+        "steps": [
+          "De 8 h 47 à 9 h : 13 min.",
+          "De 9 h à 11 h 25 : 2 h 25 min.",
+          "Total : 13 min + 2 h 25 min = 2 h 38 min."
+        ],
+        "easy": "Facile. Quelle durée y a-t-il de 13 h 35 à 16 h 10 ?",
+        "medium": "Intermédiaire. Départ à 9 h 50, durée 1 h 35 : à quelle heure arrive-t-on ?",
+        "reflection": "Réflexion. Combien de minutes y a-t-il dans 3 h 20 min ?"
+      },
+      "manipulate": {
+        "hint": "Une heure, c'est 60 minutes.",
+        "strongHint": "De 47 min à 60 min : 60 − 47.",
+        "prompt": "Sur la ligne du temps, combien de minutes y a-t-il de 8 h 47 à 9 h ?",
+        "instruction": "Avance sur la ligne du temps jusqu'à l'heure ronde."
+      },
+      "practice": {
+        "hint": "Passe par 14 h : de 13 h 35 à 14 h, combien de minutes ?",
+        "strongHint": "25 min, puis de 14 h à 16 h 10 : 2 h 10 min.",
+        "prompt": "Quelle durée y a-t-il de 13 h 35 à 16 h 10 ?"
+      },
+      "reflect": {
+        "hint": "1 h = 60 min.",
+        "strongHint": "3 h = 180 min, puis on ajoute 20 min.",
+        "prompt": "Combien de minutes y a-t-il dans 3 h 20 min ?"
+      },
+      "play": {
+        "hint": "15 min + 45 min = 60 min.",
+        "strongHint": "60 minutes font une heure de plus : 11 h (11 h 00).",
+        "prompt": "Le cours de mathématiques commence à 10 h 15 et dure 45 min. À quelle heure finit-il ?",
+        "title": "Complète l'emploi du temps"
+      },
+      "check": {
+        "hint": "Ajoute d'abord 1 h, puis 35 min.",
+        "strongHint": "10 h 50 + 35 min : 10 min pour arriver à 11 h, puis encore 25 min.",
+        "prompt": "Départ à 9 h 50, durée du trajet 1 h 35 : à quelle heure arrive-t-on ?"
+      }
+    },
+    "u07l04": {
+      "objective": "Je peux résoudre un problème qui mêle plusieurs unités.",
+      "situation": "Pendant une marche scolaire imaginaire, la classe parcourt 2 km 450 m le matin et 3 km 875 m l'après-midi. Le maître demande la distance totale, écrite de la façon la plus claire possible.",
+      "discover": "Pour résoudre un problème avec plusieurs unités : je convertis dans l'unité la plus utile, je calcule, puis je réécris le résultat de la façon la plus claire. 2 km 450 m + 3 km 875 m = 2 450 m + 3 875 m = 6 325 m = 6 km 325 m. Pour partager une mesure, on peut passer à une unité plus petite : 8 kg = 8 000 g.",
+      "remember": "On convertit, on calcule, puis on réécrit le résultat dans l'unité utile.",
+      "example": {
+        "steps": [
+          "Je convertis : 2 km 450 m = 2 450 m ; 3 km 875 m = 3 875 m.",
+          "J'additionne : 2 450 + 3 875 = 6 325 m.",
+          "Je réécris : 6 325 m = 6 km 325 m."
+        ],
+        "easy": "Facile. 8 kg sont partagés en 5 parts égales. Combien pèse chaque part ?",
+        "medium": "Intermédiaire. Combien de bouteilles de 750 mL remplit-on avec 12 L ?",
+        "reflection": "Réflexion. Calcule 1 h 45 min + 55 min."
+      },
+      "manipulate": {
+        "hint": "Convertis les deux distances en mètres.",
+        "strongHint": "2 450 m + 3 875 m = 6 325 m.",
+        "prompt": "Quelle distance la classe a-t-elle parcourue en tout ? Écris-la en km et m.",
+        "instruction": "Représente chaque étape sur une bande, puis écris le total."
+      },
+      "practice": {
+        "hint": "Convertis 8 kg en grammes pour partager.",
+        "strongHint": "8 000 g ÷ 5 = 1 600 g = 1,6 kg.",
+        "prompt": "8 kg sont partagés en 5 parts égales. Combien pèse chaque part, en kilogrammes ?"
+      },
+      "reflect": {
+        "hint": "45 min + 55 min = 100 min : c'est plus d'une heure.",
+        "strongHint": "100 min = 1 h 40 min ; 1 h + 1 h 40 min.",
+        "prompt": "Calcule 1 h 45 min + 55 min."
+      },
+      "play": {
+        "hint": "Les deux masses doivent être écrites dans la même unité.",
+        "strongHint": "2 300 g + 750 g = 3 050 g = 3 kg 50 g.",
+        "prompt": "Pour calculer 2 kg 300 g + 750 g, quelle unité est la plus pratique ?",
+        "c0": "Les tonnes",
+        "c1": "Les litres",
+        "c2": "Les grammes",
+        "title": "L'unité qui simplifie la mission"
+      },
+      "check": {
+        "hint": "Convertis 12 L en millilitres.",
+        "strongHint": "12 000 mL ÷ 750 mL ; 4 bouteilles font 3 L.",
+        "prompt": "Combien de bouteilles de 750 mL remplit-on avec 12 L ?"
+      }
+    },
+    "u07eval": {
+      "q1": {
+        "hint": "1 m = 100 cm.",
+        "strongHint": "200 cm + 35 cm.",
+        "prompt": "Convertis 2 m 35 cm en centimètres."
+      },
+      "q2": {
+        "hint": "1 L = 1 000 mL.",
+        "strongHint": "3,5 × 1 000.",
+        "prompt": "Convertis 3,5 L en mL."
+      },
+      "q3": {
+        "hint": "Ajoute 1 h, puis 35 min.",
+        "strongHint": "10 h 50 + 35 min.",
+        "prompt": "Départ à 9 h 50, durée 1 h 35 : à quelle heure arrive-t-on ?"
+      },
+      "q4": {
+        "hint": "12 L = 12 000 mL.",
+        "strongHint": "12 000 ÷ 750.",
+        "prompt": "Combien de bouteilles de 750 mL remplit-on avec 12 L ?"
+      }
+    },
+    "u08l01": {
+      "objective": "Je peux classer des figures selon leurs propriétés.",
+      "situation": "Sur un pagne, Chantal repère des triangles et des quadrilatères posés dans tous les sens. Mbuyi affirme : « Ce carré penché n'est plus un carré ! » Comment savoir qui a raison ?",
+      "discover": "On classe une figure selon ses côtés, ses angles et ses côtés parallèles, jamais selon son orientation. Triangle isocèle : deux côtés égaux ; triangle équilatéral : trois côtés égaux ; triangle rectangle : un angle droit. Parmi les quadrilatères, le trapèze a une seule paire de côtés parallèles, le rectangle a quatre angles droits, le losange a quatre côtés égaux. Le carré a quatre côtés égaux et quatre angles droits : c'est à la fois un rectangle et un losange.",
+      "remember": "Une figure se classe par ses côtés, ses angles et ses côtés parallèles, non par son orientation.",
+      "example": {
+        "steps": [
+          "Un carré a quatre côtés égaux : c'est donc un losange.",
+          "Il a aussi quatre angles droits : c'est donc un rectangle.",
+          "Le carré est à la fois un rectangle et un losange, même s'il est penché."
+        ],
+        "easy": "Facile. Comment s'appelle un triangle qui a deux côtés égaux ?",
+        "medium": "Intermédiaire. Quel quadrilatère a une seule paire de côtés parallèles ?",
+        "reflection": "Réflexion. Combien d'angles droits a un rectangle ?"
+      },
+      "manipulate": {
+        "hint": "Compte les côtés, puis regarde s'ils sont égaux.",
+        "strongHint": "Quatre côtés égaux : c'est un losange, quelle que soit sa position.",
+        "prompt": "Cette figure a quatre côtés égaux et elle est posée sur la pointe. Comment s'appelle-t-elle ?",
+        "c0": "Un trapèze",
+        "c1": "Un losange",
+        "c2": "Un triangle",
+        "instruction": "Observe la figure : ses côtés, pas sa position."
+      },
+      "practice": {
+        "hint": "Équilatéral demande trois côtés égaux.",
+        "strongHint": "Deux côtés égaux : triangle isocèle.",
+        "prompt": "Comment s'appelle un triangle qui a exactement deux côtés égaux ?",
+        "c0": "Un triangle rectangle",
+        "c1": "Un triangle équilatéral",
+        "c2": "Un triangle isocèle"
+      },
+      "reflect": {
+        "hint": "Vérifie chaque coin d'une feuille de cahier avec ton équerre.",
+        "strongHint": "Les quatre coins d'un rectangle sont des angles droits.",
+        "prompt": "Combien d'angles droits a un rectangle ?"
+      },
+      "play": {
+        "hint": "Tourner une figure change-t-il la longueur de ses côtés ?",
+        "strongHint": "On trie par les propriétés, pas par l'orientation : Mbuyi s'est trompé.",
+        "prompt": "Un carré posé sur la pointe reste-t-il un carré ?",
+        "c0": "Oui : ses côtés et ses angles n'ont pas changé",
+        "c1": "Non : il devient un losange qui n'est plus un carré",
+        "c2": "Non : il devient un triangle",
+        "title": "Trie sans te fier à l'orientation"
+      },
+      "check": {
+        "hint": "Le rectangle et le carré ont deux paires de côtés parallèles.",
+        "strongHint": "Une seule paire : c'est le trapèze.",
+        "prompt": "Quel quadrilatère a une seule paire de côtés parallèles ?",
+        "c0": "Le trapèze",
+        "c1": "Le rectangle",
+        "c2": "Le carré"
+      }
+    },
+    "u08l02": {
+      "objective": "Je peux utiliser la règle, l'équerre et le compas.",
+      "situation": "Pour le carrelage de la nouvelle classe, le maçon prépare le plan d'un motif géométrique. Il demande à Neema de tracer un rectangle de 6 cm sur 4 cm parfaitement juste. Quels instruments utiliser, et dans quel ordre ?",
+      "discover": "Chaque instrument a son rôle : la règle sert à tracer et à mesurer ; l'équerre sert à tracer ou à vérifier un angle droit ; le compas sert à tracer un cercle et à reporter une longueur. Le rayon va du centre jusqu'au cercle ; le diamètre traverse le cercle en passant par le centre : diamètre = 2 × rayon. On code les côtés égaux par de petits traits pour rendre la propriété visible.",
+      "remember": "Chaque instrument répond à une action : mesurer, tracer un angle droit ou reporter une longueur.",
+      "example": {
+        "steps": [
+          "Pour un carré de 5 cm, je trace un côté de 5 cm avec la règle.",
+          "Avec l'équerre, je trace un angle droit à chaque extrémité.",
+          "Je reporte 5 cm sur chaque perpendiculaire, puis je ferme la figure.",
+          "Je vérifie : quatre côtés de 5 cm et quatre angles droits."
+        ],
+        "easy": "Facile. Quel instrument sert à vérifier un angle droit ?",
+        "medium": "Intermédiaire. Tu traces un cercle de rayon 3 cm : quel est son diamètre ?",
+        "reflection": "Réflexion. Pourquoi code-t-on les côtés égaux ?"
+      },
+      "manipulate": {
+        "hint": "On commence toujours par un côté.",
+        "strongHint": "Côté, angles droits, mesures, fermeture.",
+        "s0": "Je trace un segment de 6 cm avec la règle.",
+        "s1": "À chaque extrémité, je trace un angle droit avec l'équerre.",
+        "s2": "Sur ces deux droites, je mesure 4 cm.",
+        "s3": "Je relie les deux points pour fermer le rectangle.",
+        "instruction": "Remets dans l'ordre le programme de construction du rectangle de 6 cm sur 4 cm."
+      },
+      "practice": {
+        "hint": "Pense à l'instrument qui a lui-même un angle droit.",
+        "strongHint": "L'équerre a un coin en angle droit.",
+        "prompt": "Quel instrument sert à vérifier un angle droit ?",
+        "c0": "Le compas",
+        "c1": "L'équerre",
+        "c2": "La règle seulement"
+      },
+      "reflect": {
+        "hint": "Un dessin n'est jamais parfaitement exact.",
+        "strongHint": "Le codage dit au lecteur quels côtés sont égaux, sans les mesurer.",
+        "prompt": "Pourquoi code-t-on les côtés égaux sur une figure ?",
+        "c0": "Pour rendre la propriété visible",
+        "c1": "Pour décorer la figure",
+        "c2": "Pour que la figure soit plus grande"
+      },
+      "play": {
+        "hint": "Cet instrument a deux branches qu'on peut écarter.",
+        "strongHint": "L'écartement du compas garde la longueur.",
+        "prompt": "Pour reporter une longueur sans la mesurer, quel instrument utilise-t-on ?",
+        "c0": "L'équerre",
+        "c1": "La règle seulement",
+        "c2": "Le compas",
+        "title": "Le programme de construction"
+      },
+      "check": {
+        "hint": "Le diamètre passe par le centre, d'un bord à l'autre.",
+        "strongHint": "Diamètre = 2 × rayon.",
+        "prompt": "Tu traces un cercle de rayon 3 cm. Quel est son diamètre ?"
+      }
+    },
+    "u08l03": {
+      "objective": "Je peux calculer un périmètre et retrouver une dimension.",
+      "situation": "Le jardin de l'école est une parcelle rectangulaire de 18 m sur 7 m. Pour le protéger des chèvres, il faut l'entourer d'une clôture. Quelle longueur de clôture faut-il acheter ?",
+      "discover": "Le périmètre est la longueur du contour d'une figure : on additionne les longueurs de tous ses côtés. Rectangle : P = 2 × (longueur + largeur). Carré : P = 4 × côté. Si l'on connaît le périmètre et la longueur d'un rectangle, on retrouve la largeur : on divise le périmètre par 2, puis on retire la longueur.",
+      "remember": "Le périmètre est la longueur totale du contour ; rectangle : P = 2 × (longueur + largeur).",
+      "example": {
+        "steps": [
+          "Rectangle de 18 m sur 7 m.",
+          "Longueur + largeur : 18 + 7 = 25 m, c'est un demi-tour.",
+          "P = 2 × 25 = 50 m de clôture."
+        ],
+        "easy": "Facile. Quel est le périmètre d'un carré de 12 cm de côté ?",
+        "medium": "Intermédiaire. Un rectangle a un périmètre de 70 m et une longueur de 20 m. Quelle est sa largeur ?",
+        "reflection": "Réflexion. Une figure a des côtés de 4, 7, 6 et 5 cm. Quel est son périmètre ?"
+      },
+      "manipulate": {
+        "hint": "Ajoute les quatre côtés un par un.",
+        "strongHint": "18 + 7 = 25 ; deux fois 25.",
+        "prompt": "Fais le tour de la parcelle avec une ficelle : 18 m + 7 m + 18 m + 7 m = ?",
+        "instruction": "Additionne la longueur de chaque côté du contour."
+      },
+      "practice": {
+        "hint": "Un carré a quatre côtés égaux.",
+        "strongHint": "P = 4 × 12.",
+        "prompt": "Quel est le périmètre d'un carré de 12 cm de côté ?"
+      },
+      "reflect": {
+        "hint": "Le périmètre est la somme de tous les côtés.",
+        "strongHint": "4 + 7 + 6 + 5.",
+        "prompt": "Une figure a des côtés de 4 cm, 7 cm, 6 cm et 5 cm. Quel est son périmètre ?"
+      },
+      "play": {
+        "hint": "Calcule le périmètre de chaque enclos.",
+        "strongHint": "2 × (8 + 4) = 24 ; 2 × (10 + 4) = 28 ; 2 × (7 + 3) = 20.",
+        "prompt": "Avec exactement 24 m de clôture, quel enclos rectangulaire peux-tu fermer ?",
+        "c0": "10 m sur 4 m",
+        "c1": "8 m sur 4 m",
+        "c2": "7 m sur 3 m",
+        "title": "Une clôture de longueur imposée"
+      },
+      "check": {
+        "hint": "La moitié du périmètre vaut longueur + largeur.",
+        "strongHint": "70 ÷ 2 = 35 ; 35 − 20.",
+        "prompt": "Un rectangle a un périmètre de 70 m et une longueur de 20 m. Quelle est sa largeur ?"
+      }
+    },
+    "u08l04": {
+      "objective": "Je peux calculer une aire.",
+      "situation": "Deux familles comparent leurs parcelles dessinées sur du papier quadrillé : la première est un rectangle de 8 m sur 5 m, la seconde un triangle obtenu en coupant un rectangle identique par sa diagonale. Quelle est l'aire de chaque parcelle ?",
+      "discover": "L'aire mesure la surface occupée par une figure. On la compte en carrés-unités : cm², m². Aire du rectangle = longueur × largeur. Une diagonale coupe un rectangle en deux triangles égaux : l'aire d'un tel triangle est la moitié, base × hauteur ÷ 2. Exemple : un triangle de base 8 cm et de hauteur 5 cm a une aire de 8 × 5 ÷ 2 = 20 cm².",
+      "remember": "Rectangle : longueur × largeur. Triangle : base × hauteur ÷ 2. L'aire s'exprime en cm², m²…",
+      "example": {
+        "steps": [
+          "Je trace un rectangle de 8 cm sur 5 cm : aire 8 × 5 = 40 cm².",
+          "La diagonale le coupe en deux triangles égaux.",
+          "Aire du triangle : 40 ÷ 2 = 20 cm²."
+        ],
+        "easy": "Facile. Quelle est l'aire d'un rectangle de 15 m sur 8 m ?",
+        "medium": "Intermédiaire. Quelle est l'aire d'un carré de 9 cm de côté ?",
+        "reflection": "Réflexion. Quelle est l'aire d'un triangle de base 12 cm et de hauteur 7 cm ?"
+      },
+      "manipulate": {
+        "hint": "Compte les carrés d'une rangée, puis le nombre de rangées.",
+        "strongHint": "6 rangées de 4 : 6 × 4.",
+        "prompt": "Une parcelle quadrillée a 6 rangées de 4 carrés-unités. Quelle est son aire, en carrés-unités ?",
+        "instruction": "Compte les carrés-unités sans les compter un par un."
+      },
+      "practice": {
+        "hint": "Aire du rectangle = longueur × largeur.",
+        "strongHint": "15 × 8 = 10 × 8 + 5 × 8.",
+        "prompt": "Quelle est l'aire d'un rectangle de 15 m sur 8 m ?"
+      },
+      "reflect": {
+        "hint": "Le triangle est la moitié d'un rectangle de 12 cm sur 7 cm.",
+        "strongHint": "12 × 7 = 84, puis 84 ÷ 2.",
+        "prompt": "Quelle est l'aire d'un triangle de base 12 cm et de hauteur 7 cm ?"
+      },
+      "play": {
+        "hint": "Chaque carreau couvre 1 m².",
+        "strongHint": "Aire de la cour : 6 × 5 m².",
+        "prompt": "Combien de carreaux de 1 m² faut-il pour paver une cour de 6 m sur 5 m ?",
+        "title": "Pave exactement la parcelle"
+      },
+      "check": {
+        "hint": "Un carré est un rectangle dont la longueur égale la largeur.",
+        "strongHint": "9 × 9.",
+        "prompt": "Quelle est l'aire d'un carré de 9 cm de côté ?"
+      }
+    },
+    "u08eval": {
+      "q1": {
+        "hint": "Le losange et le rectangle ont deux paires de côtés parallèles.",
+        "strongHint": "Une seule paire : le trapèze.",
+        "prompt": "Quel quadrilatère a une seule paire de côtés parallèles ?",
+        "c0": "Le losange",
+        "c1": "Le rectangle",
+        "c2": "Le trapèze"
+      },
+      "q2": {
+        "hint": "Diamètre = 2 × rayon.",
+        "strongHint": "2 × 3.",
+        "prompt": "Tu traces un cercle de rayon 3 cm. Quel est son diamètre ?"
+      },
+      "q3": {
+        "hint": "Moitié du périmètre = longueur + largeur.",
+        "strongHint": "35 − 20.",
+        "prompt": "Un rectangle a un périmètre de 70 m et une longueur de 20 m. Quelle est sa largeur ?"
+      },
+      "q4": {
+        "hint": "Côté × côté.",
+        "strongHint": "9 × 9.",
+        "prompt": "Quelle est l'aire d'un carré de 9 cm de côté ?"
+      }
+    },
+    "u09l01": {
+      "objective": "Je peux décrire les faces, les arêtes et les sommets d'un solide.",
+      "situation": "Pour le coin de mathématiques de la classe, les élèves apportent des emballages propres : une boîte de craies, un dé, une boîte de conserve, un cornet en carton. Comment les décrire et les classer ?",
+      "discover": "Un solide se décrit par ses faces, ses arêtes et ses sommets. Le cube a 6 faces carrées, 12 arêtes et 8 sommets. Le pavé droit a 6 faces rectangulaires, 12 arêtes et 8 sommets. Le cylindre a deux bases en forme de disque et une surface courbe. Le cône a une base en disque, une surface courbe et un seul sommet.",
+      "remember": "On décrit un solide par la forme de ses faces, ses arêtes et ses sommets.",
+      "example": {
+        "steps": [
+          "Je compte les faces du cube : 6 carrés.",
+          "Je compte les arêtes, les bords où deux faces se rencontrent : 12.",
+          "Je compte les sommets, les coins : 8."
+        ],
+        "easy": "Facile. Combien de faces a un pavé droit ?",
+        "medium": "Intermédiaire. Quel solide a deux bases circulaires ?",
+        "reflection": "Réflexion. Combien de sommets a un cône ?"
+      },
+      "manipulate": {
+        "hint": "Ses faces sont-elles toutes des carrés ?",
+        "strongHint": "Six faces rectangulaires : c'est un pavé droit.",
+        "prompt": "Ce solide ressemble à la boîte de craies. Quel est son nom ?",
+        "c0": "Un cube",
+        "c1": "Un cylindre",
+        "c2": "Un pavé droit",
+        "instruction": "Observe les faces du solide, puis nomme-le."
+      },
+      "practice": {
+        "hint": "Compte le dessus, le dessous et les côtés.",
+        "strongHint": "Dessus et dessous : 2 ; devant et derrière : 2 ; gauche et droite : 2.",
+        "prompt": "Combien de faces a un pavé droit ?"
+      },
+      "reflect": {
+        "hint": "Le sommet est la pointe du cône.",
+        "strongHint": "La base est un disque : elle n'a pas de coin.",
+        "prompt": "Combien de sommets a un cône ?"
+      },
+      "play": {
+        "hint": "Un cylindre a deux bases rondes identiques.",
+        "strongHint": "La boîte de conserve a un fond et un couvercle ronds.",
+        "prompt": "Quel objet a la forme d'un cylindre ?",
+        "c0": "Un dé",
+        "c1": "Une boîte de conserve",
+        "c2": "Un cornet de glace",
+        "title": "Classe les objets"
+      },
+      "check": {
+        "hint": "Le cône n'a qu'une base.",
+        "strongHint": "Deux disques reliés par une surface courbe : le cylindre.",
+        "prompt": "Quel solide a deux bases circulaires ?",
+        "c0": "Le cylindre",
+        "c1": "Le cône",
+        "c2": "Le pavé droit"
+      }
+    },
+    "u09l02": {
+      "objective": "Je peux reconnaître et construire un patron.",
+      "situation": "Mbuyi déplie une petite boîte en carton et la pose à plat sur la table. Il obtient une drôle de forme faite de rectangles et de petites languettes. Chantal se demande : peut-on refermer la boîte avec n'importe quelle forme ?",
+      "discover": "Le patron d'un solide est un dessin à plat de toutes ses faces, assemblées de façon à pouvoir replier et fermer le solide, sans trou et sans face superposée. Un patron de cube contient 6 carrés. Toutes les dispositions de 6 carrés ne conviennent pas : par exemple, 6 carrés alignés ne se referment pas. Les languettes servent à coller les faces entre elles.",
+      "remember": "Un patron doit permettre de replier les faces sans manque ni superposition.",
+      "example": {
+        "steps": [
+          "Je compte les carrés : 6, un pour chaque face du cube.",
+          "Je replie en pensée : les 4 carrés de la bande font le tour du cube.",
+          "Les 2 carrés restants ferment le haut et le bas : c'est un patron."
+        ],
+        "easy": "Facile. Combien de carrés contient un patron de cube ?",
+        "medium": "Intermédiaire. Toutes les dispositions de six carrés forment-elles un patron de cube ?",
+        "reflection": "Réflexion. À quoi servent les languettes ?"
+      },
+      "manipulate": {
+        "hint": "Compte les carrés : il en faut un par face.",
+        "strongHint": "Les 4 carrés en bande font le tour ; les 2 autres ferment le haut et le bas.",
+        "prompt": "Ce dessin de six carrés en croix est-il un patron de cube ?",
+        "c0": "Non : il manque une face",
+        "c1": "Oui : en le repliant, les six faces ferment le cube",
+        "c2": "Non : il y a une face de trop",
+        "instruction": "Replie le dessin en pensée, puis réponds."
+      },
+      "practice": {
+        "hint": "Un carré pour chaque face du cube.",
+        "strongHint": "Le cube a 6 faces.",
+        "prompt": "Combien de carrés contient un patron de cube ?"
+      },
+      "reflect": {
+        "hint": "Les languettes ne sont pas des faces du solide.",
+        "strongHint": "On met la colle sur la languette pour tenir deux faces ensemble.",
+        "prompt": "À quoi servent les languettes d'un patron ?",
+        "c0": "À rendre la boîte plus lourde",
+        "c1": "À ajouter une septième face",
+        "c2": "À assembler les faces entre elles en les collant"
+      },
+      "play": {
+        "hint": "Un rectangle pour chaque face du pavé.",
+        "strongHint": "Le pavé droit a 6 faces rectangulaires.",
+        "prompt": "Combien de rectangles contient le patron d'un pavé droit ?",
+        "title": "Le patron qui se ferme"
+      },
+      "check": {
+        "hint": "Replie la bande de six carrés en pensée.",
+        "strongHint": "Les quatre premiers carrés font le tour ; les deux derniers se superposent aux premiers, et le haut et le bas restent ouverts.",
+        "prompt": "Voici six carrés alignés. Toutes les dispositions de six carrés forment-elles un patron de cube ?",
+        "c0": "Oui, il suffit d'avoir six carrés",
+        "c1": "Non : six carrés alignés, par exemple, ne se referment pas en cube",
+        "c2": "Oui, si les carrés sont assez grands"
+      }
+    },
+    "u09l03": {
+      "objective": "Je peux mesurer l'espace occupé par un solide.",
+      "situation": "Neema range des petits cubes de bois identiques dans une boîte. Elle remplit le fond : 4 cubes sur la longueur et 3 sur la largeur. Elle pose ensuite une deuxième couche : la boîte est alors pleine. Combien de cubes contient-elle ?",
+      "discover": "Le volume mesure l'espace occupé par un solide. On le compte en cubes-unités, sans trou ni chevauchement. Pour une boîte de 4 cubes de long, 3 de large et 2 de haut : une couche contient 4 × 3 = 12 cubes ; 2 couches en contiennent 12 × 2 = 24. Volume du pavé = longueur × largeur × hauteur.",
+      "remember": "Le volume compte les cubes-unités qui occupent l'espace, sans trou ni chevauchement : longueur × largeur × hauteur.",
+      "example": {
+        "steps": [
+          "Une couche : 4 × 3 = 12 cubes.",
+          "La boîte a 2 couches.",
+          "Volume : 12 × 2 = 24 cubes-unités."
+        ],
+        "easy": "Facile. Quel est le volume d'une boîte de 5 × 2 × 3 cubes ?",
+        "medium": "Intermédiaire. Quel est le volume d'un cube de 4 unités de côté ?",
+        "reflection": "Réflexion. Un volume de 36 cubes a 12 cubes par couche. Combien de couches a-t-il ?"
+      },
+      "manipulate": {
+        "hint": "Une couche est un rectangle de cubes.",
+        "strongHint": "3 rangées de 4 cubes.",
+        "prompt": "Le fond de la boîte a 4 cubes sur la longueur et 3 sur la largeur. Combien de cubes contient une couche ?",
+        "instruction": "Compte les cubes d'une couche, sans les compter un par un."
+      },
+      "practice": {
+        "hint": "Une couche de 5 × 2 cubes, puis 3 couches.",
+        "strongHint": "10 cubes par couche × 3 couches.",
+        "prompt": "Quel est le volume d'une boîte de 5 × 2 × 3 cubes ?"
+      },
+      "reflect": {
+        "hint": "Combien de fois 12 dans 36 ?",
+        "strongHint": "12 × 3 = 36.",
+        "prompt": "Un pavé de 36 cubes a 12 cubes par couche. Combien de couches a-t-il ?"
+      },
+      "play": {
+        "hint": "Une couche de 6 × 4 cubes.",
+        "strongHint": "24 cubes par couche × 3 couches.",
+        "prompt": "Tu poses les cubes couche par couche dans une boîte de 6 × 4 × 3 cubes. Combien de cubes faut-il pour la remplir ?",
+        "title": "Remplis la boîte"
+      },
+      "check": {
+        "hint": "Le cube a la même longueur, largeur et hauteur.",
+        "strongHint": "4 × 4 = 16 par couche, 4 couches.",
+        "prompt": "Quel est le volume d'un cube de 4 unités de côté ?"
+      }
+    },
+    "u09l04": {
+      "objective": "Je peux lire et coder un trajet sur un quadrillage.",
+      "situation": "Sur la carte quadrillée d'un village imaginaire, l'école est en (2, 3) et la bibliothèque en (7, 5). Grace doit expliquer à son petit frère comment aller de l'une à l'autre.",
+      "discover": "Sur un quadrillage, on repère une case par deux nombres : d'abord la colonne (on compte vers la droite), puis la ligne (on compte vers le haut). C'est la convention de ce cours : (2, 3) veut dire 2 vers la droite et 3 vers le haut à partir de (0, 0). De (2, 3) à (7, 5), on avance de 5 cases vers la droite et de 2 cases vers le haut.",
+      "remember": "On respecte l'ordre des coordonnées (colonne, puis ligne) et on décrit chaque déplacement.",
+      "example": {
+        "steps": [
+          "Départ (2, 3), arrivée (7, 5).",
+          "Colonnes : de 2 à 7, j'avance de 5 cases vers la droite.",
+          "Lignes : de 3 à 5, je monte de 2 cases."
+        ],
+        "easy": "Facile. Quel déplacement mène de (6, 1) à (6, 8) ?",
+        "medium": "Intermédiaire. Départ en (4, 4) : 3 cases à gauche, puis 2 cases vers le bas. Où arrives-tu ?",
+        "reflection": "Réflexion. Pourquoi faut-il annoncer la convention des coordonnées ?"
+      },
+      "manipulate": {
+        "hint": "Compare d'abord les colonnes : de 2 à 7.",
+        "strongHint": "5 cases vers la droite, puis 2 cases vers le haut.",
+        "instruction": "Guide le pion de l'école (2, 3) jusqu'à la bibliothèque (7, 5)."
+      },
+      "practice": {
+        "hint": "La colonne ne change pas : seule la ligne change.",
+        "strongHint": "De la ligne 1 à la ligne 8 : 8 − 1 = 7 vers le haut.",
+        "prompt": "Quel déplacement mène de (6, 1) à (6, 8) ?",
+        "c0": "7 cases vers la droite",
+        "c1": "6 cases vers le haut",
+        "c2": "7 cases vers le haut"
+      },
+      "reflect": {
+        "hint": "(2, 3) et (3, 2) désignent-ils la même case ?",
+        "strongHint": "Sans convention, l'un lirait la colonne d'abord, l'autre la ligne : ils iraient à deux endroits différents.",
+        "prompt": "Pourquoi faut-il annoncer la convention des coordonnées ?",
+        "c0": "Pour que tout le monde lise les coordonnées de la même manière",
+        "c1": "Pour que la carte soit plus jolie",
+        "c2": "Parce que les nombres changent chaque jour"
+      },
+      "play": {
+        "hint": "Les cases rayées sont des obstacles : contourne-les.",
+        "strongHint": "Monte au-dessus du premier mur (ligne 3), puis passe sous le deuxième obstacle par la ligne 2 avant de remonter.",
+        "title": "Contourne les obstacles"
+      },
+      "check": {
+        "hint": "Aller à gauche diminue la colonne ; descendre diminue la ligne.",
+        "strongHint": "Colonne : 4 − 3 = 1 ; ligne : 4 − 2 = 2.",
+        "prompt": "Départ en (4, 4) : 3 cases à gauche, puis 2 cases vers le bas. Où arrives-tu ?",
+        "c0": "(7, 6)",
+        "c1": "(1, 2)",
+        "c2": "(2, 1)"
+      }
+    },
+    "u09eval": {
+      "q1": {
+        "hint": "Combien de bases a le cône ?",
+        "strongHint": "Deux disques : le cylindre.",
+        "prompt": "Quel solide a deux bases circulaires ?",
+        "c0": "Le cône",
+        "c1": "Le cylindre",
+        "c2": "Le cube"
+      },
+      "q2": {
+        "hint": "Pense aux six carrés alignés.",
+        "strongHint": "Ils se superposent au lieu de fermer le cube.",
+        "prompt": "Toutes les dispositions de six carrés forment-elles un patron de cube ?",
+        "c0": "Non : six carrés alignés, par exemple, ne se referment pas",
+        "c1": "Oui, toujours",
+        "c2": "Oui, si on ajoute des languettes"
+      },
+      "q3": {
+        "hint": "Une couche de 4 × 4.",
+        "strongHint": "16 × 4.",
+        "prompt": "Quel est le volume d'un cube de 4 unités de côté ?"
+      },
+      "q4": {
+        "hint": "Gauche : la colonne diminue. Bas : la ligne diminue.",
+        "strongHint": "(4 − 3, 4 − 2).",
+        "prompt": "Départ en (4, 4) : 3 cases à gauche, puis 2 cases vers le bas. Où arrives-tu ?",
+        "c0": "(2, 1)",
+        "c1": "(7, 6)",
+        "c2": "(1, 2)"
+      }
+    },
+    "u10l01": {
+      "objective": "Je peux lire et construire une représentation de données.",
+      "situation": "Pendant une semaine, la classe compte les bouteilles en plastique ramassées dans la cour (nombres imaginaires). Le maître dessine un diagramme en bâtons au tableau. Comment le lire sans compter chaque bouteille ?",
+      "discover": "Un tableau range les données ; un diagramme en bâtons les montre d'un coup d'œil. Un graphique correct a un titre, des catégories, une unité et une échelle régulière. Avec l'échelle « 1 case = 5 bouteilles », une barre de 7 cases représente 7 × 5 = 35 bouteilles. On ne change jamais l'échelle au milieu d'un graphique.",
+      "remember": "Un graphique correct possède un titre, des catégories, une unité et une échelle régulière.",
+      "example": {
+        "steps": [
+          "L'échelle indique : 1 case = 5 bouteilles.",
+          "La barre de lundi mesure 7 cases.",
+          "Elle représente 7 × 5 = 35 bouteilles."
+        ],
+        "easy": "Facile. Avec l'échelle 1 case = 20, que représentent 6 cases ?",
+        "medium": "Intermédiaire. Les valeurs sont 25, 40 et 35 : quel est le total ?",
+        "reflection": "Réflexion. Pourquoi ne faut-il pas changer l'échelle au milieu d'un graphique ?"
+      },
+      "manipulate": {
+        "hint": "Compte les cases de la barre de mercredi.",
+        "strongHint": "9 cases, et chaque case vaut 5 bouteilles.",
+        "prompt": "Lis le diagramme : combien de bouteilles ont été ramassées mercredi ?",
+        "bar0": "Lundi",
+        "bar1": "Mardi",
+        "bar2": "Mercredi",
+        "instruction": "Utilise l'échelle du diagramme pour lire la barre."
+      },
+      "practice": {
+        "hint": "Chaque case vaut 20.",
+        "strongHint": "6 × 20.",
+        "prompt": "Avec l'échelle 1 case = 20, que représentent 6 cases ?"
+      },
+      "reflect": {
+        "hint": "Deux barres de même hauteur doivent représenter la même quantité.",
+        "strongHint": "Si l'échelle change, une petite barre peut cacher une grande quantité.",
+        "prompt": "Pourquoi ne faut-il pas changer l'échelle au milieu d'un graphique ?",
+        "c0": "Parce que les comparaisons entre les barres deviendraient trompeuses",
+        "c1": "Parce que le graphique serait trop coloré",
+        "c2": "Parce qu'il faudrait plus de papier"
+      },
+      "play": {
+        "hint": "Combien de fois 10 dans 70 ?",
+        "strongHint": "70 ÷ 10 = 7 cases.",
+        "prompt": "Pour compléter le graphique avec l'échelle 1 case = 10, combien de cases faut-il dessiner pour représenter 70 ?",
+        "title": "Répare le graphique"
+      },
+      "check": {
+        "hint": "Additionne les trois valeurs.",
+        "strongHint": "25 + 35 = 60 ; 60 + 40.",
+        "prompt": "Les valeurs d'un tableau sont 25, 40 et 35. Quel est le total ?"
+      }
+    },
+    "u10l02": {
+      "objective": "Je peux calculer et interpréter une moyenne.",
+      "situation": "Au concours de calcul mental, quatre groupes obtiennent 12, 18, 14 et 16 points. Le directeur veut annoncer un seul nombre qui résume les résultats de la classe.",
+      "discover": "La moyenne d'une série de valeurs est le total partagé également entre le nombre de valeurs. Moyenne = somme des valeurs ÷ nombre de valeurs. (12 + 18 + 14 + 16) ÷ 4 = 60 ÷ 4 = 15. C'est comme si l'on réunissait tous les jetons, puis qu'on les redistribuait en parts égales. La moyenne n'est pas forcément une des valeurs observées.",
+      "remember": "La moyenne est le total partagé également entre le nombre de valeurs.",
+      "example": {
+        "steps": [
+          "J'additionne : 12 + 18 + 14 + 16 = 60.",
+          "Il y a 4 valeurs.",
+          "Moyenne : 60 ÷ 4 = 15 points."
+        ],
+        "easy": "Facile. Quelle est la moyenne de 8, 10 et 12 ?",
+        "medium": "Intermédiaire. Quelle est la moyenne de 15, 17, 18 et 10 ?",
+        "reflection": "Réflexion. La moyenne est-elle toujours une des valeurs observées ?"
+      },
+      "manipulate": {
+        "hint": "Groupe les nombres qui font des dizaines.",
+        "strongHint": "12 + 18 = 30 ; 14 + 16 = 30.",
+        "prompt": "Réunis tous les points des quatre groupes : 12 + 18 + 14 + 16 = ?",
+        "instruction": "Réunis d'abord tous les points avant de les partager."
+      },
+      "practice": {
+        "hint": "Additionne, puis divise par le nombre de valeurs.",
+        "strongHint": "30 ÷ 3.",
+        "prompt": "Quelle est la moyenne de 8, 10 et 12 ?"
+      },
+      "reflect": {
+        "hint": "Calcule la moyenne de 1 et de 2.",
+        "strongHint": "(1 + 2) ÷ 2 = 1,5, qui n'est ni 1 ni 2.",
+        "prompt": "La moyenne est-elle toujours une des valeurs observées ?",
+        "c0": "Oui, c'est toujours la valeur du milieu",
+        "c1": "Non : par exemple, la moyenne de 1 et de 2 est 1,5",
+        "c2": "Oui, c'est toujours la plus grande valeur"
+      },
+      "play": {
+        "hint": "Réunis toutes les billes.",
+        "strongHint": "27 billes partagées entre 3 élèves.",
+        "prompt": "Trois élèves ont 6, 9 et 12 billes. Ils les mettent en commun, puis les partagent pour en avoir autant chacun. Combien de billes chacun reçoit-il ?",
+        "title": "Équilibre les scores"
+      },
+      "check": {
+        "hint": "Il y a 4 valeurs : additionne-les.",
+        "strongHint": "15 + 17 + 18 + 10 = 60 ; 60 ÷ 4.",
+        "prompt": "Quelle est la moyenne de 15, 17, 18 et 10 ?"
+      }
+    },
+    "u10l03": {
+      "objective": "Je peux élaborer un plan de résolution.",
+      "situation": "Une coopérative imaginaire prépare 18 caisses de 24 mangues. En les déchargeant, elle découvre 57 mangues abîmées, qu'elle retire. Combien de mangues en bon état lui reste-t-il à vendre ?",
+      "discover": "Pour un problème à plusieurs étapes, j'écris d'abord un plan : quelles sont les étapes, dans quel ordre ? J'estime, je calcule chaque étape, puis je vérifie que le résultat est cohérent. Ici : 18 caisses de 24 donnent 18 × 24 = 432 mangues ; après le retrait des 57 mangues abîmées, il en reste 432 − 57 = 375.",
+      "remember": "On écrit les étapes, on estime, on calcule, puis on vérifie que le résultat est cohérent.",
+      "example": {
+        "steps": [
+          "Étape 1 : 18 × 24 = 432 mangues.",
+          "Étape 2 : 432 − 57 = 375 mangues.",
+          "Je vérifie : 375 + 57 = 432, et 375 est un peu moins que 432 : c'est cohérent.",
+          "Phrase-réponse : il reste 375 mangues en bon état."
+        ],
+        "easy": "Facile. 25 lots de 36 objets, puis on en retire 145. Combien en reste-t-il ?",
+        "medium": "Intermédiaire. On partage 4 800 objets entre 16 groupes, puis on ajoute 75 objets à chaque groupe. Combien chaque groupe en a-t-il ?",
+        "reflection": "Réflexion. Budget de 80 000 FC ; on achète 24 objets à 2 750 FC. Combien dépense-t-on ? Combien reste-t-il ?"
+      },
+      "manipulate": {
+        "hint": "On ne peut pas retirer les mangues abîmées avant de connaître le total.",
+        "strongHint": "Total, retrait, puis phrase-réponse et vérification.",
+        "s0": "Je calcule le nombre total de mangues.",
+        "s1": "Je retire les mangues abîmées.",
+        "s2": "J'écris la phrase-réponse et je vérifie que le résultat est cohérent.",
+        "instruction": "Remets les étapes du plan de résolution dans l'ordre."
+      },
+      "practice": {
+        "hint": "Étape 1 : le nombre total d'objets.",
+        "strongHint": "25 × 36 = 900 ; puis 900 − 145.",
+        "prompt": "25 lots de 36 objets, puis on en retire 145. Combien en reste-t-il ?"
+      },
+      "reflect": {
+        "hint": "Calcule d'abord la dépense : 24 × 2 750.",
+        "strongHint": "24 × 2 750 = 66 000 ; 80 000 − 66 000.",
+        "prompt": "Budget de 80 000 FC ; on achète 24 objets à 2 750 FC. Combien dépense-t-on ? Combien reste-t-il ?"
+      },
+      "play": {
+        "hint": "Étape 1 : la masse totale récoltée.",
+        "strongHint": "12 × 50 = 600 kg ; 600 − 350.",
+        "prompt": "Une coopérative récolte 12 sacs de 50 kg de maïs. Elle en vend 350 kg. Combien de kilogrammes lui reste-t-il ?",
+        "title": "La mission étape par étape"
+      },
+      "check": {
+        "hint": "Étape 1 : la part de chaque groupe.",
+        "strongHint": "4 800 ÷ 16 = 300 ; 300 + 75.",
+        "prompt": "On partage 4 800 objets entre 16 groupes, puis on ajoute 75 objets à chaque groupe. Combien chaque groupe en a-t-il ?"
+      }
+    },
+    "u10l04": {
+      "objective": "Je peux rédiger un problème mathématique complet.",
+      "situation": "Pour la fête des mathématiques, chaque élève de 5e invente un défi pour les élèves de 4e. Le défi doit être clair, juste et vérifiable. Comment écrire un bon problème ?",
+      "discover": "Un bon problème contient des données suffisantes, une question claire, une solution et une vérification. Pour le calcul 48 × 125 = 6 000, une histoire cohérente peut être : « 48 boîtes contiennent chacune 125 crayons. Combien de crayons y a-t-il en tout ? » Réponse : 6 000 crayons. Si une donnée manque, on ne peut pas répondre : il faut la demander.",
+      "remember": "Un bon problème contient des données suffisantes, une question claire, une solution et une vérification.",
+      "example": {
+        "steps": [
+          "Je choisis un calcul : 48 × 125 = 6 000.",
+          "J'invente une situation : 48 boîtes de 125 crayons.",
+          "J'écris une question claire : combien de crayons en tout ?",
+          "Je donne la solution avec l'unité, puis je vérifie : 6 000 crayons."
+        ],
+        "easy": "Facile. Crée un problème pour le calcul 3/4 de 80.",
+        "medium": "Intermédiaire. Que manque-t-il dans : « Il dépense 8 000 FC. Combien lui reste-t-il ? » ?",
+        "reflection": "Réflexion. Vérifie : 12 096 ÷ 32 = 378."
+      },
+      "manipulate": {
+        "hint": "La question doit pouvoir être résolue avec les données.",
+        "strongHint": "48 × 125 = 6 000 : la question porte sur le nombre total de crayons.",
+        "prompt": "Quelle question complète ce problème : « 48 boîtes contiennent chacune 125 crayons. » ?",
+        "c0": "Quelle est la couleur des crayons ?",
+        "c1": "Combien de boîtes sont vides ?",
+        "c2": "Combien de crayons y a-t-il en tout ?",
+        "instruction": "Choisis la question qui rend le problème complet et résoluble."
+      },
+      "practice": {
+        "hint": "3/4 de 80 : on prend 3 parts sur 4 d'un tout de 80.",
+        "strongHint": "80 ÷ 4 × 3 = 60 élèves portent un uniforme.",
+        "prompt": "Quel problème correspond au calcul 3/4 de 80 ?",
+        "c0": "Une école a 80 élèves ; les 3/4 portent un uniforme. Combien d'élèves portent un uniforme ?",
+        "c1": "80 élèves reçoivent chacun 3 cahiers et 4 stylos. Combien d'objets en tout ?",
+        "c2": "Il y a 3 classes de 4 élèves. Combien d'élèves en tout ?"
+      },
+      "reflect": {
+        "hint": "Une division se vérifie par une multiplication.",
+        "strongHint": "378 × 32 = 378 × 30 + 378 × 2.",
+        "prompt": "Pour vérifier que 12 096 ÷ 32 = 378, calcule 378 × 32."
+      },
+      "play": {
+        "hint": "Quatre sacs de 25 kg : c'est 25 kg répété 4 fois.",
+        "strongHint": "25 + 4 = 29 est faux ; il faut 4 × 25.",
+        "prompt": "Grace écrit : « Un sac pèse 25 kg. Combien pèsent 4 sacs ? Réponse : 29 kg. » Quelle est l'erreur ?",
+        "c0": "Il manque une donnée",
+        "c1": "Elle a additionné au lieu de multiplier : 4 × 25 = 100 kg",
+        "c2": "La réponse est juste",
+        "title": "Auteur et vérificateur"
+      },
+      "check": {
+        "hint": "Pour calculer un reste, que faut-il connaître ?",
+        "strongHint": "Reste = somme de départ − dépense : la somme de départ manque.",
+        "prompt": "Que manque-t-il dans ce problème : « Il dépense 8 000 FC. Combien lui reste-t-il ? » ?",
+        "c0": "La somme d'argent qu'il avait au départ",
+        "c1": "Le nom du magasin",
+        "c2": "La couleur des billets"
+      }
+    },
+    "u10eval": {
+      "q1": {
+        "hint": "Additionne les trois valeurs.",
+        "strongHint": "25 + 35 = 60.",
+        "prompt": "Les valeurs d'un tableau sont 25, 40 et 35. Quel est le total ?"
+      },
+      "q2": {
+        "hint": "Somme ÷ nombre de valeurs.",
+        "strongHint": "60 ÷ 4.",
+        "prompt": "Quelle est la moyenne de 15, 17, 18 et 10 ?"
+      },
+      "q3": {
+        "hint": "Partage d'abord.",
+        "strongHint": "300 + 75.",
+        "prompt": "On partage 4 800 objets entre 16 groupes, puis on ajoute 75 objets à chaque groupe. Combien chaque groupe en a-t-il ?"
+      },
+      "q4": {
+        "hint": "Que faut-il pour calculer un reste ?",
+        "strongHint": "Reste = somme de départ − dépense.",
+        "prompt": "Que manque-t-il dans : « Il dépense 8 000 FC. Combien lui reste-t-il ? » ?",
+        "c0": "Le prix de chaque objet",
+        "c1": "La somme d'argent qu'il avait au départ",
+        "c2": "Le jour de l'achat"
+      }
+    },
+    "bilan": {
+      "q1": {
+        "hint": "Place chaque chiffre dans le tableau CM, DM, UM, C, D, U.",
+        "strongHint": "Il y a un zéro au rang des dizaines de mille et un zéro au rang des centaines.",
+        "prompt": "Quelle est la décomposition de 704 092 ?",
+        "c0": "700 000 + 4 000 + 90 + 2",
+        "c1": "700 000 + 40 000 + 90 + 2",
+        "c2": "70 000 + 4 000 + 900 + 2"
+      },
+      "q2": {
+        "hint": "Regarde le chiffre des unités de mille.",
+        "strongHint": "6 ≥ 5 : 48 dizaines de mille deviennent 49 dizaines de mille.",
+        "prompt": "Arrondis 486 750 à la dizaine de mille."
+      },
+      "q3": {
+        "hint": "Aligne les unités sous les unités et pense aux retenues.",
+        "strongHint": "Estimation : 80 000 + 150 000 = 230 000 ; le résultat doit être proche."
+      },
+      "q4": {
+        "hint": "Échange 1 centaine de mille pour pouvoir soustraire.",
+        "strongHint": "Vérifie par l'addition : ton résultat + 287 654 doit donner 500 000."
+      },
+      "q5": {
+        "hint": "Décompose 125 en 100 + 25.",
+        "strongHint": "32 400 + 8 100 = 40 500.",
+        "prompt": "Calcule 324 × 125."
+      },
+      "q6": {
+        "hint": "Dans 87, combien de fois 24 ?",
+        "strongHint": "Vérifie : 364 × 24 = 8 736.",
+        "prompt": "Calcule 8 736 ÷ 24."
+      },
+      "q7": {
+        "hint": "Une part : 80 ÷ 5.",
+        "strongHint": "80 ÷ 5 = 16, puis 16 × 3.",
+        "prompt": "Calcule 3/5 de 80."
+      },
+      "q8": {
+        "hint": "Aligne les virgules : 4,6 = 4,60.",
+        "strongHint": "7,85 + 4,60 = 12,45.",
+        "prompt": "Calcule 7,85 + 4,6."
+      },
+      "q9": {
+        "hint": "Aire du triangle = base × hauteur ÷ 2.",
+        "strongHint": "14 × 8 = 112, puis 112 ÷ 2.",
+        "prompt": "Quelle est l'aire d'un triangle de base 14 cm et de hauteur 8 cm ?"
+      },
+      "q10": {
+        "hint": "Additionne les quatre valeurs.",
+        "strongHint": "80 ÷ 4 = 20.",
+        "prompt": "Quelle est la moyenne de 18, 22, 25 et 15 ?"
+      },
+      "intro": "Grand bilan de l'année : écris les étapes sur ton cahier, estime quand c'est utile et vérifie chaque résultat."
+    }
+  }
+}

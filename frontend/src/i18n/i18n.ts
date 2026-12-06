@@ -45,6 +45,7 @@ void i18next
       "primaryTwoLessons",
       "primaryThree",
       "primaryFour",
+      "primaryFive",
     ],
     defaultNS: "common",
     interpolation: {

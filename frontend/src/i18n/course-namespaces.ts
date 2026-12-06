@@ -1,6 +1,6 @@
 // Traductions des cours, chargées à la demande (LEO-PERF-02, étape 2).
 //
-// Ces cinq espaces de noms contiennent tout le texte des leçons (≈ 750 Ko bruts pour les deux langues). Importés
+// Ces six espaces de noms contiennent tout le texte des leçons (≈ 750 Ko bruts pour les deux langues). Importés
 // statiquement, ils alourdissaient le fichier principal du portail, téléchargé par TOUTES les pages, jeux compris.
 // Ils sont maintenant chargés seulement quand une page de cours s'ouvre ; le contenu des fichiers n'est pas modifié.
 
@@ -18,10 +18,18 @@ const LOADERS: Record<CourseNamespace, Loader> = {
   primaryTwoLessons: () => pair(import("./locales/fr/primaryTwoLessons.json"), import("./locales/en/primaryTwoLessons.json")),
   primaryThree: () => pair(import("./locales/fr/primaryThree.json"), import("./locales/en/primaryThree.json")),
   primaryFour: () => pair(import("./locales/fr/primaryFour.json"), import("./locales/en/primaryFour.json")),
+  primaryFive: () => pair(import("./locales/fr/primaryFive.json"), import("./locales/en/primaryFive.json")),
 };
 
-export type CourseNamespace = "primaryOne" | "primaryTwo" | "primaryTwoLessons" | "primaryThree" | "primaryFour";
-export const COURSE_NAMESPACES: readonly CourseNamespace[] = ["primaryOne", "primaryTwo", "primaryTwoLessons", "primaryThree", "primaryFour"];
+export type CourseNamespace = "primaryOne" | "primaryTwo" | "primaryTwoLessons" | "primaryThree" | "primaryFour" | "primaryFive";
+export const COURSE_NAMESPACES: readonly CourseNamespace[] = [
+  "primaryOne",
+  "primaryTwo",
+  "primaryTwoLessons",
+  "primaryThree",
+  "primaryFour",
+  "primaryFive",
+];
 
 /** Un seul chargement par espace de noms, même si plusieurs pages le demandent en même temps. */
 const pending = new Map<CourseNamespace, Promise<void>>();

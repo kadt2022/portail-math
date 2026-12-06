@@ -7,6 +7,7 @@ import {
   PRIMARY_ONE_MODULES,
 } from "../courses/primary-one/course-catalogue";
 import { getCourseProgress as getPrimaryOneCourseProgress } from "../courses/primary-one/course-progress";
+import { PRIMARY_FIVE_COURSE } from "../courses/primary-five/course-catalogue";
 import { PRIMARY_FOUR_COURSE } from "../courses/primary-four/course-catalogue";
 import { PRIMARY_THREE_COURSE } from "../courses/primary-three/course-catalogue";
 import { PRIMARY_TWO_COURSE } from "../courses/primary-two/course-catalogue";
@@ -42,4 +43,5 @@ export const READER_COURSES: readonly ReaderCourse[] = [
   readerCourseFromDefinition(PRIMARY_TWO_COURSE, "primaryTwo"),
   readerCourseFromDefinition(PRIMARY_THREE_COURSE, "primaryThree"),
   readerCourseFromDefinition(PRIMARY_FOUR_COURSE, "primaryFour"),
+  readerCourseFromDefinition(PRIMARY_FIVE_COURSE, "primaryFive"),
 ];

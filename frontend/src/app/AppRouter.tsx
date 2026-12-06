@@ -27,6 +27,9 @@ const PrimaryThreeLessonPage = lazyRoute(() => withCourseTexts(import("../course
 const PrimaryFourCoursePage = lazyRoute(() => withCourseTexts(import("../courses/primary-four/PrimaryFourCoursePage")).then((m) => m.PrimaryFourCoursePage));
 const PrimaryFourModulePage = lazyRoute(() => withCourseTexts(import("../courses/primary-four/PrimaryFourModulePage")).then((m) => m.PrimaryFourModulePage));
 const PrimaryFourLessonPage = lazyRoute(() => withCourseTexts(import("../courses/primary-four/PrimaryFourLessonPage")).then((m) => m.PrimaryFourLessonPage));
+const PrimaryFiveCoursePage = lazyRoute(() => withCourseTexts(import("../courses/primary-five/PrimaryFiveCoursePage")).then((m) => m.PrimaryFiveCoursePage));
+const PrimaryFiveModulePage = lazyRoute(() => withCourseTexts(import("../courses/primary-five/PrimaryFiveModulePage")).then((m) => m.PrimaryFiveModulePage));
+const PrimaryFiveLessonPage = lazyRoute(() => withCourseTexts(import("../courses/primary-five/PrimaryFiveLessonPage")).then((m) => m.PrimaryFiveLessonPage));
 
 const FreePathPage = lazyRoute(() => import("../free-path/FreePathPages").then((m) => m.FreePathPage));
 const FreePathTestsPage = lazyRoute(() => import("../free-path/FreePathPages").then((m) => m.FreePathTestsPage));
@@ -136,6 +139,18 @@ export function AppRouter() {
           <Route
             path="apprentissages/primaire/4/mathematiques/modules/:moduleId/lecons/:lessonId"
             element={<PrimaryFourLessonPage />}
+          />
+          <Route
+            path="apprentissages/primaire/5/mathematiques"
+            element={<PrimaryFiveCoursePage />}
+          />
+          <Route
+            path="apprentissages/primaire/5/mathematiques/modules/:moduleId"
+            element={<PrimaryFiveModulePage />}
+          />
+          <Route
+            path="apprentissages/primaire/5/mathematiques/modules/:moduleId/lecons/:lessonId"
+            element={<PrimaryFiveLessonPage />}
           />
         </Route>
         <Route element={<AppLayout />}>
