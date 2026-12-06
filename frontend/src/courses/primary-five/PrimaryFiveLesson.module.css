@@ -1,0 +1,471 @@
+/*
+ * Classes propres à la 5e primaire. Les classes génériques du moteur de
+ * leçon (blocs non interactifs, ActivityShell, widgets communs) vivent dans
+ * `../components/exercise-kit/exercise-kit.module.css`.
+ */
+
+.duration {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 5px 10px;
+  border: 1px solid var(--pm-line);
+  border-radius: 999px;
+  color: var(--pm-ink-soft);
+  font-size: 13px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.lessonContext {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.lessonContext p {
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: var(--pm-radius-sm);
+  background: #f7f3eb;
+  color: var(--pm-ink-soft);
+  font-size: 14px;
+}
+
+.lessonActions a,
+.lessonActions button {
+  min-height: 48px;
+}
+
+/* Valeur de position (six compteurs : CM, DM, UM, C, D, U) */
+
+.stickControls6 {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+}
+
+/* Réponse tapée (nombres à virgule, mesures en plusieurs unités) */
+
+.answerRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+.measureField {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.answerInput {
+  width: 9.5ch;
+  min-height: 56px;
+  padding: 8px 10px;
+  border: 2px solid var(--pm-accent);
+  border-radius: var(--pm-radius-sm);
+  background: #fff;
+  color: var(--pm-brand-dark);
+  font: inherit;
+  font-size: clamp(18px, 4.5vw, 22px);
+  font-weight: 900;
+  text-align: center;
+}
+
+.answerUnit {
+  color: var(--pm-brand-dark);
+  font-size: 18px;
+  font-weight: 900;
+}
+
+/* Choix rédigés */
+
+.textChoices {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+}
+
+.textChoices button {
+  min-height: 52px;
+  padding: 10px 14px;
+  border: 2px solid var(--pm-accent);
+  border-radius: var(--pm-radius-sm);
+  background: #fff7ec;
+  color: var(--pm-accent-dark);
+  font: inherit;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+/* Fractions */
+
+.shadeBar,
+.fractionBar {
+  display: flex;
+  gap: 3px;
+  max-width: 420px;
+  margin: 12px auto;
+}
+
+.shadeCell,
+.shadeCellOn,
+.fractionCell,
+.fractionCellOn {
+  flex: 1 1 0;
+  min-height: 52px;
+  border: 2px solid var(--pm-brand);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.shadeCell,
+.shadeCellOn {
+  min-width: 0;
+  cursor: pointer;
+}
+
+.shadeCellOn,
+.fractionCellOn {
+  background: var(--pm-accent);
+}
+
+.fractionBars {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.fractionBar {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.fractionCell,
+.fractionCellOn {
+  min-height: 30px;
+}
+
+/* Opération posée */
+
+.columnCalc {
+  display: grid;
+  gap: 6px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 12px 16px 12px 34px;
+  border: 1px solid var(--pm-line);
+  border-radius: var(--pm-radius-sm);
+  background: #fff;
+}
+
+.columnRow,
+.columnResult {
+  position: relative;
+  display: flex;
+  gap: 4px;
+  justify-content: flex-end;
+}
+
+.columnRow span,
+.columnResult input {
+  display: grid;
+  width: 40px;
+  height: 46px;
+  place-items: center;
+  color: var(--pm-brand-dark);
+  font-size: 24px;
+  font-weight: 900;
+  text-align: center;
+}
+
+.columnRow b {
+  position: absolute;
+  left: -26px;
+  top: 8px;
+  font-size: 24px;
+}
+
+.columnResult {
+  padding-top: 8px;
+  border-top: 4px solid var(--pm-brand);
+}
+
+.columnResult input {
+  padding: 0;
+  border: 2px solid var(--pm-accent);
+  border-radius: 10px;
+  background: #fff7ec;
+  font: inherit;
+  font-size: 24px;
+  font-weight: 900;
+}
+
+/* Quadrillage */
+
+.routeGrid {
+  display: grid;
+  gap: 3px;
+  max-width: 340px;
+  margin: 12px auto;
+}
+
+.routeGrid span {
+  aspect-ratio: 1;
+  border: 1px solid var(--pm-line);
+  border-radius: 6px;
+  background: #fff;
+}
+
+.routeAxis {
+  display: grid;
+  place-items: center;
+  color: var(--pm-ink-soft);
+  font-size: 12px;
+}
+
+.routeTarget {
+  border: 2px dashed var(--pm-brand) !important;
+  background: var(--pm-success-soft) !important;
+}
+
+.routeObstacle {
+  border-color: #6b5a3c !important;
+  background: repeating-linear-gradient(45deg, #b49a6a, #b49a6a 4px, #d8c49c 4px, #d8c49c 8px) !important;
+}
+
+.routePawn {
+  border-color: var(--pm-accent-dark) !important;
+  background: var(--pm-accent) !important;
+}
+
+.routeControls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.routeControls button,
+.stepList button,
+.stepPlaced button {
+  min-height: 46px;
+  padding: 8px 14px;
+  border: 2px solid var(--pm-accent);
+  border-radius: var(--pm-radius-sm);
+  background: #fff7ec;
+  color: var(--pm-accent-dark);
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+  text-align: left;
+}
+
+/* Étapes à ordonner */
+
+.stepList {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.stepPlaced {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stepPlaced button {
+  width: 100%;
+  border-color: var(--pm-brand);
+  background: var(--pm-success-soft);
+  color: var(--pm-brand);
+}
+
+/* Illustrations */
+
+.shapeFigure {
+  display: block;
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 14px;
+  fill: var(--pm-success-soft);
+  stroke: var(--pm-brand);
+  stroke-width: 3;
+  stroke-linejoin: round;
+}
+
+.dataTable {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto 14px;
+  border-collapse: collapse;
+  color: var(--pm-brand-dark);
+}
+
+.dataTable th,
+.dataTable td {
+  padding: 8px 12px;
+  border: 1px solid var(--pm-line);
+  text-align: left;
+}
+
+.dataTable thead th {
+  background: var(--pm-surface-warm);
+}
+
+.barChart {
+  display: grid;
+  gap: 8px;
+  max-width: 380px;
+  margin: 0 auto 14px;
+  color: var(--pm-ink-soft);
+  font-size: 13px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.barChartBars {
+  display: flex;
+  gap: 14px;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.barChartColumn {
+  display: grid;
+  flex: 1 1 0;
+  gap: 4px;
+  max-width: 72px;
+}
+
+.barChartBar {
+  display: grid;
+  gap: 2px;
+  height: 150px;
+}
+
+.barChartCell,
+.barChartCellOn {
+  border-radius: 3px;
+}
+
+.barChartCell {
+  background: transparent;
+}
+
+.barChartCellOn {
+  background: var(--pm-brand);
+}
+
+.barChartLabel {
+  color: var(--pm-brand-dark);
+}
+
+.numberLine {
+  max-width: 420px;
+  margin: 26px auto 18px;
+  padding: 0 14px;
+}
+
+.numberLineTrack {
+  position: relative;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--pm-line);
+}
+
+.numberLineMark {
+  position: absolute;
+  top: -26px;
+  transform: translateX(-50%);
+  color: var(--pm-brand-dark);
+  font-size: 14px;
+  font-weight: 900;
+}
+
+.numberLineMark::after {
+  content: "";
+  position: absolute;
+  top: 21px;
+  left: 50%;
+  width: 12px;
+  height: 12px;
+  transform: translateX(-50%);
+  border-radius: 999px;
+  background: var(--pm-accent);
+}
+
+.numberLineTicks {
+  position: relative;
+  height: 28px;
+}
+
+.numberLineTicks span {
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+  padding-top: 8px;
+  border-left: 2px solid var(--pm-line);
+  color: var(--pm-ink-soft);
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+/* Les étiquettes des deux bouts restent dans la droite, même longues (« 50 000 »). */
+.numberLineTicks span:first-child {
+  transform: none;
+}
+
+.numberLineTicks span:last-child {
+  transform: translateX(-100%);
+  border-left: 0;
+  border-right: 2px solid var(--pm-line);
+}
+
+@media (max-width: 760px) {
+  .lessonContext {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .stickControls6 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .lessonActions {
+    align-items: stretch;
+    flex-direction: column-reverse;
+  }
+
+  .lessonActions > * {
+    width: 100%;
+  }
+
+  .columnCalc {
+    padding: 10px 10px 10px 30px;
+  }
+
+  .columnRow span,
+  .columnResult input {
+    width: 32px;
+    height: 42px;
+    font-size: 21px;
+  }
+}
+
+@media (max-width: 380px) {
+  .columnRow span,
+  .columnResult input {
+    width: 28px;
+  }
+}

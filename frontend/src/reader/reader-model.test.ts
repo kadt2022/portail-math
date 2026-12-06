@@ -87,8 +87,8 @@ describe("Modèle neutre du lecteur", () => {
 });
 
 describe("Registre des parcours du lecteur", () => {
-  it("expose les quatre parcours disponibles, dont la 1re primaire adaptée depuis son propre modèle", () => {
-    expect(READER_COURSES.map((course) => course.id)).toEqual(["MATH-1P", "MATH-2P", "MATH-3P", "MATH-4P"]);
+  it("expose les cinq parcours disponibles, dont la 1re primaire adaptée depuis son propre modèle", () => {
+    expect(READER_COURSES.map((course) => course.id)).toEqual(["MATH-1P", "MATH-2P", "MATH-3P", "MATH-4P", "MATH-5P"]);
     for (const course of READER_COURSES) {
       expect(course.modules.length).toBeGreaterThan(0);
       expect(new Set(course.modules.map((module) => module.path)).size).toBe(course.modules.length);

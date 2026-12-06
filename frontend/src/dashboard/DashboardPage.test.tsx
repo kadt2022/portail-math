@@ -17,11 +17,11 @@ describe("Tableau de bord", () => {
     expect(screen.getByRole("heading", { name: "Parcours secondaire" })).toBeInTheDocument();
   });
 
-  it("relie les quatre niveaux disponibles aux vraies routes des cours", () => {
+  it("relie les cinq niveaux disponibles aux vraies routes des cours", () => {
     renderDashboard();
     const primary=screen.getByRole("region", { name: "Parcours primaire" });
     const links=within(primary).getAllByRole("link");
-    expect(links).toHaveLength(4);
+    expect(links).toHaveLength(5);
     PRIMARY_COURSES.filter(course => course.availability === "available").forEach((course,index) => {
       expect(links[index]).toHaveAttribute("href",course.route);
     });
@@ -31,7 +31,7 @@ describe("Tableau de bord", () => {
     renderDashboard();
     const primary=screen.getByRole("region", { name: "Parcours primaire" });
     const secondary=screen.getByRole("region", { name: "Parcours secondaire" });
-    expect(primary.querySelectorAll('[aria-disabled="true"]')).toHaveLength(2);
+    expect(primary.querySelectorAll('[aria-disabled="true"]')).toHaveLength(1);
     expect(secondary.querySelectorAll('[aria-disabled="true"]')).toHaveLength(1);
     expect(within(secondary).queryByRole("link")).not.toBeInTheDocument();
     expect(within(secondary).getByText("Bientôt disponible")).toBeInTheDocument();
